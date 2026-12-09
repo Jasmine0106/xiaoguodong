@@ -1851,14 +1851,14 @@ details.fanart-card[open] {
 }
 
 /* ---------- 六维雷达 ---------- */
-.radar-grid {
+.empty-hint {\n  font-size: 13.5px;\n  line-height: 1.8;\n  color: var(--ink-3);\n}\n\n.muted {\n  color: var(--ink-3);\n}\n\n.radar-grid {
   display: grid;
   gap: 24px;
   align-items: center;
 }
 
 @media (min-width: 900px) {
-  .radar-grid {
+  .empty-hint {\n  font-size: 13.5px;\n  line-height: 1.8;\n  color: var(--ink-3);\n}\n\n.muted {\n  color: var(--ink-3);\n}\n\n.radar-grid {
     grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
   }
 }
