@@ -217,8 +217,8 @@ window.SEASONS = {
         {
           week: "W1D3", phase: "常规赛", opponent: "ZQ", bv: "",
           games: [
-            { n: 1, survivor: "2:2", hunter: "1:3", total: "3:5" },
-            { n: 2, survivor: "2:2", hunter: "1:3", total: "3:5" },
+            { n: 1, survivor: "2:2", hunter: "1:3", total: "3:5", jelly: "前锋" },
+            { n: 2, survivor: "2:2", hunter: "1:3", total: "3:5", jelly: "前锋" },
           ],
         },
         {
