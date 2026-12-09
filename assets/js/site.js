@@ -486,8 +486,8 @@
 
     fill("#liveSummary", [
       { n: streams.length, l: "场次" },
-      { n: songs.length, l: "首歌" },
-      { n: streams.filter(function (s) { return s.special; }).length, l: "特殊场次" },
+      { n: Object.keys(songs.reduce(function (acc, s) { if (s.title) acc[s.title] = 1; return acc; }, {})).length, l: "唱过的歌" },
+      { n: (L.favorites || []).length, l: "爱听的歌" },
       { n: events.length, l: "特殊日期" },
     ].map(function (item) {
       return '<div class="summary__item"><strong>' + item.n + "</strong><span>" + item.l + "</span></div>";
@@ -556,13 +556,19 @@
       counts[song.title] = (counts[song.title] || 0) + 1;
     });
     const ranked = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; });
-    fill("#songCount", songs.length ? "收录 " + songs.length + " 次演唱" : "");
-    fill("#songList", ranked.length
+    const favorites = L.favorites || [];
+    fill("#songCount", (ranked.length || favorites.length)
+      ? "唱过 " + ranked.length + " 首 · 爱听 " + favorites.length + " 首"
+      : "");
+    fill("#sungList", ranked.length
       ? ranked.map(function (title) {
         return '<span class="chip">' + esc(title) +
           (counts[title] > 1 ? '<span class="song-artist">×' + counts[title] + "</span>" : "") + "</span>";
       }).join("")
-      : '<span class="chip">还没有歌单记录</span>');
+      : '<span class="chip">还没有「唱过」的记录</span>');
+    fill("#favoritesList", favorites.length
+      ? favorites.map(songChip).join("")
+      : '<span class="chip">还没有「爱听」的歌单</span>');
   }
 
   /* ---------- 二创与应援（含 CP 向筛选） ---------- */
