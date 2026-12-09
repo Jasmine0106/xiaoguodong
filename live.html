@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>直播与歌单 · 小果冻 庄园档案</title>
+    <meta name="description" content="小果冻的直播记录：有切片的场次、当天亮点、歌单，以及生日、登场纪念日与大型活动时间线。" />
+    <meta name="theme-color" content="#07080b" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23ff5c8a'/%3E%3Cstop offset='1' stop-color='%2378e1ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='10' fill='url(%23g)'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script defer src="./data/profile.js"></script>
+    <script defer src="./data/live.js"></script>
+    <script defer src="./assets/js/site.js"></script>
+  </head>
+
+  <body data-page="live">
+    <a class="skip" href="#main">跳到正文</a>
+
+    <header class="topbar">
+      <div class="wrap topbar__inner">
+        <a class="brand" href="./index.html" aria-label="小果冻 · 庄园档案 首页">
+          <span class="brand__blob" aria-hidden="true"></span>
+          <span class="brand__text"><b>小果冻</b><em>Jelly · 庄园档案</em></span>
+        </a>
+        <nav class="nav" id="nav" aria-label="主导航">
+          <a href="./index.html">首页</a>
+          <a href="./profile.html">档案</a>
+          <a href="./career.html">生涯</a>
+          <a href="./records.html">战绩</a>
+          <a href="./live.html" aria-current="page">直播</a>
+          <a href="./moments.html">名场面</a>
+          <a href="./fanart.html">二创</a>
+          <a href="./about.html">关于</a>
+        </nav>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" data-nav-toggle aria-label="展开导航">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section section--tight">
+        <div class="wrap">
+          <header class="page-head">
+            <p class="file-tag">File 06 — Live &amp; Songs</p>
+            <h1 class="page-title">直播与歌单</h1>
+            <p class="page-lede">
+              有切片的直播、当天的亮点、唱过的歌，以及生日、登场纪念日这些特殊的日子。
+            </p>
+          </header>
+
+          <p class="notice" id="liveNotice"></p>
+
+          <div class="summary" id="liveSummary"></div>
+
+          <div class="section-head" style="margin-top: 30px">
+            <h2>直播记录<small>Streams</small></h2>
+            <span class="section-link">按日期倒序</span>
+          </div>
+          <div id="streamList"></div>
+
+          <div class="section-head" style="margin-top: 40px">
+            <h2>特殊日期与大型活动<small>Dates &amp; Events</small></h2>
+          </div>
+          <div class="event-grid" id="eventList"></div>
+
+          <div class="section-head" style="margin-top: 40px">
+            <h2>歌单<small>Songs</small></h2>
+            <span class="section-link" id="songCount"></span>
+          </div>
+          <div class="panel">
+            <div class="song-list" id="songList"></div>
+          </div>
+
+          <p class="notice" style="margin-top: 26px">
+            只收录能找到切片 / 回放的场次与 2026 年起的记录；更早的场次难以考据，暂不整理。歌单只记直播里唱过的歌，不追求完整。
+            发现错漏或想补切片，欢迎联系站长。
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div>
+            <a class="brand" href="./index.html">
+              <span class="brand__blob" aria-hidden="true"></span>
+              <span class="brand__text"><b>小果冻</b><em>Jelly · 庄园档案</em></span>
+            </a>
+            <p class="footer__note">非官方粉丝站，与选手本人及俱乐部无隶属关系。资料整理自公开来源，如有错漏欢迎指正。</p>
+          </div>
+          <nav class="footer__nav" aria-label="页脚导航">
+            <a href="./index.html">首页</a>
+            <a href="./profile.html">档案</a>
+            <a href="./career.html">生涯</a>
+            <a href="./records.html">战绩</a>
+            <a href="./live.html">直播</a>
+            <a href="./moments.html">名场面</a>
+            <a href="./fanart.html">二创</a>
+            <a href="./about.html">关于</a>
+          </nav>
+          <div class="footer__meta">
+            <span>资料更新 <span data-updated>2026-12</span></span>
+            <span>Plain HTML / CSS / JS</span>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© <span data-year>2026</span> 庄园档案 · 小果冻粉丝站</span>
+          <span>Identity V © NetEase · 本站与官方无关</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
