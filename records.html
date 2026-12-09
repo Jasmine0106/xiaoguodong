@@ -3,13 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>赛事记录 · 小果冻 庄园档案</title>
-    <meta name="description" content="小果冻历年赛事记录：2020–2026 IVL 常规赛与总决赛成绩、深渊的呼唤 COA、其他杯赛，可按类型筛选。" />
+    <title>战绩 · 小果冻 庄园档案</title>
+    <meta name="description" content="小果冻逐场逐局战绩：每局大分小分、求生者与监管者阵容、比赛录像；以及 2020–2026 赛季成绩总览。" />
     <meta name="theme-color" content="#07080b" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23ff5c8a'/%3E%3Cstop offset='1' stop-color='%2378e1ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='10' fill='url(%23g)'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="./assets/css/style.css" />
     <script defer src="./data/profile.js"></script>
     <script defer src="./data/career.js"></script>
+    <script defer src="./data/matches.js"></script>
     <script defer src="./data/moments.js"></script>
     <script defer src="./assets/js/site.js"></script>
   </head>
@@ -29,6 +30,7 @@
           <a href="./career.html">生涯</a>
           <a href="./records.html" aria-current="page">战绩</a>
           <a href="./moments.html">名场面</a>
+          <a href="./fanart.html">二创</a>
           <a href="./about.html">关于</a>
         </nav>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" data-nav-toggle aria-label="展开导航">
@@ -42,11 +44,36 @@
         <div class="wrap">
           <header class="page-head">
             <p class="file-tag">File 04 — Records</p>
-            <h1 class="page-title">赛事记录</h1>
+            <h1 class="page-title">逐场战绩</h1>
             <p class="page-lede">
-              按公开资料整理的全部参赛记录：IVL 常规赛与总决赛的成绩、深渊的呼唤（COA）以及两站杯赛。可以用下面的筛选只看某一类。
+              一场一场、一局一局地记录：大分与小分、求生者与监管者的阵容、比赛录像。点开任意一场可以看到每一局的明细。
             </p>
           </header>
+
+          <p class="notice" id="matchNotice" hidden>
+            <strong>演示数据</strong>：下面是从表格截图录入的少量示例，用来预览展示方式。把完整赛事表格发我（xlsx / csv 都行），我会逐场导入并替换。
+          </p>
+
+          <div class="match-head">
+            <div class="match-head__title" id="matchSeason">2026 IVL 夏季赛</div>
+            <div class="summary" id="matchSummary"></div>
+          </div>
+
+          <div id="matchList"></div>
+
+          <div class="panel" style="margin-top: 22px">
+            <div class="panel__label">小果冻 · 角色使用统计（按局）</div>
+            <div class="chips" id="jellyPicks"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>赛季成绩总览<small>Season results</small></h2>
+            <span class="section-link">2020 — 2026</span>
+          </div>
 
           <div class="summary" id="recordSummary"></div>
 
@@ -59,7 +86,7 @@
 
           <div class="table-wrap">
             <table class="table">
-              <caption class="sr-only">小果冻历年赛事记录</caption>
+              <caption class="sr-only">小果冻历年赛事成绩</caption>
               <thead>
                 <tr>
                   <th scope="col">时间</th>
@@ -74,7 +101,7 @@
           </div>
 
           <p class="notice" style="margin-top: 22px">
-            记录源自第五人格 BWIKI 选手页的奖项列表，按原样保留；「阶段」为常规赛或总决赛，未标注阶段的项目按赛事整体成绩记录。资料更新至 2026-12。
+            赛季成绩源自第五人格 BWIKI 选手页的奖项列表，按原样保留；逐场明细为粉丝整理，欢迎校对。资料更新至 2026-12。
           </p>
         </div>
       </section>
@@ -96,6 +123,7 @@
             <a href="./career.html">生涯</a>
             <a href="./records.html">战绩</a>
             <a href="./moments.html">名场面</a>
+            <a href="./fanart.html">二创</a>
             <a href="./about.html">关于</a>
           </nav>
           <div class="footer__meta">
