@@ -479,15 +479,13 @@
       return String(b.date || "").localeCompare(String(a.date || ""));
     });
     const events = L.events || [];
-    const songs = [];
-    streams.forEach(function (stream) {
-      (stream.songs || []).forEach(function (song) { songs.push(song); });
-    });
+    const sung = Array.isArray(L.sung) ? L.sung : [];
+    const favorites = L.favorites || [];
 
     fill("#liveSummary", [
       { n: streams.length, l: "场次" },
-      { n: Object.keys(songs.reduce(function (acc, s) { if (s.title) acc[s.title] = 1; return acc; }, {})).length, l: "唱过的歌" },
-      { n: (L.favorites || []).length, l: "爱听的歌" },
+      { n: sung.length, l: "唱过的歌" },
+      { n: favorites.length, l: "爱听的歌" },
       { n: events.length, l: "特殊日期" },
     ].map(function (item) {
       return '<div class="summary__item"><strong>' + item.n + "</strong><span>" + item.l + "</span></div>";
@@ -499,9 +497,7 @@
           return "<li>" + esc(text) + "</li>";
         }).join("") + "</ul>"
         : '<p class="stream__empty">这一场还没有记录亮点。</p>';
-      const songsMarkup = (stream.songs || []).length
-        ? '<div class="song-list">' + stream.songs.map(songChip).join("") + "</div>"
-        : "";
+
       const clips = (stream.clips || []).length
         ? '<div class="stream__clips">' + stream.clips.map(function (clip) {
           return '<a class="chip chip--hot" href="' + esc(clip.href) + '" target="_blank" rel="noopener noreferrer">' + esc(clip.label) + " ↗</a>";
@@ -520,7 +516,7 @@
         "</summary>" +
         '<div class="stream__body">' +
         '<div class="panel__label">当天亮点</div>' + highlights +
-        (songsMarkup ? '<div class="panel__label" style="margin-top:16px">歌单</div>' + songsMarkup : "") +
+
         (clips ? '<div class="panel__label" style="margin-top:16px">切片 / 回放</div>' + clips : "") +
         (stream.note ? '<p class="stream__note">' + esc(stream.note) + "</p>" : "") +
         "</div></details>";
@@ -550,21 +546,11 @@
         "</article>";
     }).join(""));
 
-    const counts = {};
-    songs.forEach(function (song) {
-      if (!song.title) return;
-      counts[song.title] = (counts[song.title] || 0) + 1;
-    });
-    const ranked = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; });
-    const favorites = L.favorites || [];
-    fill("#songCount", (ranked.length || favorites.length)
-      ? "唱过 " + ranked.length + " 首 · 爱听 " + favorites.length + " 首"
+    fill("#songCount", (sung.length || favorites.length)
+      ? "唱过 " + sung.length + " 首 · 爱听 " + favorites.length + " 首"
       : "");
-    fill("#sungList", ranked.length
-      ? ranked.map(function (title) {
-        return '<span class="chip">' + esc(title) +
-          (counts[title] > 1 ? '<span class="song-artist">×' + counts[title] + "</span>" : "") + "</span>";
-      }).join("")
+    fill("#sungList", sung.length
+      ? sung.map(songChip).join("")
       : '<span class="chip">还没有「唱过」的记录</span>');
     fill("#favoritesList", favorites.length
       ? favorites.map(songChip).join("")
