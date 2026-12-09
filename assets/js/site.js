@@ -468,7 +468,104 @@
 
     renderSeason(0);
   }
-  /* ---------- 二创与应援 ---------- */
+  /* ---------- 直播与歌单 ---------- */
+
+  function renderLive() {
+    const L = window.LIVE;
+    if (!L) return;
+
+    fill("#liveNotice", esc(L.intro || ""));
+    const streams = (L.streams || []).slice().sort(function (a, b) {
+      return String(b.date || "").localeCompare(String(a.date || ""));
+    });
+    const events = L.events || [];
+    const songs = [];
+    streams.forEach(function (stream) {
+      (stream.songs || []).forEach(function (song) { songs.push(song); });
+    });
+
+    fill("#liveSummary", [
+      { n: streams.length, l: "场次" },
+      { n: songs.length, l: "首歌" },
+      { n: streams.filter(function (s) { return s.special; }).length, l: "特殊场次" },
+      { n: events.length, l: "特殊日期" },
+    ].map(function (item) {
+      return '<div class="summary__item"><strong>' + item.n + "</strong><span>" + item.l + "</span></div>";
+    }).join(""));
+
+    function streamMarkup(stream) {
+      const highlights = (stream.highlights || []).length
+        ? '<ul class="stream__highlights">' + stream.highlights.map(function (text) {
+          return "<li>" + esc(text) + "</li>";
+        }).join("") + "</ul>"
+        : '<p class="stream__empty">这一场还没有记录亮点。</p>';
+      const songsMarkup = (stream.songs || []).length
+        ? '<div class="song-list">' + stream.songs.map(songChip).join("") + "</div>"
+        : "";
+      const clips = (stream.clips || []).length
+        ? '<div class="stream__clips">' + stream.clips.map(function (clip) {
+          return '<a class="chip chip--hot" href="' + esc(clip.href) + '" target="_blank" rel="noopener noreferrer">' + esc(clip.label) + " ↗</a>";
+        }).join("") + "</div>"
+        : "";
+      const special = stream.special
+        ? '<span class="cp-badge cp-badge--yes">' + esc(stream.special) + "</span>"
+        : "";
+      return '<details class="stream">' +
+        "<summary>" +
+        '<span class="stream__date">' + esc(stream.date || "日期待补") + "</span>" +
+        '<span class="stream__title">' + esc(stream.title || "（未命名直播）") + "</span>" +
+        special +
+        (stream.duration ? '<span class="stream__duration">' + esc(stream.duration) + "</span>" : "") +
+        '<span class="match__arrow" aria-hidden="true">▾</span>' +
+        "</summary>" +
+        '<div class="stream__body">' +
+        '<div class="panel__label">当天亮点</div>' + highlights +
+        (songsMarkup ? '<div class="panel__label" style="margin-top:16px">歌单</div>' + songsMarkup : "") +
+        (clips ? '<div class="panel__label" style="margin-top:16px">切片 / 回放</div>' + clips : "") +
+        (stream.note ? '<p class="stream__note">' + esc(stream.note) + "</p>" : "") +
+        "</div></details>";
+    }
+
+    function songChip(song) {
+      return '<span class="chip">' + esc(song.title) +
+        (song.artist ? '<span class="song-artist">' + esc(song.artist) + "</span>" : "") + "</span>";
+    }
+
+    const list = $("#streamList");
+    if (list) {
+      list.innerHTML = streams.length
+        ? streams.map(streamMarkup).join("")
+        : '<div class="stream stream--empty">' +
+          '<p class="stream__title" style="padding: 22px 20px 6px">还没有收录直播</p>' +
+          '<p class="stream__empty" style="padding: 0 20px 22px">把有切片 / 回放的场次补进 <code>data/live.js</code> 就会出现在这里。</p>' +
+          "</div>";
+    }
+
+    fill("#eventList", events.map(function (event) {
+      return '<article class="event-card">' +
+        '<div class="event-card__top"><span class="event-card__date">' + esc(event.date) + "</span>" +
+        '<span class="event-card__type">' + esc(event.type || "") + "</span></div>" +
+        '<h3 class="event-card__name">' + esc(event.name) + "</h3>" +
+        '<p class="event-card__text">' + esc(event.text || "") + "</p>" +
+        "</article>";
+    }).join(""));
+
+    const counts = {};
+    songs.forEach(function (song) {
+      if (!song.title) return;
+      counts[song.title] = (counts[song.title] || 0) + 1;
+    });
+    const ranked = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; });
+    fill("#songCount", songs.length ? "收录 " + songs.length + " 次演唱" : "");
+    fill("#songList", ranked.length
+      ? ranked.map(function (title) {
+        return '<span class="chip">' + esc(title) +
+          (counts[title] > 1 ? '<span class="song-artist">×' + counts[title] + "</span>" : "") + "</span>";
+      }).join("")
+      : '<span class="chip">还没有歌单记录</span>');
+  }
+
+  /* ---------- 二创与应援（含 CP 向筛选） ---------- */
 
   function renderFanart() {
     const F = window.FANART;
@@ -476,51 +573,119 @@
     if (!F || !grid) return;
 
     const filters = $("#fanartFilters");
-    const cats = ["全部"].concat(F.categories || []);
-    let active = "全部";
+    const cpFilters = $("#cpFilters");
+    const ORIENT = [
+      { key: "all", label: "全部" },
+      { key: "yes", label: "CP 向" },
+      { key: "none", label: "无 CP" },
+      { key: "uncertain", label: "不确定" },
+    ];
+    let orientation = "all";
+    let cpName = "";
 
     if (filters) {
-      filters.innerHTML = cats.map(function (name, index) {
-        return '<button class="filter" type="button" data-cat="' + esc(name) + '" aria-pressed="' + (index === 0) + '">' + esc(name) + "</button>";
+      filters.innerHTML = ORIENT.map(function (item) {
+        return '<button class="filter" type="button" data-orient="' + item.key + '" aria-pressed="' + (item.key === "all") + '">' + item.label + "</button>";
       }).join("");
+    }
+
+    function cpNames() {
+      const names = {};
+      (F.items || []).forEach(function (item) {
+        if (item.cp === "yes" && item.cpName) names[item.cpName] = true;
+      });
+      return Object.keys(names);
+    }
+
+    function renderCpFilters() {
+      if (!cpFilters) return;
+      if (orientation !== "yes") {
+        cpFilters.innerHTML = "";
+        cpFilters.hidden = true;
+        return;
+      }
+      cpFilters.hidden = false;
+      const names = cpNames();
+      cpFilters.innerHTML = ['<button class="filter" type="button" data-cp="" aria-pressed="' + (cpName === "") + '">全部 CP</button>']
+        .concat(names.map(function (name) {
+          return '<button class="filter" type="button" data-cp="' + esc(name) + '" aria-pressed="' + (cpName === name) + '">' + esc(name) + "</button>";
+        })).join("");
+    }
+
+    if (filters) {
       filters.addEventListener("click", function (event) {
-        const button = event.target.closest("[data-cat]");
+        const button = event.target.closest("[data-orient]");
         if (!button) return;
-        active = button.getAttribute("data-cat");
+        orientation = button.getAttribute("data-orient");
+        cpName = "";
         Array.prototype.forEach.call(filters.querySelectorAll(".filter"), function (other) {
+          other.setAttribute("aria-pressed", String(other === button));
+        });
+        renderCpFilters();
+        paint();
+      });
+    }
+
+    if (cpFilters) {
+      cpFilters.addEventListener("click", function (event) {
+        const button = event.target.closest("[data-cp]");
+        if (!button) return;
+        cpName = button.getAttribute("data-cp");
+        Array.prototype.forEach.call(cpFilters.querySelectorAll(".filter"), function (other) {
           other.setAttribute("aria-pressed", String(other === button));
         });
         paint();
       });
     }
 
+    function cpBadge(item) {
+      if (item.cp === "yes") {
+        return '<span class="cp-badge cp-badge--yes">CP 向' + (item.cpName ? " · " + esc(item.cpName) : "") + "</span>";
+      }
+      if (item.cp === "uncertain") return '<span class="cp-badge cp-badge--uncertain">CP 待确认</span>';
+      if (item.cp === "none") return '<span class="cp-badge cp-badge--none">无 CP</span>';
+      return '<span class="cp-badge cp-badge--uncertain">CP 待标注</span>';
+    }
+
     function card(item) {
       const cover = item.src
         ? '<img src="' + esc(item.src) + '" alt="' + esc(item.title) + '" loading="lazy" />'
         : "<span>Fan Work</span>";
-      return '<article class="fanart-card">' +
+      return '<details class="fanart-card">' +
+        "<summary>" +
         '<div class="fanart-card__cover">' + cover + "</div>" +
-        '<div class="fanart-card__body">' +
+        '<div class="fanart-card__head">' +
         '<div class="fanart-card__meta"><span>' + esc(item.type) + "</span><span>" + esc(item.author || "") + "</span></div>" +
         '<h3 class="fanart-card__title">' + esc(item.title) + "</h3>" +
+        cpBadge(item) +
+        "</div>" +
+        "</summary>" +
+        '<div class="fanart-card__body">' +
         (item.note ? '<p class="fanart-card__note">' + esc(item.note) + "</p>" : "") +
         (item.href ? '<a class="fanart-card__link" href="' + esc(item.href) + '" target="_blank" rel="noopener noreferrer">前往作品 ↗</a>' : "") +
-        "</div></article>";
+        "</div></details>";
     }
 
     function placeholder(index) {
-      return '<article class="fanart-card">' +
+      return '<article class="fanart-card fanart-card--placeholder">' +
         '<div class="fanart-card__cover"><span>作品位 · 待收录</span></div>' +
-        '<div class="fanart-card__body">' +
-        '<div class="fanart-card__meta"><span>' + esc(active === "全部" ? "Any" : active) + "</span><span>#" + (index + 1) + "</span></div>" +
+        '<div class="fanart-card__head">' +
+        '<div class="fanart-card__meta"><span>Any</span><span>#' + (index + 1) + "</span></div>" +
         '<h3 class="fanart-card__title">等待收录</h3>' +
-        '<p class="fanart-card__note">站长正在搜集作品并联系作者授权，收录后会标注作者与原链接。</p>' +
+        '<span class="cp-badge cp-badge--uncertain">CP 待标注</span>' +
         "</div></article>";
     }
 
     function paint() {
       const items = (F.items || []).filter(function (item) {
-        return active === "全部" || item.type === active;
+        if (orientation === "yes") {
+          if (item.cp !== "yes") return false;
+          if (cpName && item.cpName !== cpName) return false;
+          return true;
+        }
+        if (orientation === "none") return item.cp === "none";
+        if (orientation === "uncertain") return item.cp === "uncertain" || !item.cp;
+        return true;
       });
       if (!items.length) {
         grid.innerHTML = Array.from({ length: 6 }, function (_, index) { return placeholder(index); }).join("");
@@ -529,17 +694,9 @@
       grid.innerHTML = items.map(card).join("");
     }
 
+    renderCpFilters();
     paint();
-
-    if (F.submit) {
-      fill("#fanartSubmitText", esc(F.submit.method || ""));
-      const links = [];
-      if (F.submit.weibo) links.push('<a class="chip chip--hot" href="' + esc(F.submit.weibo) + '" target="_blank" rel="noopener noreferrer">微博私信</a>');
-      if (F.submit.repo) links.push('<a class="chip" href="' + esc(F.submit.repo) + '" target="_blank" rel="noopener noreferrer">仓库 Issue</a>');
-      fill("#fanartSubmitLinks", links.join(""));
-    }
   }
-
   function init() {
     initChrome();
     const page = document.body.getAttribute("data-page");
@@ -551,6 +708,7 @@
       renderRecords();
     }
     if (page === "moments") renderMoments();
+    if (page === "live") renderLive();
     if (page === "fanart") renderFanart();
     initReveal();
   }
