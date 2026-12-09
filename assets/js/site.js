@@ -307,14 +307,182 @@
     }
   }
 
+  /* ---------- 逐场战绩 ---------- */
+
+  function renderMatches() {
+    const M = window.MATCHES;
+    const list = $("#matchList");
+    if (!M || !list) return;
+
+    if (M.demo) {
+      const notice = $("#matchNotice");
+      if (notice) notice.hidden = false;
+    }
+
+    const slots = M.survivorSlots || ["lion", "WY", "487", "Jelly", "naiyu"];
+    const matches = M.matches || [];
+    const gameCount = matches.reduce(function (sum, m) { return sum + (m.games || []).length; }, 0);
+    const wins = matches.filter(function (m) { return m.result === "win"; }).length;
+    const loses = matches.filter(function (m) { return m.result === "lose"; }).length;
+
+    fill("#matchSeason", esc(M.season) + " · " + esc(M.team));
+    fill("#matchSummary", [
+      { n: matches.length, l: "场次" },
+      { n: wins, l: "胜" },
+      { n: loses, l: "负" },
+      { n: gameCount, l: "局数" },
+    ].map(function (item) {
+      return '<div class="summary__item"><strong>' + item.n + "</strong><span>" + item.l + "</span></div>";
+    }).join(""));
+
+    const resultMap = { win: "胜", lose: "负", draw: "平" };
+
+    function matchMarkup(match) {
+      const rows = (match.games || []).map(function (game) {
+        const picks = slots.map(function (slot) {
+          const value = (game.picks || {})[slot] || "—";
+          const cls = slot === "Jelly" ? ' class="jelly"' : "";
+          return "<td" + cls + ">" + esc(value) + "</td>";
+        }).join("");
+        return "<tr>" +
+          "<td>" + esc(game.n) + "</td>" +
+          "<td>" + esc(game.big || "—") + "</td>" +
+          "<td>" + esc(game.small || "—") + "</td>" +
+          "<td>" + esc(game.survivor || "—") + "</td>" +
+          "<td>" + esc(game.hunter || "—") + "</td>" +
+          picks +
+          "<td>" + esc(game.hunterPick || "—") + "</td>" +
+          "</tr>";
+      }).join("");
+
+      const head = slots.map(function (slot) {
+        return "<th scope=\"col\">" + esc(slot) + "</th>";
+      }).join("");
+
+      const video = match.bv
+        ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + esc(match.bv) + '/" target="_blank" rel="noopener noreferrer">' + esc(match.bv) + " ↗</a></p>"
+        : "";
+
+      return '<details class="match">' +
+        "<summary>" +
+        '<span class="match__week">' + esc(match.week) + "</span>" +
+        '<span class="match__vs">vs ' + esc(match.opponent) + "</span>" +
+        '<span class="match__score">' + esc(match.score) + "</span>" +
+        '<span class="match__result match__result--' + esc(match.result || "draw") + '">' + esc(resultMap[match.result] || "—") + "</span>" +
+        '<span class="match__arrow" aria-hidden="true">▾</span>' +
+        "</summary>" +
+        '<div class="match__body">' +
+        '<div class="game-scroll"><table class="game-table">' +
+        "<thead><tr><th scope=\"col\">局</th><th scope=\"col\">大分</th><th scope=\"col\">小分</th><th scope=\"col\">人</th><th scope=\"col\">屠</th>" +
+        head + "<th scope=\"col\">监管者</th></tr></thead>" +
+        "<tbody>" + rows + "</tbody>" +
+        "</table></div>" +
+        video +
+        "</div>" +
+        "</details>";
+    }
+
+    list.innerHTML = matches.map(matchMarkup).join("");
+
+    const picks = {};
+    matches.forEach(function (match) {
+      (match.games || []).forEach(function (game) {
+        const character = game.picks && game.picks.Jelly;
+        if (character) picks[character] = (picks[character] || 0) + 1;
+      });
+    });
+    const ranked = Object.keys(picks).sort(function (a, b) { return picks[b] - picks[a]; });
+    fill("#jellyPicks", ranked.length
+      ? ranked.map(function (name) {
+        return '<span class="chip chip--hot">' + esc(name) + " × " + picks[name] + "</span>";
+      }).join("")
+      : '<span class="chip">还没有录入出场数据</span>');
+  }
+
+  /* ---------- 二创与应援 ---------- */
+
+  function renderFanart() {
+    const F = window.FANART;
+    const grid = $("#fanartGrid");
+    if (!F || !grid) return;
+
+    const filters = $("#fanartFilters");
+    const cats = ["全部"].concat(F.categories || []);
+    let active = "全部";
+
+    if (filters) {
+      filters.innerHTML = cats.map(function (name, index) {
+        return '<button class="filter" type="button" data-cat="' + esc(name) + '" aria-pressed="' + (index === 0) + '">' + esc(name) + "</button>";
+      }).join("");
+      filters.addEventListener("click", function (event) {
+        const button = event.target.closest("[data-cat]");
+        if (!button) return;
+        active = button.getAttribute("data-cat");
+        Array.prototype.forEach.call(filters.querySelectorAll(".filter"), function (other) {
+          other.setAttribute("aria-pressed", String(other === button));
+        });
+        paint();
+      });
+    }
+
+    function card(item) {
+      const cover = item.src
+        ? '<img src="' + esc(item.src) + '" alt="' + esc(item.title) + '" loading="lazy" />'
+        : "<span>Fan Work</span>";
+      return '<article class="fanart-card">' +
+        '<div class="fanart-card__cover">' + cover + "</div>" +
+        '<div class="fanart-card__body">' +
+        '<div class="fanart-card__meta"><span>' + esc(item.type) + "</span><span>" + esc(item.author || "") + "</span></div>" +
+        '<h3 class="fanart-card__title">' + esc(item.title) + "</h3>" +
+        (item.note ? '<p class="fanart-card__note">' + esc(item.note) + "</p>" : "") +
+        (item.href ? '<a class="fanart-card__link" href="' + esc(item.href) + '" target="_blank" rel="noopener noreferrer">前往作品 ↗</a>' : "") +
+        "</div></article>";
+    }
+
+    function placeholder(index) {
+      return '<article class="fanart-card">' +
+        '<div class="fanart-card__cover"><span>作品位 · 待收录</span></div>' +
+        '<div class="fanart-card__body">' +
+        '<div class="fanart-card__meta"><span>' + esc(active === "全部" ? "Any" : active) + "</span><span>#" + (index + 1) + "</span></div>" +
+        '<h3 class="fanart-card__title">等待收录</h3>' +
+        '<p class="fanart-card__note">站长正在搜集作品并联系作者授权，收录后会标注作者与原链接。</p>' +
+        "</div></article>";
+    }
+
+    function paint() {
+      const items = (F.items || []).filter(function (item) {
+        return active === "全部" || item.type === active;
+      });
+      if (!items.length) {
+        grid.innerHTML = Array.from({ length: 6 }, function (_, index) { return placeholder(index); }).join("");
+        return;
+      }
+      grid.innerHTML = items.map(card).join("");
+    }
+
+    paint();
+
+    if (F.submit) {
+      fill("#fanartSubmitText", esc(F.submit.method || ""));
+      const links = [];
+      if (F.submit.weibo) links.push('<a class="chip chip--hot" href="' + esc(F.submit.weibo) + '" target="_blank" rel="noopener noreferrer">微博私信</a>');
+      if (F.submit.repo) links.push('<a class="chip" href="' + esc(F.submit.repo) + '" target="_blank" rel="noopener noreferrer">仓库 Issue</a>');
+      fill("#fanartSubmitLinks", links.join(""));
+    }
+  }
+
   function init() {
     initChrome();
     const page = document.body.getAttribute("data-page");
     if (page === "home") renderHome();
     if (page === "profile") renderProfile();
     if (page === "career") renderCareer();
-    if (page === "records") renderRecords();
+    if (page === "records") {
+      renderMatches();
+      renderRecords();
+    }
     if (page === "moments") renderMoments();
+    if (page === "fanart") renderFanart();
     initReveal();
   }
 
