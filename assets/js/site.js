@@ -1,3 +1,10 @@
+// QQ / QQ 浏览器内置内核对「渐变裁切文字」支持不稳，标一下，CSS 会退回纯色标题
+(function () {
+  var ua = navigator.userAgent || "";
+  if (/MQQBrowser|QQBrowser|QQ\//i.test(ua)) {
+    document.documentElement.classList.add("is-qq");
+  }
+})();
 // 小果冻 · 庄园档案 —— 公共脚本
 // 根据 <body data-page="..."> 渲染对应页面，数据来自 data/*.js
 
