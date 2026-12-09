@@ -12,8 +12,9 @@
 //     duration    时长（可留空）
 //     special     特殊日期标记（如「生日回」「周年」「连麦活动」），普通场次留空
 //     highlights  当天亮点，字符串数组
-//     songs       歌单：[{ title, artist, note }]
+//     songs       这一场「他唱过」的歌：[{ title, artist, note }]
 //     clips       切片：[{ label, href }]
+//   favorites[] 他爱听的歌（个人歌单，不分场次）：[{ title, artist, note }]
 //   events[]   特殊日期与大型活动（生日 / 登场纪念 / 转会 / 活动等）
 
 window.LIVE = {
@@ -31,6 +32,10 @@ window.LIVE = {
     //   songs: [{ title: "歌名", artist: "原唱", note: "副歌部分" }],
     //   clips: [{ label: "切片标题", href: "https://www.bilibili.com/video/BVxxxx" }],
     // },
+  ],
+  favorites: [
+    // 他爱听的歌，一条一首：
+    // { title: "歌名", artist: "歌手", note: "从哪知道的 / 为什么喜欢（可留空）" },
   ],
   events: [
     {
