@@ -45,15 +45,15 @@ window.LIVE = {
   ],
   // 他爱听的歌（只记歌名，不追求歌手/场次细节）
   favorites: [
-    { title: "一程山路", artist: "", note: "" },
-    { title: "知我", artist: "", note: "" },
-    { title: "壁上观", artist: "", note: "" },
-    { title: "追光者", artist: "", note: "" },
-    { title: "盛夏的果实", artist: "", note: "" },
-    { title: "不染", artist: "", note: "" },
-    { title: "东北民谣", artist: "", note: "" },
-    { title: "一荤一素", artist: "", note: "" },
-    { title: "呓语", artist: "", note: "" },
+    { title: "一程山路", artist: "毛不易", note: "" },
+    { title: "知我", artist: "国风堂、哦漏", note: "" },
+    { title: "壁上观", artist: "刘宇", note: "" },
+    { title: "追光者", artist: "岑宁儿", note: "" },
+    { title: "盛夏的果实", artist: "莫文蔚", note: "" },
+    { title: "不染", artist: "毛不易", note: "" },
+    { title: "东北民谣", artist: "毛不易", note: "" },
+    { title: "一荤一素", artist: "毛不易", note: "" },
+    { title: "呓语", artist: "毛不易", note: "" },
   ],
   events: [
     {
