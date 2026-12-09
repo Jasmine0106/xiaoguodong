@@ -452,6 +452,7 @@ button {
   background: var(--line-2);
 }
 
+/* 标题默认纯色：QQ / 微信等内置浏览器如果裁切失败也一定能看清 */
 .hero__name {
   margin-top: 14px;
   font-family: var(--font-display);
@@ -459,10 +460,21 @@ button {
   font-size: clamp(58px, 11vw, 132px);
   line-height: 1;
   letter-spacing: 0.02em;
-  background: linear-gradient(100deg, #ffffff 30%, #ffd8e4 52%, #b6f2ff 78%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #f2f4f8;
+  text-shadow: 0 0 48px rgba(255, 92, 138, 0.18);
+}
+
+/* 渐变文字是「渐进增强」：仅在支持 background-clip: text、且不是 QQ 内核时启用；
+   不支持的内核留纯色文字，避免 color: transparent 导致字看不见 */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  html:not(.is-qq) .hero__name {
+    background: linear-gradient(100deg, #ffffff 30%, #ffd8e4 52%, #b6f2ff 78%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
+  }
 }
 
 .hero__latin {
