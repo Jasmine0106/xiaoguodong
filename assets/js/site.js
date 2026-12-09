@@ -689,6 +689,135 @@
     renderCpFilters();
     paint();
   }
+  /* ---------- 角色书与六维 ---------- */
+
+  function characterUsage() {
+    const counts = {};
+    const seasons = (window.SEASONS && window.SEASONS.seasons) || [];
+    seasons.forEach(function (season) {
+      (season.matches || []).forEach(function (match) {
+        (match.games || []).forEach(function (game) {
+          let name = game.jelly;
+          if (!name) return;
+          if (name === "机械") name = "机械师";
+          counts[name] = (counts[name] || 0) + 1;
+        });
+      });
+    });
+    return counts;
+  }
+
+  function renderCharacters() {
+    const data = window.CHARACTERS;
+    const grid = $("#characterGrid");
+    if (!data || !grid) return;
+
+    const counts = characterUsage();
+    const total = Object.keys(counts).reduce(function (sum, key) { return sum + counts[key]; }, 0);
+    const list = (data.characters || []).slice().sort(function (a, b) {
+      if (!!b.signature !== !!a.signature) return b.signature ? 1 : -1;
+      return (counts[b.name] || 0) - (counts[a.name] || 0);
+    });
+
+    fill("#characterNote", esc(data.note || ""));
+    fill("#characterCount", "共 " + list.length + " 个角色 · 已记录 " + total + " 局");
+
+    grid.innerHTML = list.map(function (character, index) {
+      const used = counts[character.name] || 0;
+      const roles = (character.roles || []).map(function (role) {
+        return '<span class="chip chip--role">' + esc(role) + "</span>";
+      }).join("");
+      return '<article class="character-card' + (character.signature ? " character-card--signature" : "") + '" data-reveal style="transition-delay:' + index * 40 + 'ms">' +
+        '<div class="character-card__top">' +
+        '<span class="character-card__side">' + esc(character.side || "求生者") + "</span>" +
+        (character.signature ? '<span class="character-card__star">招牌</span>' : "") +
+        "</div>" +
+        '<h3 class="character-card__name">' + esc(character.name) + "</h3>" +
+        '<div class="character-card__roles">' + roles + "</div>" +
+        '<p class="character-card__note">' + esc(character.note || "") + "</p>" +
+        '<div class="character-card__meta"><span class="character-card__count">使用 <strong>' + used + "</strong> 局</span></div>" +
+        "</article>";
+    }).join("");
+  }
+
+  function renderRadar() {
+    const data = window.RADAR;
+    const chart = $("#radarChart");
+    const listBox = $("#radarList");
+    if (!data || !chart) return;
+
+    const dims = data.dims || [];
+    if (!dims.length) return;
+    fill("#radarNote", esc(data.note || ""));
+
+    const size = 420;
+    const cx = size / 2;
+    const cy = size / 2;
+    const radius = 138;
+    const n = dims.length;
+
+    function point(i, ratio) {
+      const angle = -Math.PI / 2 + (i * 2 * Math.PI) / n;
+      return {
+        x: cx + Math.cos(angle) * radius * ratio,
+        y: cy + Math.sin(angle) * radius * ratio,
+        angle: angle,
+      };
+    }
+
+    const rings = [0.25, 0.5, 0.75, 1].map(function (ratio) {
+      const points = dims.map(function (_, i) {
+        const p = point(i, ratio);
+        return p.x.toFixed(1) + "," + p.y.toFixed(1);
+      }).join(" ");
+      return '<polygon points="' + points + '" fill="none" stroke="rgba(255,255,255,' + (ratio === 1 ? "0.28" : "0.1") + ')" stroke-width="1" />';
+    }).join("");
+
+    const axes = dims.map(function (_, i) {
+      const p = point(i, 1);
+      return '<line x1="' + cx + '" y1="' + cy + '" x2="' + p.x.toFixed(1) + '" y2="' + p.y.toFixed(1) + '" stroke="rgba(255,255,255,0.12)" stroke-width="1" />';
+    }).join("");
+
+    const valuePoints = dims.map(function (dim, i) {
+      const ratio = Math.max(0, Math.min(100, Number(dim.value) || 0)) / 100;
+      const p = point(i, ratio);
+      return p;
+    });
+    const polygon = valuePoints.map(function (p) { return p.x.toFixed(1) + "," + p.y.toFixed(1); }).join(" ");
+    const dots = valuePoints.map(function (p) {
+      return '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="3.4" fill="#ffd0de" stroke="#ff5c8a" stroke-width="1.4" />';
+    }).join("");
+
+    const labels = dims.map(function (dim, i) {
+      const p = point(i, 1.19);
+      const anchor = Math.abs(p.x - cx) < 6 ? "middle" : (p.x > cx ? "start" : "end");
+      const dy = p.y < cy - 10 ? "-2" : p.y > cy + 10 ? "12" : "5";
+      const valueText = Math.round(Number(dim.value) || 0);
+      return '<text x="' + p.x.toFixed(1) + '" y="' + p.y.toFixed(1) + '" text-anchor="' + anchor + '" dy="' + dy + '" fill="#dfe3ea" font-size="13" font-family="system-ui, sans-serif">' +
+        esc(dim.label) + '<tspan fill="#ff9cb6" font-size="11"> ' + valueText + "</tspan></text>";
+    }).join("");
+
+    chart.innerHTML =
+      '<svg viewBox="0 0 ' + size + " " + size + '" role="img" aria-label="六维雷达图：' + dims.map(function (d) { return d.label + " " + d.value; }).join("，") + '">' +
+      "<defs><linearGradient id=\"radarFill\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">" +
+      '<stop offset="0" stop-color="rgba(255,92,138,0.42)" /><stop offset="1" stop-color="rgba(120,225,255,0.34)" /></linearGradient></defs>' +
+      rings + axes +
+      '<polygon points="' + polygon + '" fill="url(#radarFill)" stroke="#ff8fb0" stroke-width="2" stroke-linejoin="round" />' +
+      dots + labels +
+      "</svg>";
+
+    if (listBox) {
+      listBox.innerHTML = dims.map(function (dim) {
+        const value = Math.max(0, Math.min(100, Number(dim.value) || 0));
+        return '<div class="radar-item">' +
+          '<div class="radar-item__head"><span class="radar-item__label">' + esc(dim.label) + "</span>" +
+          '<span class="radar-item__value">' + value + "</span></div>" +
+          '<div class="radar-item__bar"><span style="width:' + value + '%"></span></div>' +
+          (dim.note ? '<p class="radar-item__note">' + esc(dim.note) + "</p>" : "") +
+          "</div>";
+      }).join("");
+    }
+  }
   function init() {
     initChrome();
     const page = document.body.getAttribute("data-page");
@@ -702,6 +831,7 @@
     if (page === "moments") renderMoments();
     if (page === "live") renderLive();
     if (page === "fanart") renderFanart();
+    if (page === "characters") { renderCharacters(); renderRadar(); }
     initReveal();
   }
 
