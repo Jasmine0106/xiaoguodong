@@ -43,9 +43,17 @@ window.LIVE = {
     { title: "同花顺", artist: "韦礼安", note: "" },
     { title: "心墙", artist: "郭静", note: "" },
   ],
-  // 他爱听的歌
+  // 他爱听的歌（只记歌名，不追求歌手/场次细节）
   favorites: [
-    // { title: "歌名", artist: "歌手", note: "备注（可留空）" },
+    { title: "一程山路", artist: "", note: "" },
+    { title: "知我", artist: "", note: "" },
+    { title: "壁上观", artist: "", note: "" },
+    { title: "追光者", artist: "", note: "" },
+    { title: "盛夏的果实", artist: "", note: "" },
+    { title: "不染", artist: "", note: "" },
+    { title: "东北民谣", artist: "", note: "" },
+    { title: "一荤一素", artist: "", note: "" },
+    { title: "呓语", artist: "", note: "" },
   ],
   events: [
     {
