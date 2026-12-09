@@ -307,98 +307,167 @@
     }
   }
 
-  /* ---------- 逐场战绩 ---------- */
+  /* ---------- 逐场战绩（按赛季） ---------- */
 
-  function renderMatches() {
-    const M = window.MATCHES;
+  function renderSeasons() {
+    const data = window.SEASONS;
+    const tabs = $("#seasonTabs");
     const list = $("#matchList");
-    if (!M || !list) return;
+    if (!data || !tabs || !list) return;
 
-    if (M.demo) {
-      const notice = $("#matchNotice");
-      if (notice) notice.hidden = false;
+    const seasons = data.seasons || [];
+    if (!seasons.length) return;
+
+    function parseScore(text) {
+      const match = /^(\d+):(\d+)$/.exec(String(text || "").trim());
+      if (!match) return null;
+      return { a: Number(match[1]), b: Number(match[2]) };
     }
 
-    const slots = M.survivorSlots || ["lion", "WY", "487", "Jelly", "naiyu"];
-    const matches = M.matches || [];
-    const gameCount = matches.reduce(function (sum, m) { return sum + (m.games || []).length; }, 0);
-    const wins = matches.filter(function (m) { return m.result === "win"; }).length;
-    const loses = matches.filter(function (m) { return m.result === "lose"; }).length;
+    function matchStats(match) {
+      let wins = 0;
+      let losses = 0;
+      let draws = 0;
+      let ours = 0;
+      let theirs = 0;
+      (match.games || []).forEach(function (game) {
+        const pair = parseScore(game.total);
+        if (!pair) return;
+        ours += pair.a;
+        theirs += pair.b;
+        if (pair.a > pair.b) wins++;
+        else if (pair.a < pair.b) losses++;
+        else draws++;
+      });
+      return { wins: wins, losses: losses, draws: draws, ours: ours, theirs: theirs };
+    }
 
-    fill("#matchSeason", esc(M.season) + " · " + esc(M.team));
-    fill("#matchSummary", [
-      { n: matches.length, l: "场次" },
-      { n: wins, l: "胜" },
-      { n: loses, l: "负" },
-      { n: gameCount, l: "局数" },
-    ].map(function (item) {
-      return '<div class="summary__item"><strong>' + item.n + "</strong><span>" + item.l + "</span></div>";
-    }).join(""));
+    // 胜负判定：先比大分（局胜负），大分相同再比小分（总分）
+    function matchResult(match) {
+      const stats = matchStats(match);
+      if (stats.wins !== stats.losses) return stats.wins > stats.losses ? "win" : "lose";
+      if (stats.ours > stats.theirs) return "win";
+      if (stats.ours < stats.theirs) return "lose";
+      return "draw";
+    }
 
-    const resultMap = { win: "胜", lose: "负", draw: "平" };
+    function resultLabel(result) {
+      return result === "win" ? "胜" : result === "lose" ? "负" : "平";
+    }
 
     function matchMarkup(match) {
+      const stats = matchStats(match);
+      const result = matchResult(match);
+      const scoreText = stats.ours + " : " + stats.theirs;
+      const bigText = stats.wins + " : " + stats.losses + (stats.draws ? "（" + stats.draws + " 平）" : "");
       const rows = (match.games || []).map(function (game) {
-        const picks = slots.map(function (slot) {
-          const value = (game.picks || {})[slot] || "—";
-          const cls = slot === "Jelly" ? ' class="jelly"' : "";
-          return "<td" + cls + ">" + esc(value) + "</td>";
-        }).join("");
+        const jelly = game.jelly
+          ? '<td class="jelly">' + esc(game.jelly) + "</td>"
+          : '<td class="muted">—</td>';
         return "<tr>" +
-          "<td>" + esc(game.n) + "</td>" +
-          "<td>" + esc(game.big || "—") + "</td>" +
-          "<td>" + esc(game.small || "—") + "</td>" +
-          "<td>" + esc(game.survivor || "—") + "</td>" +
-          "<td>" + esc(game.hunter || "—") + "</td>" +
-          picks +
-          "<td>" + esc(game.hunterPick || "—") + "</td>" +
+          "<td>BO" + esc(game.n) + "</td>" +
+          "<td>" + esc(game.survivor) + "</td>" +
+          "<td>" + esc(game.hunter) + "</td>" +
+          "<td>" + esc(game.total) + "</td>" +
+          jelly +
           "</tr>";
       }).join("");
-
-      const head = slots.map(function (slot) {
-        return "<th scope=\"col\">" + esc(slot) + "</th>";
-      }).join("");
-
       const video = match.bv
         ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + esc(match.bv) + '/" target="_blank" rel="noopener noreferrer">' + esc(match.bv) + " ↗</a></p>"
         : "";
-
       return '<details class="match">' +
         "<summary>" +
         '<span class="match__week">' + esc(match.week) + "</span>" +
         '<span class="match__vs">vs ' + esc(match.opponent) + "</span>" +
-        '<span class="match__score">' + esc(match.score) + "</span>" +
-        '<span class="match__result match__result--' + esc(match.result || "draw") + '">' + esc(resultMap[match.result] || "—") + "</span>" +
+        '<span class="match__stage">' + esc(match.phase || "") + "</span>" +
+        '<span class="match__score">' + scoreText + "</span>" +
+        '<span class="match__result match__result--' + result + '">' + resultLabel(result) + "</span>" +
         '<span class="match__arrow" aria-hidden="true">▾</span>' +
         "</summary>" +
         '<div class="match__body">' +
+        '<p class="match__big">大分 ' + bigText + " · 小分 " + scoreText + (match.mvp ? ' · <span class="mvp">MVP ' + esc(match.mvp) + "</span>" : "") + "</p>" +
         '<div class="game-scroll"><table class="game-table">' +
-        "<thead><tr><th scope=\"col\">局</th><th scope=\"col\">大分</th><th scope=\"col\">小分</th><th scope=\"col\">人</th><th scope=\"col\">屠</th>" +
-        head + "<th scope=\"col\">监管者</th></tr></thead>" +
-        "<tbody>" + rows + "</tbody>" +
-        "</table></div>" +
+        '<thead><tr><th scope="col">局</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th></tr></thead>' +
+        "<tbody>" + rows + "</tbody></table></div>" +
         video +
-        "</div>" +
-        "</details>";
+        "</div></details>";
     }
 
-    list.innerHTML = matches.map(matchMarkup).join("");
-
-    const picks = {};
-    matches.forEach(function (match) {
-      (match.games || []).forEach(function (game) {
-        const character = game.picks && game.picks.Jelly;
-        if (character) picks[character] = (picks[character] || 0) + 1;
+    function seasonStats(season) {
+      const matches = season.matches || [];
+      let wins = 0;
+      let loses = 0;
+      let draws = 0;
+      let games = 0;
+      matches.forEach(function (match) {
+        const result = matchResult(match);
+        if (result === "win") wins++;
+        else if (result === "lose") loses++;
+        else draws++;
+        games += (match.games || []).length;
       });
-    });
-    const ranked = Object.keys(picks).sort(function (a, b) { return picks[b] - picks[a]; });
-    fill("#jellyPicks", ranked.length
-      ? ranked.map(function (name) {
-        return '<span class="chip chip--hot">' + esc(name) + " × " + picks[name] + "</span>";
-      }).join("")
-      : '<span class="chip">还没有录入出场数据</span>');
-  }
+      return { matches: matches.length, wins: wins, loses: loses, draws: draws, games: games };
+    }
 
+    function renderSeason(index) {
+      const season = seasons[index];
+      const stats = seasonStats(season);
+
+      Array.prototype.forEach.call(tabs.querySelectorAll(".filter"), function (button, i) {
+        button.setAttribute("aria-pressed", String(i === index));
+      });
+
+      const roster = season.roster || {};
+      const bits = [];
+      bits.push('<div class="season-meta__item"><span class="season-meta__k">队伍</span><strong>' + esc(season.team || "") + "</strong></div>");
+      if ((roster.survivors || []).length) {
+        bits.push('<div class="season-meta__item"><span class="season-meta__k">求生者</span><strong>' + esc(roster.survivors.join(" / ")) + "</strong></div>");
+      }
+      if ((roster.hunters || []).length) {
+        bits.push('<div class="season-meta__item"><span class="season-meta__k">监管者</span><strong>' + esc(roster.hunters.join(" / ")) + "</strong></div>");
+      }
+      fill("#seasonMeta",
+        '<div class="season-meta__grid">' + bits.join("") + "</div>" +
+        (season.stage ? '<p class="season-meta__note">' + esc(season.stage) + "</p>" : "")
+      );
+
+      fill("#matchSummary", [
+        { n: stats.matches, l: "场次" },
+        { n: stats.wins, l: "胜" },
+        { n: stats.loses, l: "负" },
+        { n: stats.games, l: "局数" },
+      ].map(function (item) {
+        return '<div class="summary__item"><strong>' + item.n + "</strong><span>" + item.l + "</span></div>";
+      }).join(""));
+
+      list.innerHTML = (season.matches || []).map(matchMarkup).join("");
+
+      const picks = {};
+      (season.matches || []).forEach(function (match) {
+        (match.games || []).forEach(function (game) {
+          if (game.jelly) picks[game.jelly] = (picks[game.jelly] || 0) + 1;
+        });
+      });
+      const ranked = Object.keys(picks).sort(function (a, b) { return picks[b] - picks[a]; });
+      fill("#jellyPicks", ranked.length
+        ? ranked.map(function (name) {
+          return '<span class="chip chip--hot">' + esc(name) + " × " + picks[name] + "</span>";
+        }).join("")
+        : '<span class="chip">这个赛季还没有录入角色数据</span>');
+    }
+
+    tabs.innerHTML = seasons.map(function (season, index) {
+      return '<button class="filter" type="button" data-season="' + index + '" aria-pressed="' + (index === 0) + '">' + esc(season.short || season.name) + "</button>";
+    }).join("");
+
+    tabs.addEventListener("click", function (event) {
+      const button = event.target.closest("[data-season]");
+      if (!button) return;
+      renderSeason(Number(button.getAttribute("data-season")));
+    });
+
+    renderSeason(0);
+  }
   /* ---------- 二创与应援 ---------- */
 
   function renderFanart() {
@@ -478,7 +547,7 @@
     if (page === "profile") renderProfile();
     if (page === "career") renderCareer();
     if (page === "records") {
-      renderMatches();
+      renderSeasons();
       renderRecords();
     }
     if (page === "moments") renderMoments();
