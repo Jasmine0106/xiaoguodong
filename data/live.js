@@ -34,7 +34,14 @@ window.LIVE = {
   ],
   // 他唱过的歌（不写日期）
   sung: [
-    // { title: "歌名", artist: "原唱", note: "哪场唱的 / 备注（可留空）" },
+    { title: "有点甜", artist: "汪苏泷、By2", note: "" },
+    { title: "女孩", artist: "韦礼安", note: "" },
+    { title: "雨爱", artist: "杨丞琳", note: "" },
+    { title: "特别的人", artist: "方大同", note: "" },
+    { title: "九张机", artist: "叶炫清", note: "" },
+    { title: "如果可以", artist: "韦礼安", note: "" },
+    { title: "同花顺", artist: "韦礼安", note: "" },
+    { title: "心墙", artist: "郭静", note: "" },
   ],
   // 他爱听的歌
   favorites: [
