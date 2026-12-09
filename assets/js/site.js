@@ -826,6 +826,58 @@
       }).join("");
     }
   }
+  /* ---------- 当前赛季 ---------- */
+
+  function renderCurrentSeason() {
+    const S = window.SEASON;
+    if (!S) return;
+
+    fill("#seasonNotice", esc(S.note || ""));
+
+    const info = [
+      ["赛季", S.name],
+      ["队伍", S.team],
+      ["阶段", S.phase],
+      ["更新", S.updated],
+    ];
+    fill("#seasonInfo", info.map(function (pair) {
+      return '<div class="info-row"><dt>' + esc(pair[0]) + "</dt><dd>" +
+        (pair[1] ? esc(pair[1]) : '<span class="empty-hint">待补充</span>') + "</dd></div>";
+    }).join(""));
+
+    const stats = S.stats || [];
+    fill("#seasonStats", stats.length
+      ? stats.map(function (item) {
+        return '<div class="summary__item"><strong>' + esc(item.value) + "</strong><span>" + esc(item.label) + "</span></div>";
+      }).join("")
+      : '<span class="empty-hint">待补充：上场局数、胜率、常用角色、里程碑……</span>');
+
+    const rows = S.schedule || [];
+    fill("#seasonSchedule", rows.length
+      ? rows.map(function (row) {
+        return "<tr>" +
+          '<td class="t-year">' + esc(row.date || "—") + "</td>" +
+          '<td class="t-event">' + esc(row.opponent || "—") + "</td>" +
+          '<td class="t-stage">' + esc(row.score || "—") + "</td>" +
+          '<td><span class="' + (String(row.result || "").indexOf("胜") >= 0 ? "result result--champion" : String(row.result || "").indexOf("负") >= 0 ? "result result--runner" : "result") + '">' + esc(row.result || "—") + "</span></td>" +
+          "</tr>";
+      }).join("")
+      : '<tr><td class="table__empty" colspan="4">还没有录入赛程，等内容定下来再填。</td></tr>');
+    fill("#seasonScheduleCount", rows.length ? rows.length + " 场" : "");
+
+    const highlights = S.highlights || [];
+    fill("#seasonHighlights", highlights.length
+      ? highlights.map(function (item, index) {
+        return '<div class="panel" data-reveal style="transition-delay:' + index * 50 + 'ms">' +
+          '<div class="panel__label">' + esc(item.title) + "</div>" +
+          '<p class="moment__text">' + esc(item.text || "") + "</p></div>";
+      }).join("")
+      : ["赛季看点", "值得记录的对局", "想说的话"].map(function (title, index) {
+        return '<div class="panel" data-reveal style="transition-delay:' + index * 50 + 'ms">' +
+          '<div class="panel__label">' + title + "</div>" +
+          '<p class="moment__text empty-hint">待补充。</p></div>';
+      }).join(""));
+  }
   function init() {
     initChrome();
     const page = document.body.getAttribute("data-page");
@@ -840,6 +892,7 @@
     if (page === "live") renderLive();
     if (page === "fanart") renderFanart();
     if (page === "characters") { renderCharacters(); renderRadar(); }
+    if (page === "season") renderCurrentSeason();
     initReveal();
   }
 
