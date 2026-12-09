@@ -1360,12 +1360,75 @@ button {
 
 .match > summary {
   display: grid;
-  grid-template-columns: 64px minmax(0, 1fr) auto auto 18px;
+  grid-template-columns: 64px minmax(0, 1fr) auto auto auto 18px;
   gap: 12px;
   align-items: center;
   padding: 15px 20px;
   cursor: pointer;
   list-style: none;
+}
+
+.match__stage {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  color: var(--ink-3);
+  text-transform: uppercase;
+}
+
+.season-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.season-meta {
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.season-meta__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+
+.season-meta__item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+
+.season-meta__k {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.season-meta__item strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.season-meta__note {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--ink-3);
+}
+
+.mvp {\n  color: var(--gold);\n  font-weight: 600;\n}\n\n.game-table td.muted {
+  color: var(--ink-3);
 }
 
 .match > summary::-webkit-details-marker {
