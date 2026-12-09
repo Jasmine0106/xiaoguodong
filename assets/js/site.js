@@ -564,77 +564,35 @@
       : '<span class="chip">还没有「爱听」的歌单</span>');
   }
 
-  /* ---------- 二创与应援（含 CP 向筛选） ---------- */
+  /* ---------- 二创与应援：一级分类 + 二级 CP 情况 + 具体 CP ---------- */
 
   function renderFanart() {
     const F = window.FANART;
     const grid = $("#fanartGrid");
     if (!F || !grid) return;
 
-    const filters = $("#fanartFilters");
-    const cpFilters = $("#cpFilters");
+    const catBox = $("#fanartFilters");
+    const orientBox = $("#cpFilters");
+    const cpNameBox = $("#cpNameFilters");
+    const items = F.items || [];
+
+    const CATS = ["全部"].concat(F.categories || []);
     const ORIENT = [
       { key: "all", label: "全部" },
       { key: "yes", label: "CP 向" },
       { key: "none", label: "无 CP" },
       { key: "uncertain", label: "不确定" },
     ];
+    let category = "全部";
     let orientation = "all";
     let cpName = "";
 
-    if (filters) {
-      filters.innerHTML = ORIENT.map(function (item) {
-        return '<button class="filter" type="button" data-orient="' + item.key + '" aria-pressed="' + (item.key === "all") + '">' + item.label + "</button>";
-      }).join("");
-    }
-
     function cpNames() {
       const names = {};
-      (F.items || []).forEach(function (item) {
+      items.forEach(function (item) {
         if (item.cp === "yes" && item.cpName) names[item.cpName] = true;
       });
-      return Object.keys(names);
-    }
-
-    function renderCpFilters() {
-      if (!cpFilters) return;
-      if (orientation !== "yes") {
-        cpFilters.innerHTML = "";
-        cpFilters.hidden = true;
-        return;
-      }
-      cpFilters.hidden = false;
-      const names = cpNames();
-      cpFilters.innerHTML = ['<button class="filter" type="button" data-cp="" aria-pressed="' + (cpName === "") + '">全部 CP</button>']
-        .concat(names.map(function (name) {
-          return '<button class="filter" type="button" data-cp="' + esc(name) + '" aria-pressed="' + (cpName === name) + '">' + esc(name) + "</button>";
-        })).join("");
-    }
-
-    if (filters) {
-      filters.addEventListener("click", function (event) {
-        const button = event.target.closest("[data-orient]");
-        if (!button) return;
-        orientation = button.getAttribute("data-orient");
-        cpName = "";
-        Array.prototype.forEach.call(filters.querySelectorAll(".filter"), function (other) {
-          other.setAttribute("aria-pressed", String(other === button));
-        });
-        renderCpFilters();
-        paint();
-      });
-    }
-
-    if (cpFilters) {
-      cpFilters.addEventListener("click", function (event) {
-        const button = event.target.closest("[data-cp]");
-        if (!button) return;
-        cpName = button.getAttribute("data-cp");
-        Array.prototype.forEach.call(cpFilters.querySelectorAll(".filter"), function (other) {
-          other.setAttribute("aria-pressed", String(other === button));
-        });
-        paint();
-      });
+      return Object.keys(names).sort();
     }
 
     function cpBadge(item) {
@@ -666,17 +624,19 @@
     }
 
     function placeholder(index) {
+      const label = category === "全部" ? "Any" : category;
       return '<article class="fanart-card fanart-card--placeholder">' +
         '<div class="fanart-card__cover"><span>作品位 · 待收录</span></div>' +
         '<div class="fanart-card__head">' +
-        '<div class="fanart-card__meta"><span>Any</span><span>#' + (index + 1) + "</span></div>" +
+        '<div class="fanart-card__meta"><span>' + esc(label) + "</span><span>#" + (index + 1) + "</span></div>" +
         '<h3 class="fanart-card__title">等待收录</h3>' +
         '<span class="cp-badge cp-badge--uncertain">CP 待标注</span>' +
         "</div></article>";
     }
 
     function paint() {
-      const items = (F.items || []).filter(function (item) {
+      const filtered = items.filter(function (item) {
+        if (category !== "全部" && item.type !== category) return false;
         if (orientation === "yes") {
           if (item.cp !== "yes") return false;
           if (cpName && item.cpName !== cpName) return false;
@@ -686,152 +646,74 @@
         if (orientation === "uncertain") return item.cp === "uncertain" || !item.cp;
         return true;
       });
-      if (!items.length) {
-        grid.innerHTML = Array.from({ length: 6 }, function (_, index) { return placeholder(index); }).join("");
+      grid.innerHTML = filtered.length
+        ? filtered.map(card).join("")
+        : Array.from({ length: 6 }, function (_, index) { return placeholder(index); }).join("");
+    }
+
+    function renderCpNames() {
+      if (!cpNameBox) return;
+      if (orientation !== "yes") {
+        cpNameBox.hidden = true;
+        cpNameBox.innerHTML = "";
+        cpName = "";
         return;
       }
-      grid.innerHTML = items.map(card).join("");
+      cpNameBox.hidden = false;
+      const names = cpNames();
+      cpNameBox.innerHTML =
+        '<button class="filter" type="button" data-cp="" aria-pressed="' + (cpName === "") + '">全部 CP</button>' +
+        names.map(function (name) {
+          return '<button class="filter" type="button" data-cp="' + esc(name) + '" aria-pressed="' + (cpName === name) + '">' + esc(name) + "</button>";
+        }).join("") +
+        (names.length ? "" : '<span class="empty-hint" style="align-self: center">还没有标记具体 CP 的作品</span>');
     }
 
-    renderCpFilters();
-    paint();
-  }
-  /* ---------- 角色书与六维 ---------- */
-
-  function characterUsage() {
-    const counts = {};
-    const seasons = (window.SEASONS && window.SEASONS.seasons) || [];
-    seasons.forEach(function (season) {
-      (season.matches || []).forEach(function (match) {
-        (match.games || []).forEach(function (game) {
-          let name = game.jelly;
-          if (!name) return;
-          if (name === "机械") name = "机械师";
-          counts[name] = (counts[name] || 0) + 1;
+    if (catBox) {
+      catBox.innerHTML = CATS.map(function (name, index) {
+        return '<button class="filter" type="button" data-cat="' + esc(name) + '" aria-pressed="' + (index === 0) + '">' + esc(name) + "</button>";
+      }).join("");
+      catBox.addEventListener("click", function (event) {
+        const button = event.target.closest("[data-cat]");
+        if (!button) return;
+        category = button.getAttribute("data-cat");
+        Array.prototype.forEach.call(catBox.querySelectorAll(".filter"), function (other) {
+          other.setAttribute("aria-pressed", String(other === button));
         });
+        paint();
       });
-    });
-    return counts;
-  }
-
-  function renderCharacters() {
-    const data = window.CHARACTERS;
-    const grid = $("#characterGrid");
-    if (!data || !grid) return;
-
-    const counts = characterUsage();
-    const total = Object.keys(counts).reduce(function (sum, key) { return sum + counts[key]; }, 0);
-    const list = (data.characters || []).slice().sort(function (a, b) {
-      if (!!b.signature !== !!a.signature) return b.signature ? 1 : -1;
-      return (counts[b.name] || 0) - (counts[a.name] || 0);
-    });
-
-    fill("#characterNote", esc(data.note || ""));
-    fill("#characterCount", "共 " + list.length + " 个角色 · 已记录 " + total + " 局");
-
-    grid.innerHTML = list.map(function (character, index) {
-      const used = counts[character.name] || 0;
-      const roles = (character.roles || []).map(function (role) {
-        return '<span class="chip chip--role">' + esc(role) + "</span>";
-      }).join("");
-      return '<article class="character-card' + (character.signature ? " character-card--signature" : "") + '" data-reveal style="transition-delay:' + index * 40 + 'ms">' +
-        '<div class="character-card__top">' +
-        '<span class="character-card__side">' + esc(character.side || "求生者") + "</span>" +
-        (character.signature ? '<span class="character-card__star">招牌</span>' : "") +
-        "</div>" +
-        '<h3 class="character-card__name">' + esc(character.name) + "</h3>" +
-        '<div class="character-card__roles">' + roles + "</div>" +
-        '<p class="character-card__note">' + esc(character.note || "") + "</p>" +
-        '<div class="character-card__meta"><span class="character-card__count">使用 <strong>' + used + "</strong> 局</span></div>" +
-        "</article>";
-    }).join("");
-  }
-
-  function renderRadar() {
-    const data = window.RADAR;
-    const chart = $("#radarChart");
-    const listBox = $("#radarList");
-    if (!data || !chart) return;
-
-    const dims = data.dims || [];
-    if (!dims.length) return;
-    fill("#radarNote", esc(data.note || ""));
-
-    const size = 420;
-    const cx = size / 2;
-    const cy = size / 2;
-    const radius = 138;
-    const n = dims.length;
-
-    function point(i, ratio) {
-      const angle = -Math.PI / 2 + (i * 2 * Math.PI) / n;
-      return {
-        x: cx + Math.cos(angle) * radius * ratio,
-        y: cy + Math.sin(angle) * radius * ratio,
-        angle: angle,
-      };
     }
 
-    const rings = [0.25, 0.5, 0.75, 1].map(function (ratio) {
-      const points = dims.map(function (_, i) {
-        const p = point(i, ratio);
-        return p.x.toFixed(1) + "," + p.y.toFixed(1);
-      }).join(" ");
-      return '<polygon points="' + points + '" fill="none" stroke="rgba(255,255,255,' + (ratio === 1 ? "0.28" : "0.1") + ')" stroke-width="1" />';
-    }).join("");
-
-    const axes = dims.map(function (_, i) {
-      const p = point(i, 1);
-      return '<line x1="' + cx + '" y1="' + cy + '" x2="' + p.x.toFixed(1) + '" y2="' + p.y.toFixed(1) + '" stroke="rgba(255,255,255,0.12)" stroke-width="1" />';
-    }).join("");
-
-    const hasValues = dims.some(function (dim) { return Number(dim.value) > 0; });
-    const valuePoints = dims.map(function (dim, i) {
-      const ratio = Math.max(0, Math.min(100, Number(dim.value) || 0)) / 100;
-      return point(i, ratio);
-    });
-    const polygon = hasValues
-      ? valuePoints.map(function (p) { return p.x.toFixed(1) + "," + p.y.toFixed(1); }).join(" ")
-      : "";
-    const dots = hasValues
-      ? valuePoints.map(function (p) {
-        return '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="3.4" fill="#ffd0de" stroke="#ff5c8a" stroke-width="1.4" />';
-      }).join("")
-      : "";
-    const centerText = hasValues
-      ? ""
-      : '<text x="' + cx + '" y="' + (cy + 6) + '" text-anchor="middle" fill="#78818f" font-size="14" font-family="system-ui, sans-serif">六维待补充</text>';
-
-    const labels = dims.map(function (dim, i) {
-      const p = point(i, 1.19);
-      const anchor = Math.abs(p.x - cx) < 6 ? "middle" : (p.x > cx ? "start" : "end");
-      const dy = p.y < cy - 10 ? "-2" : p.y > cy + 10 ? "12" : "5";
-      const valueText = Number(dim.value) > 0 ? String(Math.round(Number(dim.value))) : "—";
-      return '<text x="' + p.x.toFixed(1) + '" y="' + p.y.toFixed(1) + '" text-anchor="' + anchor + '" dy="' + dy + '" fill="#dfe3ea" font-size="13" font-family="system-ui, sans-serif">' +
-        esc(dim.label) + '<tspan fill="#ff9cb6" font-size="11"> ' + valueText + "</tspan></text>";
-    }).join("");
-
-    chart.innerHTML =
-      '<svg viewBox="0 0 ' + size + " " + size + '" role="img" aria-label="六维雷达图：' + dims.map(function (d) { return d.label + " " + d.value; }).join("，") + '">' +
-      "<defs><linearGradient id=\"radarFill\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">" +
-      '<stop offset="0" stop-color="rgba(255,92,138,0.42)" /><stop offset="1" stop-color="rgba(120,225,255,0.34)" /></linearGradient></defs>' +
-      rings + axes +
-      (hasValues ? '<polygon points="' + polygon + '" fill="url(#radarFill)" stroke="#ff8fb0" stroke-width="2" stroke-linejoin="round" />' : "") +
-      dots + centerText + labels +
-      "</svg>";
-
-    if (listBox) {
-      listBox.innerHTML = dims.map(function (dim) {
-        const has = Number(dim.value) > 0;
-        const value = has ? Math.max(0, Math.min(100, Number(dim.value))) : 0;
-        return '<div class="radar-item">' +
-          '<div class="radar-item__head"><span class="radar-item__label">' + esc(dim.label) + "</span>" +
-          '<span class="radar-item__value">' + (has ? value : "—") + "</span></div>" +
-          '<div class="radar-item__bar"><span style="width:' + value + '%"></span></div>' +
-          (dim.note ? '<p class="radar-item__note">' + esc(dim.note) + "</p>" : "") +
-          "</div>";
+    if (orientBox) {
+      orientBox.innerHTML = ORIENT.map(function (item, index) {
+        return '<button class="filter" type="button" data-orient="' + item.key + '" aria-pressed="' + (index === 0) + '">' + item.label + "</button>";
       }).join("");
+      orientBox.addEventListener("click", function (event) {
+        const button = event.target.closest("[data-orient]");
+        if (!button) return;
+        orientation = button.getAttribute("data-orient");
+        Array.prototype.forEach.call(orientBox.querySelectorAll(".filter"), function (other) {
+          other.setAttribute("aria-pressed", String(other === button));
+        });
+        renderCpNames();
+        paint();
+      });
     }
+
+    if (cpNameBox) {
+      cpNameBox.addEventListener("click", function (event) {
+        const button = event.target.closest("[data-cp]");
+        if (!button) return;
+        cpName = button.getAttribute("data-cp");
+        Array.prototype.forEach.call(cpNameBox.querySelectorAll(".filter"), function (other) {
+          other.setAttribute("aria-pressed", String(other === button));
+        });
+        paint();
+      });
+    }
+
+    renderCpNames();
+    paint();
   }
   /* ---------- 当前赛季 ---------- */
 
