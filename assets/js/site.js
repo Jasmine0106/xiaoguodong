@@ -778,21 +778,28 @@
       return '<line x1="' + cx + '" y1="' + cy + '" x2="' + p.x.toFixed(1) + '" y2="' + p.y.toFixed(1) + '" stroke="rgba(255,255,255,0.12)" stroke-width="1" />';
     }).join("");
 
+    const hasValues = dims.some(function (dim) { return Number(dim.value) > 0; });
     const valuePoints = dims.map(function (dim, i) {
       const ratio = Math.max(0, Math.min(100, Number(dim.value) || 0)) / 100;
-      const p = point(i, ratio);
-      return p;
+      return point(i, ratio);
     });
-    const polygon = valuePoints.map(function (p) { return p.x.toFixed(1) + "," + p.y.toFixed(1); }).join(" ");
-    const dots = valuePoints.map(function (p) {
-      return '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="3.4" fill="#ffd0de" stroke="#ff5c8a" stroke-width="1.4" />';
-    }).join("");
+    const polygon = hasValues
+      ? valuePoints.map(function (p) { return p.x.toFixed(1) + "," + p.y.toFixed(1); }).join(" ")
+      : "";
+    const dots = hasValues
+      ? valuePoints.map(function (p) {
+        return '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="3.4" fill="#ffd0de" stroke="#ff5c8a" stroke-width="1.4" />';
+      }).join("")
+      : "";
+    const centerText = hasValues
+      ? ""
+      : '<text x="' + cx + '" y="' + (cy + 6) + '" text-anchor="middle" fill="#78818f" font-size="14" font-family="system-ui, sans-serif">六维待补充</text>';
 
     const labels = dims.map(function (dim, i) {
       const p = point(i, 1.19);
       const anchor = Math.abs(p.x - cx) < 6 ? "middle" : (p.x > cx ? "start" : "end");
       const dy = p.y < cy - 10 ? "-2" : p.y > cy + 10 ? "12" : "5";
-      const valueText = Math.round(Number(dim.value) || 0);
+      const valueText = Number(dim.value) > 0 ? String(Math.round(Number(dim.value))) : "—";
       return '<text x="' + p.x.toFixed(1) + '" y="' + p.y.toFixed(1) + '" text-anchor="' + anchor + '" dy="' + dy + '" fill="#dfe3ea" font-size="13" font-family="system-ui, sans-serif">' +
         esc(dim.label) + '<tspan fill="#ff9cb6" font-size="11"> ' + valueText + "</tspan></text>";
     }).join("");
@@ -802,16 +809,17 @@
       "<defs><linearGradient id=\"radarFill\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">" +
       '<stop offset="0" stop-color="rgba(255,92,138,0.42)" /><stop offset="1" stop-color="rgba(120,225,255,0.34)" /></linearGradient></defs>' +
       rings + axes +
-      '<polygon points="' + polygon + '" fill="url(#radarFill)" stroke="#ff8fb0" stroke-width="2" stroke-linejoin="round" />' +
-      dots + labels +
+      (hasValues ? '<polygon points="' + polygon + '" fill="url(#radarFill)" stroke="#ff8fb0" stroke-width="2" stroke-linejoin="round" />' : "") +
+      dots + centerText + labels +
       "</svg>";
 
     if (listBox) {
       listBox.innerHTML = dims.map(function (dim) {
-        const value = Math.max(0, Math.min(100, Number(dim.value) || 0));
+        const has = Number(dim.value) > 0;
+        const value = has ? Math.max(0, Math.min(100, Number(dim.value))) : 0;
         return '<div class="radar-item">' +
           '<div class="radar-item__head"><span class="radar-item__label">' + esc(dim.label) + "</span>" +
-          '<span class="radar-item__value">' + value + "</span></div>" +
+          '<span class="radar-item__value">' + (has ? value : "—") + "</span></div>" +
           '<div class="radar-item__bar"><span style="width:' + value + '%"></span></div>' +
           (dim.note ? '<p class="radar-item__note">' + esc(dim.note) + "</p>" : "") +
           "</div>";
