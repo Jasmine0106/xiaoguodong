@@ -45,7 +45,7 @@
             <p class="file-tag">File 06 — Live &amp; Songs</p>
             <h1 class="page-title">直播与歌单</h1>
             <p class="page-lede">
-              有切片的直播、当天的亮点、唱过的歌，以及生日、登场纪念日这些特殊的日子。
+              有切片的直播、当天的亮点、歌单（他唱过的 + 他爱听的），以及生日、登场纪念日这些特殊的日子。
             </p>
           </header>
 
@@ -68,8 +68,15 @@
             <h2>歌单<small>Songs</small></h2>
             <span class="section-link" id="songCount"></span>
           </div>
-          <div class="panel">
-            <div class="song-list" id="songList"></div>
+          <div class="grid-2">
+            <div class="panel">
+              <div class="panel__label">他唱过的 · 直播里唱的歌</div>
+              <div class="song-list" id="sungList"></div>
+            </div>
+            <div class="panel">
+              <div class="panel__label">他爱听的 · 个人歌单</div>
+              <div class="song-list" id="favoritesList"></div>
+            </div>
           </div>
 
           <p class="notice" style="margin-top: 26px">
