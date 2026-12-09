@@ -1850,6 +1850,182 @@ details.fanart-card[open] {
   border-color: var(--line-2);
 }
 
+/* ---------- 六维雷达 ---------- */
+.radar-grid {
+  display: grid;
+  gap: 24px;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .radar-grid {
+    grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+  }
+}
+
+.radar-chart {
+  display: flex;
+  justify-content: center;
+}
+
+.radar-chart svg {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+}
+
+.radar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.radar-item__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.radar-item__label {
+  font-family: var(--font-display);
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+.radar-item__value {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--jelly-2);
+}
+
+.radar-item__bar {
+  height: 6px;
+  margin-top: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.radar-item__bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--grad);
+}
+
+.radar-item__note {
+  margin-top: 5px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--ink-3);
+}
+
+/* ---------- 角色书 ---------- */
+.character-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+}
+
+.character-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 20px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background:
+    linear-gradient(160deg, rgba(255, 92, 138, 0.06), transparent 55%),
+    var(--surface);
+  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+
+.character-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--line-2);
+}
+
+.character-card--signature {
+  border-color: rgba(255, 92, 138, 0.4);
+  background:
+    linear-gradient(160deg, rgba(255, 92, 138, 0.14), transparent 60%),
+    var(--surface);
+}
+
+.character-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.character-card__side {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.character-card__star {
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 92, 138, 0.45);
+  background: rgba(255, 92, 138, 0.18);
+  color: #ffd0de;
+  font-size: 10px;
+}
+
+.character-card__name {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.character-card__roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip--role {
+  padding: 3px 9px;
+  font-size: 11px;
+}
+
+.character-card__note {
+  flex: 1;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--ink-2);
+}
+
+.character-card__meta {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.character-card__count {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.character-card__count strong {
+  margin: 0 2px;
+  font-family: var(--font-display);
+  font-size: 16px;
+  color: var(--ink);
+}
+
 /* ---------- 动效 ---------- */
 [data-reveal] {
   opacity: 0;
