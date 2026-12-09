@@ -4,17 +4,28 @@
 // 每条只放：类型、标题、作者、一句话介绍、原作品链接；不搬运作品本体。
 //
 // 字段说明：
-//   type   同人图 / 手书 / 剪辑 / 表情包 / 应援物 / 文章
-//   title  作品标题
-//   author 作者 ID
-//   href   原作品链接（B 站 / 微博 / 小红书等）
-//   note   一句话介绍
-//   src    如有作者授权的小图，可放 assets/img/fanart/ 下的路径
+//   type    同人图 / 手书 / 剪辑 / 表情包 / 应援物 / 文章
+//   title   作品标题
+//   author  作者 ID
+//   href    原作品链接（B 站 / 微博 / 小红书等）
+//   note    一句话介绍
+//   src     如有作者授权的小图，可放 assets/img/fanart/ 下的路径
+//   cp      "none"（无 CP）| "yes"（CP 向）| "uncertain"（不确定）
+//   cpName  CP 向时填写 CP 名，如 "果冻 × 487"；不确定时可留空
 
 window.FANART = {
   updated: "2026-12",
   categories: ["同人图", "手书 / 剪辑", "表情包", "应援物", "文章"],
   items: [
-    // { type: "同人图", title: "作品标题", author: "@作者ID", href: "https://...", note: "一句话介绍", src: "" },
+    // {
+    //   type: "同人图",
+    //   title: "作品标题",
+    //   author: "@作者ID",
+    //   href: "https://...",
+    //   note: "一句话介绍",
+    //   src: "",
+    //   cp: "none",
+    //   cpName: "",
+    // },
   ],
 };
