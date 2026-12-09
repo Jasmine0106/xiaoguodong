@@ -46,23 +46,23 @@
             <p class="file-tag">File 04 — Records</p>
             <h1 class="page-title">逐场战绩</h1>
             <p class="page-lede">
-              一场一场、一局一局地记录：大分与小分、求生者与监管者的阵容、比赛录像。点开任意一场可以看到每一局的明细。
+              一场一场、一局一局地记录：每局的我方求生者得分（人）、监管者得分（屠）、合计比分，以及果冻当场所用的角色。点开任意一场可以看到每一局的明细。
             </p>
           </header>
 
-          <p class="notice" id="matchNotice" hidden>
-            <strong>演示数据</strong>：下面是从表格截图录入的少量示例，用来预览展示方式。把完整赛事表格发我（xlsx / csv 都行），我会逐场导入并替换。
+          <p class="notice" id="matchNotice">
+            <strong>已录入：2020 夏季赛、2020 秋季赛、深渊的呼唤 Ⅳ（深渊四）</strong>。逐场、逐局的「人 / 屠 / 合计」比分与果冻当场所用角色均来自粉丝整理，标有录像的可直接跳转 B 站。其他赛季会陆续补上。
           </p>
 
-          <div class="match-head">
-            <div class="match-head__title" id="matchSeason">2026 IVL 夏季赛</div>
-            <div class="summary" id="matchSummary"></div>
-          </div>
+          <div class="season-tabs" id="seasonTabs" role="tablist" aria-label="选择赛季"></div>
+          <div class="season-meta" id="seasonMeta"></div>
+
+          <div class="summary" id="matchSummary"></div>
 
           <div id="matchList"></div>
 
           <div class="panel" style="margin-top: 22px">
-            <div class="panel__label">小果冻 · 角色使用统计（按局）</div>
+            <div class="panel__label">小果冻 · 角色使用统计（本赛季，按局）</div>
             <div class="chips" id="jellyPicks"></div>
           </div>
         </div>
