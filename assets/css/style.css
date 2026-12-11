@@ -2475,3 +2475,6 @@ details.fanart-card[open] {
     color: #000;
   }
 }
+
+/* 单页堆叠后书脊没有意义，彻底隐藏 */
+.book::after { display: none !important; content: none !important; }
