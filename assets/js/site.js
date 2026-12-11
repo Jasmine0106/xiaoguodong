@@ -861,7 +861,8 @@
           ? '<div class="char-matches__list">' + rows.map(function (row) {
             const g = row.game, mt = row.match;
             const when = mt.week || (mt.date ? String(mt.date).slice(5) : "");
-            const result = g.result || (mt.result === "win" ? "胜" : mt.result === "lose" ? "负" : "平");
+            const label = { win: "胜", lose: "负", draw: "平" };
+            const result = label[g.result] || g.result || label[mt.result] || "";
             const detail = "./match.html?s=" + encodeURIComponent(row.season.id) + "&m=" + row.mi;
             return '<div class="char-match">' +
               '<span class="char-match__season">' + esc(row.season.name) + "</span>" +
