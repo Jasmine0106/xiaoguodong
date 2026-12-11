@@ -2192,10 +2192,14 @@ details.fanart-card[open] {
   color: #ffd3e0;
 }
 
+/* 始终左右对开：窄屏时整本书横向滚动，不改成竖排 */
+.book-wrap { overflow-x: auto; overflow-y: hidden; }
+
 @media (max-width: 720px) {
-  .book { grid-template-columns: minmax(0, 1fr); }
-  .book::after { display: none; }
-  .book__page--left { border-right: none; border-bottom: 1px solid var(--line); }
+  .book { min-width: 560px; }
+  .book__page { padding: 16px 14px; }
+  .slot { min-height: 74px; }
+  .slot__name { font-size: 15px; }
 }
 
 /* ---------- 3D 翻页 ---------- */
