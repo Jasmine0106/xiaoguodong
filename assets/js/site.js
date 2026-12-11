@@ -804,6 +804,48 @@
           '<p class="moment__text empty-hint">待补充。</p></div>';
       }).join(""));
   }
+  function characterUsage() {
+    const counts = {};
+    const seasons = (window.SEASONS && window.SEASONS.seasons) || [];
+    seasons.forEach(function (season) {
+      (season.matches || []).forEach(function (match) {
+        (match.games || []).forEach(function (game) {
+          let name = game.jelly;
+          if (!name) return;
+          if (name === "机械") name = "机械师";
+          counts[name] = (counts[name] || 0) + 1;
+        });
+      });
+    });
+    return counts;
+  }
+
+  function renderCharacters() {
+    const data = window.CHARACTERS;
+    if (!data) return;
+    const counts = characterUsage();
+    const signature = data.signature || [];
+    const pages = data.pages || [];
+    const allNames = pages.reduce(function (acc, page) { return acc.concat((page.rows || []).reduce(function (a, row) { return a.concat(row); }, [])); }, []);
+    const total = allNames.reduce(function (sum, name) { return sum + (counts[name] || 0); }, 0);
+    fill("#characterNote", esc(data.note || ""));
+    fill("#characterCount", "两页对开 · " + allNames.length + " 个角色 · 已记录 " + total + " 局");
+    ["bookLeft", "bookRight"].forEach(function (id, index) {
+      const box = document.getElementById(id);
+      const page = pages[index];
+      if (!box || !page) return;
+      const names = (page.rows || []).reduce(function (a, row) { return a.concat(row); }, []);
+      box.innerHTML = names.map(function (name, idx) {
+        const used = counts[name] || 0;
+        const sig = signature.indexOf(name) >= 0;
+        return '<div class="slot' + (sig ? " slot--signature" : "") + '" style="transition-delay:' + (index * 40 + idx * 30) + 'ms">' +
+          '<span class="slot__name">' + esc(name) + "</span>" +
+          '<span class="slot__count">' + (used ? "使用 " + used + " 局" : "—") + "</span>" +
+          "</div>";
+      }).join("");
+    });
+  }
+
   function init() {
     initChrome();
     const page = document.body.getAttribute("data-page");
