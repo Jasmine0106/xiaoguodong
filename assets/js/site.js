@@ -1014,7 +1014,7 @@
       '<p class="post-meta"><span>' + s(match.week) + '</span></p>' +
       '<p class="match__big" style="font-size:20px;margin-top:22px">总比分 ' + s(match.bigScore) + (rtext ? ' · ' + rtext : "") + (match.mvp ? ' · MVP ' + s(match.mvp) : "") + '</p>' +
       (match.note ? '<p class="notice" style="margin-top:12px">备注：' + s(match.note) + '</p>' : "") +
-      '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th>局</th><th>半场</th><th>人</th><th>屠</th><th>合计</th><th>本局结果</th><th>果冻角色</th><th>对手角色</th></tr></thead><tbody>' + t1 + '</tbody></table></div>' +
+      '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th>局</th><th>半场</th><th>求生</th><th>监管</th><th>合计</th><th>结果</th><th>果冻角色</th><th>对手角色</th></tr></thead><tbody>' + t1 + '</tbody></table></div>' +
       '<h2 style="margin-top:28px;font-size:20px">队友阵容</h2><div class="table-wrap" style="margin-top:12px"><table class="table"><thead><tr><th>局</th>" + players.map(function (p) { return "<th>" + p + "</th>"; }).join("") + "</tr></thead><tbody>' + t2 + '</tbody></table></div>' +
       '<h2 style="margin-top:28px;font-size:20px">本局数据</h2><div class="table-wrap" style="margin-top:12px"><table class="table"><thead><tr><th>局</th><th>破译</th><th>牵制</th><th>救人</th><th>砸板</th><th>治疗</th><th>看点</th></tr></thead><tbody>' + t3 + '</tbody></table></div>' +
       bv;
