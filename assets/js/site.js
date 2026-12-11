@@ -996,7 +996,7 @@
     const games = match.games || [];
     const rtext = match.result === "win" ? "胜" : match.result === "lose" ? "负" : match.result === "draw" ? "平" : "";
     const t1 = games.map(function (g) {
-      return '<tr><td>BO' + s(g.n) + '</td><td>' + s(g.half) + '</td><td>' + s(g.survivor) + '</td><td>' + s(g.hunter) + '</td><td>' + s(g.total) + '</td><td>' + s(g.result === "win" ? "胜" : g.result === "lose" ? "负" : g.result === "draw" ? "平" : "") + '</td><td class="jelly">' + s(g.jelly) + '</td><td>' + s(g.oppHunter) + '</td></tr>';
+      return '<tr><td>BO' + s(g.n) + '</td><td>' + s(g.half || "—") + '</td><td>' + s(g.survivor || "—") + '</td><td>' + s(g.hunter || "—") + '</td><td>' + s(g.total || "—") + '</td><td>' + s(g.result === "win" ? "胜" : g.result === "lose" ? "负" : g.result === "draw" ? "平" : "—") + '</td><td class="jelly">' + s(g.jelly || "—") + '</td><td>' + s(g.oppHunter || "—") + '</td></tr>';
     }).join("");
     const t2 = games.map(function (g) {
       const mates = g.mates && Object.keys(g.mates).length ? Object.keys(g.mates).map(function (k) { return k + " " + g.mates[k]; }).join(" · ") : "—";
