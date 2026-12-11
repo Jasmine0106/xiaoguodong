@@ -132,7 +132,7 @@
         '<div class="stat__label">' + esc(s.label) + " · " + esc(s.note) + "</div></div>";
     }).join(""));
 
-    fill("#homeIntro", (p.intro || []).slice(0, 2).map(function (text) {
+    fill("#homeIntro", (p.intro || []).slice(0, 5).map(function (text) {
       return '<p class="moment__text">' + esc(text) + "</p>";
     }).join(""));
 
