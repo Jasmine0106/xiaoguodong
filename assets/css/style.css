@@ -2073,6 +2073,26 @@ details.fanart-card[open] {
   .match-row .match__stage { display: none; }
 }
 
+/* ---------- 荣誉横幅 ---------- */
+.honor-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 20px 0 0;
+  padding: 9px 18px;
+  border: 1px solid rgba(233, 195, 124, 0.45);
+  border-radius: 999px;
+  background: linear-gradient(100deg, rgba(233, 195, 124, 0.16), rgba(233, 195, 124, 0.04));
+  color: #f2dcae;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
+
+.honor-banner strong {
+  font-weight: 600;
+  color: #ffe9c2;
+}
+
 /* ---------- 动效 ---------- */
 [data-reveal] {
   opacity: 0;
