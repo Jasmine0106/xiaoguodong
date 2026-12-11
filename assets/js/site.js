@@ -846,6 +846,34 @@
     });
   }
 
+  function renderRadar() {
+    const data = window.RADAR;
+    const chart = document.getElementById("radarChart");
+    const list = document.getElementById("radarList");
+    if (!data || !chart) return;
+    const dims = data.dims || [];
+    fill("#radarNote", esc(data.note || ""));
+    const size = 420, cx = 210, cy = 210, R = 138, n = dims.length || 6;
+    const pt = function (i, ratio) {
+      const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
+      return { x: cx + Math.cos(a) * R * ratio, y: cy + Math.sin(a) * R * ratio };
+    };
+    const rings = [0.25, 0.5, 0.75, 1].map(function (r) {
+      return '<polygon points="' + dims.map(function (_, i) { const p = pt(i, r); return p.x.toFixed(1) + "," + p.y.toFixed(1); }).join(" ") + '" fill="none" stroke="rgba(255,255,255,' + (r === 1 ? "0.28" : "0.1") + ')" />';
+    }).join("");
+    const axes = dims.map(function (_, i) { const p = pt(i, 1); return '<line x1="' + cx + '" y1="' + cy + '" x2="' + p.x.toFixed(1) + '" y2="' + p.y.toFixed(1) + '" stroke="rgba(255,255,255,0.12)" />'; }).join("");
+    const labels = dims.map(function (d, i) {
+      const p = pt(i, 1.19);
+      const anchor = p.x > cx + 6 ? "start" : p.x < cx - 6 ? "end" : "middle";
+      return '<text x="' + p.x.toFixed(1) + '" y="' + p.y.toFixed(1) + '" text-anchor="' + anchor + '" fill="#dfe3ea" font-size="13" font-family="system-ui, sans-serif">' + esc(d.label) + '<tspan fill="#8f97a4" font-size="11"> —</tspan></text>';
+    }).join("");
+    chart.innerHTML = '<svg viewBox="0 0 ' + size + " " + size + '" role="img" aria-label="六维雷达图（待补充）">' + rings + axes +
+      '<text x="' + cx + '" y="' + (cy + 5) + '" text-anchor="middle" fill="#78818f" font-size="14" font-family="system-ui, sans-serif">六维待补充</text>' + labels + "</svg>";
+    if (list) list.innerHTML = dims.map(function (d) {
+      return '<div class="radar-item"><div class="radar-item__head"><span class="radar-item__label">' + esc(d.label) + '</span><span class="radar-item__value">—</span></div><div class="radar-item__bar"><span style="width:0%"></span></div></div>';
+    }).join("");
+  }
+
   function init() {
     initChrome();
     const page = document.body.getAttribute("data-page");
