@@ -2328,6 +2328,26 @@ details.fanart-card[open] {
   .char-match__season, .char-match__bo { display: none; }
 }
 
+/* ---------- 本命标记 ---------- */
+.slot { position: relative; }
+
+.slot__fav {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(233, 195, 124, 0.5);
+  background: rgba(233, 195, 124, 0.14);
+  color: #ecd6a6;
+  font-size: 9.5px;
+  letter-spacing: 0.06em;
+}
+
+.slot--favorite {
+  border-color: rgba(233, 195, 124, 0.5);
+}
+
 /* ---------- 动效 ---------- */
 [data-reveal] {
   opacity: 0;
