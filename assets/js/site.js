@@ -369,48 +369,29 @@
     function matchMarkup(match, seasonId, matchIndex) {
       const stats = matchStats(match);
       const result = matchResult(match);
-      const resultText = resultLabel(result);
-      const when = match.week || (match.date ? String(match.date).slice(5) : "");
+      const scoreText = stats.bigOnly ? String(match.bigScore || "") : stats.ours + " : " + stats.theirs;
+      const bigText = stats.wins + " : " + stats.losses + (stats.draws ? "（" + stats.draws + " 平）" : "");
+      const hasGames = (match.games || []).length > 0;
+      const rows = (match.games || []).map(function (game) {
+        return "<tr><td>BO" + esc(game.n) + "</td><td>" + esc(game.survivor || "—") + "</td><td>" + esc(game.hunter || "—") +
+          "</td><td>" + esc(game.total || "—") + "</td><td class='jelly'>" + esc(game.jelly || "—") + "</td><td>" + esc(game.oppHunter || "—") + "</td></tr>";
+      }).join("");
+      const video = match.bv ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + esc(match.bv) + '/" target="_blank" rel="noopener noreferrer">' + esc(match.bv) + " ↗</a></p>" : "";
       const detailUrl = "./match.html?s=" + encodeURIComponent(seasonId) + "&m=" + matchIndex;
-      return '<div class="match-row">' +
-        '<span class="match__week">' + esc(when) + "</span>" +
+      return '<details class="match"><summary>' +
+        '<span class="match__week">' + esc(match.week || (match.date ? String(match.date).slice(5) : "")) + "</span>" +
         '<span class="match__vs">vs ' + esc(match.opponent) + "</span>" +
         '<span class="match__stage">' + esc(match.phase || "") + "</span>" +
         '<span class="match__score">' + (stats.bigOnly ? esc(String(match.bigScore || "")) : stats.ours + " : " + stats.theirs) + "</span>" +
-        '<span class="match__result match__result--' + result + '">' + resultText + "</span>" +
-        '<a class="match-open" href="' + detailUrl + '">查看详情</a>' +
-        "</div>";
-    }
-
-    function renderMatchDetail() {
-      const box = document.getElementById("matchDetail");
-      const data = window.SEASONS;
-      if (!box || !data) return;
-      const params = new URLSearchParams(location.search);
-      const seasonId = params.get("s");
-      const idx = Number(params.get("m"));
-      const season = (data.seasons || []).find(function (s) { return s.id === seasonId; });
-      const match = season && (season.matches || [])[idx];
-      if (!match) {
-        box.innerHTML = '<p class="page-title" style="margin:0">找不到这场比赛</p><p class="page-lede" style="margin-top:12px">链接可能过期，回 <a href="./records.html">战绩页</a> 重新进入。</p>';
-        return;
-      }
-      const stats = matchStats(match);
-      const result = matchResult(match);
-      const scoreText = stats.bigOnly ? String(match.bigScore || "") : stats.ours + " : " + stats.theirs;
-      const rows = (match.games || []).map(function (game) {
-        return "<tr><td>BO" + esc(game.n) + "</td><td>" + esc(game.survivor || "—") + "</td><td>" + esc(game.hunter || "—") + "</td><td>" + esc(game.total || "—") + "</td><td class='jelly'>" + esc(game.jelly || "—") + "</td><td>" + esc(game.oppHunter || "—") + "</td></tr>";
-      }).join("");
-      const video = match.bv ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + esc(match.bv) + '/" target="_blank" rel="noopener noreferrer">' + esc(match.bv) + " ↗</a></p>" : "";
-      box.innerHTML = '<a class="back-link" href="./records.html">&larr; 返回战绩</a>' +
-        '<p class="file-tag" style="margin-top:22px">' + esc(season.name) + " · " + esc(match.phase || "") + "</p>" +
-        '<h1 class="post-title">vs ' + esc(match.opponent) + "</h1>" +
-        '<p class="post-meta"><span>' + esc(match.date || "") + "</span><span class='dot'></span><span>小果冻</span></p>" +
-        '<p class="match__big" style="font-size:20px;margin-top:22px">总比分 ' + esc(scoreText) + " · " + resultLabel(result) + (match.mvp ? " · MVP " + esc(match.mvp) : "") + "</p>" +
-        (rows
-          ? '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th scope="col">局</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th><th scope="col">对手角色</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
-          : '<p class="notice" style="margin-top:18px">这一场目前只有比分记录，逐局的人 / 屠 / 角色数据待补。</p>') +
-        video;
+        '<span class="match__result match__result--' + result + '">' + resultLabel(result) + "</span>" +
+        '<span class="match__arrow" aria-hidden="true">▾</span></summary>' +
+        '<div class="match__body">' +
+        '<p class="match__big">大分 ' + bigText + (stats.bigOnly ? "" : " · 小分 " + scoreText) + (match.mvp ? " · MVP " + esc(match.mvp) : "") + "</p>" +
+        (hasGames
+          ? '<div class="game-scroll"><table class="game-table"><thead><tr><th scope="col">局</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th><th scope="col">对手角色</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
+          : '<p class="stream__empty">这一场目前只有大分记录，逐局数据待补。</p>') +
+        '<p class="match__more"><a class="match-open" href="' + detailUrl + '">查看完整详情 →</a></p>' +
+        video + "</div></details>";
     }
 
     function seasonStats(season) {
