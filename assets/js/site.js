@@ -399,7 +399,7 @@
       const result = matchResult(match);
       const scoreText = stats.bigOnly ? String(match.bigScore || "") : stats.ours + " : " + stats.theirs;
       const rows = (match.games || []).map(function (game) {
-        return "<tr><td>BO" + esc(game.n) + "</td><td>" + esc(game.survivor || "—") + "</td><td>" + esc(game.hunter || "—") + "</td><td>" + esc(game.total || "—") + "</td><td class='jelly'>" + esc(game.jelly || "—") + "</td><td>" + esc(game.map || "—") + "</td></tr>";
+        return "<tr><td>BO" + esc(game.n) + "</td><td>" + esc(game.survivor || "—") + "</td><td>" + esc(game.hunter || "—") + "</td><td>" + esc(game.total || "—") + "</td><td class='jelly'>" + esc(game.jelly || "—") + "</td><td>" + esc(game.oppHunter || "—") + "</td></tr>";
       }).join("");
       const video = match.bv ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + esc(match.bv) + '/" target="_blank" rel="noopener noreferrer">' + esc(match.bv) + " ↗</a></p>" : "";
       box.innerHTML = '<a class="back-link" href="./records.html">&larr; 返回战绩</a>' +
@@ -408,7 +408,7 @@
         '<p class="post-meta"><span>' + esc(match.date || "") + "</span><span class='dot'></span><span>小果冻</span></p>" +
         '<p class="match__big" style="font-size:20px;margin-top:22px">总比分 ' + esc(scoreText) + " · " + resultLabel(result) + (match.mvp ? " · MVP " + esc(match.mvp) : "") + "</p>" +
         (rows
-          ? '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th scope="col">局</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th><th scope="col">地图</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
+          ? '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th scope="col">局</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th><th scope="col">对手角色</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
           : '<p class="notice" style="margin-top:18px">这一场目前只有比分记录，逐局的人 / 屠 / 角色数据待补。</p>') +
         video;
     }
