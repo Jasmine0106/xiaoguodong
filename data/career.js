@@ -74,7 +74,6 @@ window.CAREER = {
     { event: "2021 IVL 秋季赛", team: "成都 Wolves", note: "联赛冠军" },
     { event: "2023 IVL 秋季赛", team: "成都 Wolves", note: "联赛冠军" },
     { event: "2025 IVL 夏季赛", team: "成都 Wolves", note: "联赛冠军" },
-    { event: "2026 IVL 夏季赛", team: "北京 WBG", note: "常规赛最佳指挥位" },
   ],
 
   runnerUps: [
