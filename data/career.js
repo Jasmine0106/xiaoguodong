@@ -8,7 +8,7 @@ window.CAREER = {
     { value: 5, label: "冠军", note: "COAⅤ + 四座 IVL" },
     { value: 304, label: "IVL 胜局", note: "联赛首位 300 胜求生者，现已 304 胜" },
     { value: 6, label: "IVL 征战", note: "2020 — 至今", suffix: "年" },
-    { value: 2, label: "MVP", note: "2021 秋 常规赛 MVP + 总决赛 FMVP" },
+    { value: 31, label: "赛事记录", note: "含 COA / IVL / 其他" },
   ],
 
   timeline: [
