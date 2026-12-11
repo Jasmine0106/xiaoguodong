@@ -54,21 +54,24 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
-              "jelly": "机械师"
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "jelly": "前锋"
+              "jelly": "前锋",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "5:0",
               "total": "8:1",
-              "jelly": "机械师"
+              "jelly": "机械师",
+              "oppHunter": ""
             }
           ]
         },
@@ -83,21 +86,24 @@ window.SEASONS = {
               "survivor": "1:3",
               "hunter": "0:5",
               "total": "1:8",
-              "jelly": "机械师"
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "5:0",
               "total": "5:5",
-              "jelly": "前锋"
+              "jelly": "前锋",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "jelly": "祭司"
+              "jelly": "祭司",
+              "oppHunter": ""
             }
           ]
         },
@@ -112,21 +118,24 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "0:5",
               "total": "3:6",
-              "jelly": "先知"
+              "jelly": "先知",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "jelly": "先知"
+              "jelly": "先知",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             }
           ]
         },
@@ -141,21 +150,24 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "5:0",
               "hunter": "1:3",
               "total": "6:3",
-              "jelly": "祭司"
+              "jelly": "祭司",
+              "oppHunter": ""
             }
           ]
         },
@@ -170,21 +182,24 @@ window.SEASONS = {
               "survivor": "1:3",
               "hunter": "2:2",
               "total": "3:5",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
-              "jelly": "先知"
+              "jelly": "先知",
+              "oppHunter": ""
             }
           ]
         },
@@ -199,21 +214,24 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             }
           ]
         },
@@ -228,14 +246,16 @@ window.SEASONS = {
               "survivor": "5:0",
               "hunter": "2:2",
               "total": "7:2",
-              "jelly": "先知"
+              "jelly": "先知",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "5:0",
               "hunter": "1:3",
               "total": "6:3",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             }
           ]
         },
@@ -250,21 +270,24 @@ window.SEASONS = {
               "survivor": "5:0",
               "hunter": "2:2",
               "total": "7:2",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             }
           ]
         },
@@ -279,14 +302,16 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "1:3",
               "total": "1:8",
-              "jelly": "机械"
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "jelly": "先知"
+              "jelly": "先知",
+              "oppHunter": ""
             }
           ]
         },
@@ -300,19 +325,25 @@ window.SEASONS = {
               "n": 1,
               "survivor": "2:2",
               "hunter": "2:2",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "祭司",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "0:5",
-              "total": "2:7"
+              "total": "2:7",
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "3:1",
-              "total": "6:2"
+              "total": "6:2",
+              "jelly": "前锋",
+              "oppHunter": ""
             }
           ]
         },
@@ -326,13 +357,17 @@ window.SEASONS = {
               "n": 1,
               "survivor": "1:3",
               "hunter": "1:3",
-              "total": "2:6"
+              "total": "2:6",
+              "jelly": "机械师",
+              "oppHunter": "Dx/红夫人"
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "2:2",
-              "total": "2:7"
+              "total": "2:7",
+              "jelly": "调香师",
+              "oppHunter": "Dx/红夫人"
             }
           ]
         },
@@ -346,19 +381,25 @@ window.SEASONS = {
               "n": 1,
               "survivor": "2:2",
               "hunter": "2:2",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "机械师",
+              "oppHunter": "Ymm/梦之女巫"
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "1:3",
-              "total": "1:8"
+              "total": "1:8",
+              "jelly": "机械师",
+              "oppHunter": "Ymm/梦之女巫"
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "0:5",
-              "total": "2:7"
+              "total": "2:7",
+              "jelly": "机械师",
+              "oppHunter": "Ken/小提琴家"
             }
           ]
         },
@@ -372,19 +413,25 @@ window.SEASONS = {
               "n": 1,
               "survivor": "0:5",
               "hunter": "0:5",
-              "total": "0:10"
+              "total": "0:10",
+              "jelly": "祭司",
+              "oppHunter": "Sese/红夫人"
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "2:2",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "机械师",
+              "oppHunter": "Sese/红夫人"
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "祭司",
+              "oppHunter": "Sese/小提琴家"
             }
           ]
         },
@@ -398,19 +445,25 @@ window.SEASONS = {
               "n": 1,
               "survivor": "2:2",
               "hunter": "5:0",
-              "total": "7:2"
+              "total": "7:2",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "1:3",
-              "total": "3:5"
+              "total": "3:5",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "2:2",
-              "total": "5:3"
+              "total": "5:3",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -424,19 +477,25 @@ window.SEASONS = {
               "n": 1,
               "survivor": "2:2",
               "hunter": "0:5",
-              "total": "2:7"
+              "total": "2:7",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "5:0",
-              "total": "5:5"
+              "total": "5:5",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -450,19 +509,25 @@ window.SEASONS = {
               "n": 1,
               "survivor": "0:5",
               "hunter": "2:2",
-              "total": "2:7"
+              "total": "2:7",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "2:2",
-              "total": "5:3"
+              "total": "5:3",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -476,19 +541,25 @@ window.SEASONS = {
               "n": 1,
               "survivor": "2:2",
               "hunter": "2:2",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "2:2",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "5:0",
-              "total": "7:2"
+              "total": "7:2",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -502,19 +573,25 @@ window.SEASONS = {
               "n": 1,
               "survivor": "2:2",
               "hunter": "5:0",
-              "total": "7:2"
+              "total": "7:2",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "2:2",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "2:2",
-              "total": "5:3"
+              "total": "5:3",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -609,28 +686,31 @@ window.SEASONS = {
           "week": "W1D1",
           "phase": "常规赛",
           "opponent": "MRC",
-          "bv": "",
+          "bv": "BV19T4y1F7b6",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "jelly": "前锋"
+              "jelly": "前锋",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "5:0",
               "hunter": "0:5",
               "total": "5:5",
-              "jelly": "前锋"
+              "jelly": "前锋",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "5:0",
               "total": "8:1",
-              "jelly": "守墓人"
+              "jelly": "守墓人",
+              "oppHunter": ""
             }
           ]
         },
@@ -638,21 +718,23 @@ window.SEASONS = {
           "week": "W1D3",
           "phase": "常规赛",
           "opponent": "ZQ",
-          "bv": "",
+          "bv": "BV1Cy4y1B7mS",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "jelly": "前锋"
+              "jelly": "前锋",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "jelly": "前锋"
+              "jelly": "前锋",
+              "oppHunter": ""
             }
           ]
         },
@@ -660,19 +742,23 @@ window.SEASONS = {
           "week": "W1D5",
           "phase": "常规赛",
           "opponent": "Tianba",
-          "bv": "",
+          "bv": "BV15y4y1z7eN",
           "games": [
             {
               "n": 1,
               "survivor": "5:0",
               "hunter": "2:2",
-              "total": "7:2"
+              "total": "7:2",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "5:0",
               "hunter": "5:0",
-              "total": "10:0"
+              "total": "10:0",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -680,19 +766,23 @@ window.SEASONS = {
           "week": "W2D2",
           "phase": "常规赛",
           "opponent": "Weibo",
-          "bv": "",
+          "bv": "BV1oK4y1Z7e6",
           "games": [
             {
               "n": 1,
               "survivor": "1:3",
               "hunter": "2:2",
-              "total": "3:5"
+              "total": "3:5",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "2:2",
-              "total": "2:7"
+              "total": "2:7",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -700,25 +790,31 @@ window.SEASONS = {
           "week": "W3D1",
           "phase": "常规赛",
           "opponent": "Gr",
-          "bv": "",
+          "bv": "BV1Xt4y1e7hZ",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "1:3",
-              "total": "3:5"
+              "total": "3:5",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "1:3",
               "hunter": "5:0",
-              "total": "6:3"
+              "total": "6:3",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "1:3",
-              "total": "3:5"
+              "total": "3:5",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -726,25 +822,31 @@ window.SEASONS = {
           "week": "W4D2",
           "phase": "常规赛",
           "opponent": "CPG",
-          "bv": "",
+          "bv": "BV1Mz4y1k7em",
           "games": [
             {
               "n": 1,
               "survivor": "0:5",
               "hunter": "2:2",
-              "total": "2:7"
+              "total": "2:7",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "5:0",
               "hunter": "1:3",
-              "total": "6:3"
+              "total": "6:3",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -752,19 +854,23 @@ window.SEASONS = {
           "week": "W4D4",
           "phase": "常规赛",
           "opponent": "GG",
-          "bv": "",
+          "bv": "BV1KV411Y7zC",
           "games": [
             {
               "n": 1,
               "survivor": "0:5",
               "hunter": "1:3",
-              "total": "1:8"
+              "total": "1:8",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "2:2",
-              "total": "2:7"
+              "total": "2:7",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -792,25 +898,31 @@ window.SEASONS = {
           "week": "W5D1",
           "phase": "常规赛",
           "opponent": "XROCK",
-          "bv": "",
+          "bv": "BV1hy4y1S7Qb",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "5:0",
-              "total": "7:2"
+              "total": "7:2",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "1:3",
-              "total": "1:8"
+              "total": "1:8",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "1:3",
-              "total": "3:5"
+              "total": "3:5",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -838,25 +950,31 @@ window.SEASONS = {
           "week": "W6D2",
           "phase": "常规赛",
           "opponent": "Tianba",
-          "bv": "",
+          "bv": "BV13K4y1L7Sr",
           "games": [
             {
               "n": 1,
               "survivor": "3:1",
               "hunter": "2:2",
-              "total": "5:3"
+              "total": "5:3",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "0:5",
-              "total": "2:7"
+              "total": "2:7",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "5:0",
               "hunter": "1:3",
-              "total": "6:3"
+              "total": "6:3",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -864,25 +982,31 @@ window.SEASONS = {
           "week": "W6D3",
           "phase": "常规赛",
           "opponent": "ZQ",
-          "bv": "",
+          "bv": "BV1ji4y157no",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "3:1",
-              "total": "5:3"
+              "total": "5:3",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "0:5",
-              "total": "3:6"
+              "total": "3:6",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -890,25 +1014,31 @@ window.SEASONS = {
           "week": "W7D1",
           "phase": "常规赛",
           "opponent": "MRC",
-          "bv": "",
+          "bv": "BV1v64y1f7sc",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "2:2",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "0:5",
-              "total": "0:10"
+              "total": "0:10",
+              "jelly": "",
+              "oppHunter": ""
             },
             {
               "n": 3,
-              "survivor": "1:3",
-              "hunter": "5:0",
-              "total": "6:3"
+              "survivor": "",
+              "hunter": "",
+              "total": "",
+              "jelly": "",
+              "oppHunter": ""
             }
           ]
         },
@@ -1026,19 +1156,25 @@ window.SEASONS = {
               "n": 1,
               "survivor": "2:2",
               "hunter": "1:3",
-              "total": "3:5"
+              "total": "3:5",
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "1:3",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "机械师",
+              "oppHunter": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
-              "total": "4:4"
+              "total": "4:4",
+              "jelly": "前锋",
+              "oppHunter": ""
             }
           ]
         }
@@ -1770,325 +1906,2434 @@ window.SEASONS = {
         }
       ]
     },
-
     {
-      id: "2022-summer",
-      name: "2022 IVL 夏季赛",
-      short: "22 夏",
-      team: "成都 Wolves",
-      stage: "（目前只有比分记录，逐局人/屠与角色数据待补）",
-      roster: { survivors: [], hunters: [] },
-      matches: [
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "1:0", result: "win", draws: 2, date: "2022-06-03", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "RB", bigScore: "1:1", result: "draw", draws: 1, date: "2022-06-05", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "2:0", result: "win", draws: 1, date: "2022-06-10", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "1:0", result: "win", draws: 2, date: "2022-06-11", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "1:1", result: "draw", draws: 1, date: "2022-06-17", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "2:0", result: "win", draws: 0, date: "2022-06-19", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "1:2", result: "lose", draws: 0, date: "2022-06-24", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "1:0", result: "win", draws: 2, date: "2022-07-02", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "1:1", result: "draw", draws: 1, date: "2022-07-03", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "2:0", result: "win", draws: 0, date: "2022-07-08", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "2:0", result: "win", draws: 1, date: "2022-07-10", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "成都GG", bigScore: "0:0", result: "draw", draws: 4, date: "2022-07-16", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "2:0", result: "win", draws: 1, date: "2022-07-17", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "2:0", result: "win", draws: 0, date: "2022-07-23", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Reborn", bigScore: "2:0", result: "win", draws: 1, date: "2022-07-24", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "2:0", result: "win", draws: 0, date: "2022-07-30", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "2:0", result: "win", draws: 1, date: "2022-07-31", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "1:2", result: "lose", draws: 0, date: "2022-08-07", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "WBG", bigScore: "1:2", result: "lose", draws: 1, date: "2022-08-18", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "GG", bigScore: "1:3", result: "lose", draws: 0, date: "2022-08-19", bv: "", games: [] },
-      ],
+      "id": "2022-summer",
+      "name": "2022 IVL 夏季赛",
+      "short": "22 夏",
+      "team": "成都 Wolves",
+      "stage": "（目前只有比分记录，逐局人/屠与角色数据待补）",
+      "roster": {
+        "survivors": [],
+        "hunters": []
+      },
+      "matches": [
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2022-06-03",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "RB",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2022-06-05",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2022-06-10",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2022-06-11",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2022-06-17",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2022-06-19",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2022-06-24",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2022-07-02",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2022-07-03",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2022-07-08",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2022-07-10",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "成都GG",
+          "bigScore": "0:0",
+          "result": "draw",
+          "draws": 4,
+          "date": "2022-07-16",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2022-07-17",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2022-07-23",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Reborn",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2022-07-24",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2022-07-30",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2022-07-31",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2022-08-07",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "WBG",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 1,
+          "date": "2022-08-18",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "GG",
+          "bigScore": "1:3",
+          "result": "lose",
+          "draws": 0,
+          "date": "2022-08-19",
+          "bv": "",
+          "games": []
+        }
+      ]
     },
-
     {
-      id: "2022-autumn",
-      name: "2022 IVL 秋季赛",
-      short: "22 秋",
-      team: "成都 Wolves",
-      stage: "（目前只有比分记录，逐局人/屠与角色数据待补）",
-      roster: { survivors: [], hunters: [] },
-      matches: [
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "1:0", result: "win", draws: 2, date: "2022-10-05", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "1:2", result: "lose", draws: 1, date: "2022-10-06", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "1:0", result: "win", draws: 2, date: "2022-10-14", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "2:0", result: "win", draws: 1, date: "2022-10-16", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "0:1", result: "lose", draws: 2, date: "2022-10-21", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "RB", bigScore: "2:0", result: "win", draws: 1, date: "2022-10-29", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "0:0", result: "draw", draws: 4, date: "2022-10-30", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "1:0", result: "win", draws: 2, date: "2022-11-05", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "2:0", result: "win", draws: 1, date: "2022-11-06", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "2:0", result: "win", draws: 0, date: "2022-11-12", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "0:2", result: "lose", draws: 0, date: "2022-11-18", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "1:1", result: "draw", draws: 1, date: "2022-11-20", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "2:0", result: "win", draws: 0, date: "2022-11-26", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "0:1", result: "lose", draws: 2, date: "2022-11-27", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "RB", bigScore: "2:0", result: "win", draws: 1, date: "2022-12-03", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "2:0", result: "win", draws: 1, date: "2022-12-04", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "0:2", result: "lose", draws: 1, date: "2022-12-09", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "2:0", result: "win", draws: 0, date: "2022-12-10", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "WBG", bigScore: "3:0", result: "win", draws: 1, date: "2022-12-30", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "GG", bigScore: "2:3", result: "lose", draws: 0, date: "2022-12-31", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "2:1", result: "win", draws: 2, date: "2023-01-01", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "0:2", result: "lose", draws: 2, date: "2023-01-02", bv: "", games: [] },
-      ],
+      "id": "2022-autumn",
+      "name": "2022 IVL 秋季赛",
+      "short": "22 秋",
+      "team": "成都 Wolves",
+      "stage": "（目前只有比分记录，逐局人/屠与角色数据待补）",
+      "roster": {
+        "survivors": [],
+        "hunters": []
+      },
+      "matches": [
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2022-10-05",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 1,
+          "date": "2022-10-06",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2022-10-14",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2022-10-16",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2022-10-21",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "RB",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2022-10-29",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "0:0",
+          "result": "draw",
+          "draws": 4,
+          "date": "2022-10-30",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2022-11-05",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2022-11-06",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2022-11-12",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2022-11-18",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2022-11-20",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2022-11-26",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2022-11-27",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "RB",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2022-12-03",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2022-12-04",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 1,
+          "date": "2022-12-09",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2022-12-10",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "WBG",
+          "bigScore": "3:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2022-12-30",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "GG",
+          "bigScore": "2:3",
+          "result": "lose",
+          "draws": 0,
+          "date": "2022-12-31",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 2,
+          "date": "2023-01-01",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 2,
+          "date": "2023-01-02",
+          "bv": "",
+          "games": []
+        }
+      ]
     },
-
     {
-      id: "2023-summer",
-      name: "2023 IVL 夏季赛",
-      short: "23 夏",
-      team: "成都 Wolves",
-      stage: "（目前只有比分记录，逐局人/屠与角色数据待补）",
-      roster: { survivors: [], hunters: [] },
-      matches: [
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "0:2", result: "lose", draws: 1, date: "2023-06-10", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "0:1", result: "lose", draws: 2, date: "2023-06-16", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "2:0", result: "win", draws: 1, date: "2023-06-18", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "0:1", result: "lose", draws: 2, date: "2023-06-22", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "0:2", result: "lose", draws: 0, date: "2023-06-23", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "1:1", result: "draw", draws: 1, date: "2023-06-30", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "1:1", result: "draw", draws: 1, date: "2023-07-02", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "0:1", result: "lose", draws: 2, date: "2023-07-08", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "2:0", result: "win", draws: 1, date: "2023-07-09", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "2:0", result: "win", draws: 1, date: "2023-07-15", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "0:2", result: "lose", draws: 0, date: "2023-07-16", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "1:1", result: "draw", draws: 2, date: "2023-07-22", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "2:0", result: "win", draws: 0, date: "2023-07-23", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "1:2", result: "lose", draws: 1, date: "2023-07-30", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "2:1", result: "win", draws: 0, date: "2023-08-04", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "2:0", result: "win", draws: 1, date: "2023-08-06", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "2:0", result: "win", draws: 0, date: "2023-08-11", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "2:0", result: "win", draws: 0, date: "2023-08-12", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "GW", bigScore: "1:0", result: "win", draws: 4, date: "2023-08-24", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "MRC", bigScore: "1:3", result: "lose", draws: 1, date: "2023-08-25", bv: "", games: [] },
-      ],
+      "id": "2023-summer",
+      "name": "2023 IVL 夏季赛",
+      "short": "23 夏",
+      "team": "成都 Wolves",
+      "stage": "（目前只有比分记录，逐局人/屠与角色数据待补）",
+      "roster": {
+        "survivors": [],
+        "hunters": []
+      },
+      "matches": [
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 1,
+          "date": "2023-06-10",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2023-06-16",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2023-06-18",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2023-06-22",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2023-06-23",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2023-06-30",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2023-07-02",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2023-07-08",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2023-07-09",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2023-07-15",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2023-07-16",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 2,
+          "date": "2023-07-22",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2023-07-23",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 1,
+          "date": "2023-07-30",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2023-08-04",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2023-08-06",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2023-08-11",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2023-08-12",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "GW",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 4,
+          "date": "2023-08-24",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "MRC",
+          "bigScore": "1:3",
+          "result": "lose",
+          "draws": 1,
+          "date": "2023-08-25",
+          "bv": "",
+          "games": []
+        }
+      ]
     },
-
     {
-      id: "2023-autumn",
-      name: "2023 IVL 秋季赛",
-      short: "23 秋",
-      team: "成都 Wolves",
-      stage: "（目前只有比分记录，逐局人/屠与角色数据待补）",
-      roster: { survivors: [], hunters: [] },
-      matches: [
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "1:1", result: "draw", draws: 1, date: "2023-10-13", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "2:1", result: "win", draws: 0, date: "2023-10-15", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "2:0", result: "win", draws: 0, date: "2023-10-19", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "0:2", result: "lose", draws: 0, date: "2023-10-21", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "1:2", result: "lose", draws: 0, date: "2023-10-22", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "2:0", result: "win", draws: 0, date: "2023-10-27", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "1:0", result: "win", draws: 2, date: "2023-10-28", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "YS", bigScore: "2:0", result: "win", draws: 0, date: "2023-11-02", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "1:0", result: "win", draws: 2, date: "2023-11-04", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "YS", bigScore: "1:0", result: "win", draws: 2, date: "2023-11-11", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "2:0", result: "win", draws: 1, date: "2023-11-12", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "0:0", result: "draw", draws: 4, date: "2023-11-18", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "0:2", result: "lose", draws: 0, date: "2023-11-25", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "1:1", result: "draw", draws: 1, date: "2023-11-26", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "2:1", result: "win", draws: 0, date: "2023-12-01", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "0:0", result: "draw", draws: 4, date: "2023-12-02", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "2:0", result: "win", draws: 1, date: "2023-12-08", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "0:2", result: "lose", draws: 0, date: "2023-12-10", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "MRC", bigScore: "3:0", result: "win", draws: 1, date: "2023-12-29", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "GG", bigScore: "0:3", result: "lose", draws: 0, date: "2023-12-30", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "MRC", bigScore: "2:0", result: "win", draws: 3, date: "2023-12-31", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "2:0", result: "win", draws: 2, date: "2024-01-01", bv: "", games: [] },
-      ],
+      "id": "2023-autumn",
+      "name": "2023 IVL 秋季赛",
+      "short": "23 秋",
+      "team": "成都 Wolves",
+      "stage": "（目前只有比分记录，逐局人/屠与角色数据待补）",
+      "roster": {
+        "survivors": [],
+        "hunters": []
+      },
+      "matches": [
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2023-10-13",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2023-10-15",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2023-10-19",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2023-10-21",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2023-10-22",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2023-10-27",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2023-10-28",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "YS",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2023-11-02",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2023-11-04",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "YS",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2023-11-11",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2023-11-12",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "0:0",
+          "result": "draw",
+          "draws": 4,
+          "date": "2023-11-18",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2023-11-25",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2023-11-26",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2023-12-01",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "0:0",
+          "result": "draw",
+          "draws": 4,
+          "date": "2023-12-02",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2023-12-08",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2023-12-10",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "MRC",
+          "bigScore": "3:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2023-12-29",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "GG",
+          "bigScore": "0:3",
+          "result": "lose",
+          "draws": 0,
+          "date": "2023-12-30",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "MRC",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 3,
+          "date": "2023-12-31",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2024-01-01",
+          "bv": "",
+          "games": []
+        }
+      ]
     },
-
     {
-      id: "2024-summer",
-      name: "2024 IVL 夏季赛",
-      short: "24 夏",
-      team: "成都 Wolves",
-      stage: "（目前只有比分记录，逐局人/屠与角色数据待补）",
-      roster: { survivors: [], hunters: [] },
-      matches: [
-        { week: "", phase: "常规赛", opponent: "YS", bigScore: "1:1", result: "draw", draws: 1, date: "2024-06-08", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "2:1", result: "win", draws: 0, date: "2024-06-09", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "2:1", result: "win", draws: 0, date: "2024-06-14", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "1:2", result: "lose", draws: 0, date: "2024-06-15", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "1:1", result: "draw", draws: 2, date: "2024-06-21", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "0:2", result: "lose", draws: 0, date: "2024-06-23", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "0:1", result: "lose", draws: 2, date: "2024-06-29", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "1:1", result: "draw", draws: 1, date: "2024-07-06", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "2:0", result: "win", draws: 1, date: "2024-07-07", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "1:0", result: "win", draws: 2, date: "2024-07-14", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "YS", bigScore: "1:1", result: "draw", draws: 1, date: "2024-07-19", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "0:2", result: "lose", draws: 0, date: "2024-07-20", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "2:0", result: "win", draws: 1, date: "2024-07-26", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "1:1", result: "draw", draws: 1, date: "2024-07-27", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "0:1", result: "lose", draws: 2, date: "2024-08-03", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "0:2", result: "lose", draws: 0, date: "2024-08-04", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "0:2", result: "lose", draws: 1, date: "2024-08-09", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "2:1", result: "win", draws: 1, date: "2024-08-10", bv: "", games: [] },
-      ],
+      "id": "2024-summer",
+      "name": "2024 IVL 夏季赛",
+      "short": "24 夏",
+      "team": "成都 Wolves",
+      "stage": "（目前只有比分记录，逐局人/屠与角色数据待补）",
+      "roster": {
+        "survivors": [],
+        "hunters": []
+      },
+      "matches": [
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "YS",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2024-06-08",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2024-06-09",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2024-06-14",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2024-06-15",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 2,
+          "date": "2024-06-21",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2024-06-23",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2024-06-29",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2024-07-06",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2024-07-07",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2024-07-14",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "YS",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2024-07-19",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2024-07-20",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2024-07-26",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2024-07-27",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2024-08-03",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2024-08-04",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 1,
+          "date": "2024-08-09",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 1,
+          "date": "2024-08-10",
+          "bv": "",
+          "games": []
+        }
+      ]
     },
-
     {
-      id: "2024-autumn",
-      name: "2024 IVL 秋季赛",
-      short: "24 秋",
-      team: "成都 Wolves",
-      stage: "（目前只有比分记录，逐局人/屠与角色数据待补）",
-      roster: { survivors: [], hunters: [] },
-      matches: [
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "0:2", result: "lose", draws: 0, date: "2024-10-04", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "2:0", result: "win", draws: 1, date: "2024-10-06", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "2:1", result: "win", draws: 0, date: "2024-10-12", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "0:0", result: "draw", draws: 4, date: "2024-10-13", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "0:1", result: "lose", draws: 2, date: "2024-10-19", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "1:1", result: "draw", draws: 1, date: "2024-10-20", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "1:0", result: "win", draws: 2, date: "2024-10-26", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "2:1", result: "win", draws: 0, date: "2024-10-27", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "2:0", result: "win", draws: 0, date: "2024-11-03", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "0:1", result: "lose", draws: 2, date: "2024-11-08", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "2:1", result: "win", draws: 0, date: "2024-11-09", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "1:1", result: "draw", draws: 1, date: "2024-11-17", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "1:0", result: "win", draws: 2, date: "2024-11-23", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "2:0", result: "win", draws: 0, date: "2024-11-24", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "2:0", result: "win", draws: 0, date: "2024-11-30", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "2:0", result: "win", draws: 0, date: "2024-12-01", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "2:0", result: "win", draws: 0, date: "2024-12-07", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "0:2", result: "lose", draws: 0, date: "2024-12-08", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "GG", bigScore: "3:0", result: "win", draws: 0, date: "2024-12-29", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "MRC", bigScore: "1:2", result: "lose", draws: 2, date: "2024-12-30", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "Gr", bigScore: "1:1", result: "draw", draws: 3, date: "2024-12-31", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "0:2", result: "lose", draws: 2, date: "2025-01-01", bv: "", games: [] },
-      ],
+      "id": "2024-autumn",
+      "name": "2024 IVL 秋季赛",
+      "short": "24 秋",
+      "team": "成都 Wolves",
+      "stage": "（目前只有比分记录，逐局人/屠与角色数据待补）",
+      "roster": {
+        "survivors": [],
+        "hunters": []
+      },
+      "matches": [
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2024-10-04",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2024-10-06",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2024-10-12",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "0:0",
+          "result": "draw",
+          "draws": 4,
+          "date": "2024-10-13",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2024-10-19",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2024-10-20",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2024-10-26",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2024-10-27",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2024-11-03",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2024-11-08",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2024-11-09",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2024-11-17",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2024-11-23",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2024-11-24",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2024-11-30",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2024-12-01",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2024-12-07",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2024-12-08",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "GG",
+          "bigScore": "3:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2024-12-29",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "MRC",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 2,
+          "date": "2024-12-30",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "Gr",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 3,
+          "date": "2024-12-31",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 2,
+          "date": "2025-01-01",
+          "bv": "",
+          "games": []
+        }
+      ]
     },
-
     {
-      id: "2025-summer",
-      name: "2025 IVL 夏季赛",
-      short: "25 夏",
-      team: "成都 Wolves",
-      stage: "（目前只有比分记录，逐局人/屠与角色数据待补）",
-      roster: { survivors: [], hunters: [] },
-      matches: [
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "0:2", result: "lose", draws: 1, date: "2025-06-06", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "0:0", result: "draw", draws: 4, date: "2025-06-07", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "1:0", result: "win", draws: 2, date: "2025-06-13", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "2:0", result: "win", draws: 1, date: "2025-06-15", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "1:1", result: "draw", draws: 1, date: "2025-06-20", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "1:2", result: "lose", draws: 0, date: "2025-06-21", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "1:1", result: "draw", draws: 2, date: "2025-06-27", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "2:0", result: "win", draws: 1, date: "2025-06-28", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "1:1", result: "draw", draws: 1, date: "2025-07-06", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "1:1", result: "draw", draws: 1, date: "2025-07-12", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "2:1", result: "win", draws: 0, date: "2025-07-13", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "1:0", result: "win", draws: 2, date: "2025-07-20", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "2:0", result: "win", draws: 1, date: "2025-07-25", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "1:0", result: "win", draws: 2, date: "2025-07-27", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "1:1", result: "draw", draws: 1, date: "2025-08-01", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "2:0", result: "win", draws: 0, date: "2025-08-03", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "2:0", result: "win", draws: 1, date: "2025-08-07", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "2:0", result: "win", draws: 1, date: "2025-08-08", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "WBG", bigScore: "1:2", result: "lose", draws: 2, date: "2025-08-21", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "GG", bigScore: "3:1", result: "win", draws: 1, date: "2025-08-22", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "Gr", bigScore: "3:2", result: "win", draws: 0, date: "2025-08-23", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "MRC", bigScore: "2:1", result: "win", draws: 2, date: "2025-08-23", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "WBG", bigScore: "2:1", result: "win", draws: 2, date: "2025-08-24", bv: "", games: [] },
-      ],
+      "id": "2025-summer",
+      "name": "2025 IVL 夏季赛",
+      "short": "25 夏",
+      "team": "成都 Wolves",
+      "stage": "（目前只有比分记录，逐局人/屠与角色数据待补）",
+      "roster": {
+        "survivors": [],
+        "hunters": []
+      },
+      "matches": [
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 1,
+          "date": "2025-06-06",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "0:0",
+          "result": "draw",
+          "draws": 4,
+          "date": "2025-06-07",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2025-06-13",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2025-06-15",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2025-06-20",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2025-06-21",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 2,
+          "date": "2025-06-27",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2025-06-28",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2025-07-06",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2025-07-12",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2025-07-13",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2025-07-20",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2025-07-25",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2025-07-27",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2025-08-01",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2025-08-03",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2025-08-07",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2025-08-08",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "WBG",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 2,
+          "date": "2025-08-21",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "GG",
+          "bigScore": "3:1",
+          "result": "win",
+          "draws": 1,
+          "date": "2025-08-22",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "Gr",
+          "bigScore": "3:2",
+          "result": "win",
+          "draws": 0,
+          "date": "2025-08-23",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "MRC",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 2,
+          "date": "2025-08-23",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "WBG",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 2,
+          "date": "2025-08-24",
+          "bv": "",
+          "games": []
+        }
+      ]
     },
-
     {
-      id: "2025-autumn",
-      name: "2025 IVL 秋季赛",
-      short: "25 秋",
-      team: "成都 Wolves",
-      stage: "（目前只有比分记录，逐局人/屠与角色数据待补）",
-      roster: { survivors: [], hunters: [] },
-      matches: [
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "1:0", result: "win", draws: 2, date: "2025-10-02", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "0:2", result: "lose", draws: 0, date: "2025-10-03", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "0:1", result: "lose", draws: 2, date: "2025-10-05", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "2:0", result: "win", draws: 1, date: "2025-10-10", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "2:0", result: "win", draws: 1, date: "2025-10-11", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "1:1", result: "draw", draws: 1, date: "2025-10-17", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "0:2", result: "lose", draws: 0, date: "2025-10-19", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "1:0", result: "win", draws: 3, date: "2025-10-25", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "1:1", result: "draw", draws: 1, date: "2025-10-31", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "1:0", result: "win", draws: 2, date: "2025-11-02", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "WBG", bigScore: "2:1", result: "win", draws: 0, date: "2025-11-08", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "1:0", result: "win", draws: 2, date: "2025-11-15", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "0:1", result: "lose", draws: 2, date: "2025-11-16", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "2:0", result: "win", draws: 1, date: "2025-11-21", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "2:0", result: "win", draws: 1, date: "2025-11-22", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "2:0", result: "win", draws: 0, date: "2025-11-27", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "2:0", result: "win", draws: 0, date: "2025-11-28", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "1:2", result: "lose", draws: 0, date: "2025-11-29", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "MRC", bigScore: "1:2", result: "lose", draws: 2, date: "2025-12-31", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "2:1", result: "win", draws: 2, date: "2026-01-02", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Gr", bigScore: "0:3", result: "lose", draws: 2, date: "2026-01-02", bv: "", games: [] },
-      ],
+      "id": "2025-autumn",
+      "name": "2025 IVL 秋季赛",
+      "short": "25 秋",
+      "team": "成都 Wolves",
+      "stage": "（目前只有比分记录，逐局人/屠与角色数据待补）",
+      "roster": {
+        "survivors": [],
+        "hunters": []
+      },
+      "matches": [
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2025-10-02",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2025-10-03",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2025-10-05",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2025-10-10",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2025-10-11",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2025-10-17",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2025-10-19",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 3,
+          "date": "2025-10-25",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2025-10-31",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2025-11-02",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "WBG",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2025-11-08",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2025-11-15",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2025-11-16",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2025-11-21",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2025-11-22",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2025-11-27",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2025-11-28",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2025-11-29",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "MRC",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 2,
+          "date": "2025-12-31",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 2,
+          "date": "2026-01-02",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "0:3",
+          "result": "lose",
+          "draws": 2,
+          "date": "2026-01-02",
+          "bv": "",
+          "games": []
+        }
+      ]
     },
-
     {
-      id: "2026-summer",
-      name: "2026 IVL 夏季赛",
-      short: "26 夏",
-      team: "北京 WBG",
-      stage: "（目前只有比分记录，逐局人/屠与角色数据待补）",
-      roster: { survivors: [], hunters: [] },
-      matches: [
-        { week: "", phase: "常规赛", opponent: "Wolves", bigScore: "0:1", result: "lose", draws: 2, date: "2026-06-05", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "2:0", result: "win", draws: 0, date: "2026-06-07", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "1:1", result: "draw", draws: 1, date: "2026-06-12", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "1:2", result: "lose", draws: 1, date: "2026-06-13", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "2:1", result: "win", draws: 0, date: "2026-06-20", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "1:2", result: "lose", draws: 0, date: "2026-06-21", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5<!--客场战队-->", bigScore: "1:0", result: "win", draws: 2, date: "2026-06-26", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GR", bigScore: "0:0", result: "draw", draws: 4, date: "2026-06-28", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "2:0", result: "win", draws: 0, date: "2026-07-05", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "1:2", result: "lose", draws: 0, date: "2026-07-11", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Wolves", bigScore: "0:2", result: "lose", draws: 0, date: "2026-07-12", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "1:0", result: "win", draws: 2, date: "2026-07-18", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "1:1", result: "draw", draws: 1, date: "2026-07-19", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "1:1", result: "draw", draws: 1, date: "2026-07-23", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GW", bigScore: "2:0", result: "win", draws: 0, date: "2026-07-26", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "1:1", result: "draw", draws: 1, date: "2026-07-31", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "0:2", result: "lose", draws: 0, date: "2026-08-01", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GR", bigScore: "0:2", result: "lose", draws: 0, date: "2026-08-02", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "FPX.ZQ", bigScore: "1:1", result: "draw", draws: 3, date: "2026-08-20", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "MRC", bigScore: "2:1", result: "win", draws: 2, date: "2026-08-21", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "GR", bigScore: "3:1", result: "win", draws: 1, date: "2026-08-22", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "FPX.ZQ", bigScore: "1:1", result: "draw", draws: 3, date: "2026-08-22", bv: "", games: [] },
-      ],
+      "id": "2026-summer",
+      "name": "2026 IVL 夏季赛",
+      "short": "26 夏",
+      "team": "北京 WBG",
+      "stage": "（目前只有比分记录，逐局人/屠与角色数据待补）",
+      "roster": {
+        "survivors": [],
+        "hunters": []
+      },
+      "matches": [
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Wolves",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2026-06-05",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2026-06-07",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2026-06-12",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 1,
+          "date": "2026-06-13",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2026-06-20",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2026-06-21",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5<!--客场战队-->",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2026-06-26",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GR",
+          "bigScore": "0:0",
+          "result": "draw",
+          "draws": 4,
+          "date": "2026-06-28",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2026-07-05",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2026-07-11",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Wolves",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2026-07-12",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2026-07-18",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2026-07-19",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2026-07-23",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GW",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 0,
+          "date": "2026-07-26",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 1,
+          "date": "2026-07-31",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2026-08-01",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GR",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2026-08-02",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 3,
+          "date": "2026-08-20",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "MRC",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 2,
+          "date": "2026-08-21",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "GR",
+          "bigScore": "3:1",
+          "result": "win",
+          "draws": 1,
+          "date": "2026-08-22",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 3,
+          "date": "2026-08-22",
+          "bv": "",
+          "games": []
+        }
+      ]
     },
-
     {
-      id: "2026-autumn",
-      name: "2026 IVL 秋季赛",
-      short: "26 秋",
-      team: "北京 WBG",
-      stage: "（目前只有比分记录，逐局人/屠与角色数据待补）",
-      roster: { survivors: [], hunters: [] },
-      matches: [
-        { week: "", phase: "常规赛", opponent: "GR", bigScore: "0:1", result: "lose", draws: 2, date: "2026-10-02", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "0:0", result: "draw", draws: 4, date: "2026-10-03", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "1:0", result: "win", draws: 2, date: "2026-10-10", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Wolves", bigScore: "2:1", result: "win", draws: 0, date: "2026-10-17", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "1:2", result: "lose", draws: 0, date: "2026-10-18", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "0:2", result: "lose", draws: 0, date: "2026-10-23", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "0:0", result: "draw", draws: 4, date: "2026-10-25", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "2:0", result: "win", draws: 1, date: "2026-10-30", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ASC", bigScore: "1:0", result: "win", draws: 2, date: "2026-11-01", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "MRC", bigScore: "2:1", result: "win", draws: 0, date: "2026-11-07", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "FPX.ZQ", bigScore: "2:1", result: "win", draws: 0, date: "2026-11-08", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "DOU5", bigScore: "0:1", result: "lose", draws: 2, date: "2026-11-13", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GG", bigScore: "2:1", result: "win", draws: 0, date: "2026-11-15", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ASC", bigScore: "2:0", result: "win", draws: 1, date: "2026-11-21", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "ACT", bigScore: "1:1", result: "draw", draws: 2, date: "2026-11-22", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "Wolves", bigScore: "0:2", result: "lose", draws: 0, date: "2026-11-28", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "TE", bigScore: "0:2", result: "lose", draws: 1, date: "2026-12-04", bv: "", games: [] },
-        { week: "", phase: "常规赛", opponent: "GR", bigScore: "0:2", result: "lose", draws: 1, date: "2026-12-05", bv: "", games: [] },
-        { week: "", phase: "季后赛", opponent: "Wolves", bigScore: "0:0", result: "draw", draws: 0, date: "2026-12-31", bv: "", games: [] },
-      ],
-    },
-
+      "id": "2026-autumn",
+      "name": "2026 IVL 秋季赛",
+      "short": "26 秋",
+      "team": "北京 WBG",
+      "stage": "（目前只有比分记录，逐局人/屠与角色数据待补）",
+      "roster": {
+        "survivors": [],
+        "hunters": []
+      },
+      "matches": [
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GR",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2026-10-02",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "0:0",
+          "result": "draw",
+          "draws": 4,
+          "date": "2026-10-03",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2026-10-10",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Wolves",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2026-10-17",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "1:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2026-10-18",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2026-10-23",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "0:0",
+          "result": "draw",
+          "draws": 4,
+          "date": "2026-10-25",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2026-10-30",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ASC",
+          "bigScore": "1:0",
+          "result": "win",
+          "draws": 2,
+          "date": "2026-11-01",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "MRC",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2026-11-07",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "FPX.ZQ",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2026-11-08",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "DOU5",
+          "bigScore": "0:1",
+          "result": "lose",
+          "draws": 2,
+          "date": "2026-11-13",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "2:1",
+          "result": "win",
+          "draws": 0,
+          "date": "2026-11-15",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ASC",
+          "bigScore": "2:0",
+          "result": "win",
+          "draws": 1,
+          "date": "2026-11-21",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "ACT",
+          "bigScore": "1:1",
+          "result": "draw",
+          "draws": 2,
+          "date": "2026-11-22",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "Wolves",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 0,
+          "date": "2026-11-28",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "TE",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 1,
+          "date": "2026-12-04",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "常规赛",
+          "opponent": "GR",
+          "bigScore": "0:2",
+          "result": "lose",
+          "draws": 1,
+          "date": "2026-12-05",
+          "bv": "",
+          "games": []
+        },
+        {
+          "week": "",
+          "phase": "季后赛",
+          "opponent": "Wolves",
+          "bigScore": "0:0",
+          "result": "draw",
+          "draws": 0,
+          "date": "2026-12-31",
+          "bv": "",
+          "games": []
+        }
+      ]
+    }
   ]
 };
