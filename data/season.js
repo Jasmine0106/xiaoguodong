@@ -13,11 +13,30 @@ window.SEASON = {
 
   // 关键数据：[{ label: "上场局数", value: "12" }, ...]
   stats: [
-    { label: "MVP 数", value: "1" },
+    { label: "场次", value: "18" },
   ],
 
   // 赛程与比分：[{ date: "2026-10-10", opponent: "GG", score: "2:1", result: "胜" }, ...]
-  schedule: [],
+  schedule: [
+    { date: "2026-10-02", opponent: "GR", score: "10:15", result: "败" },
+    { date: "2026-10-03", opponent: "ACT", score: "16:16", result: "败" },
+    { date: "2026-10-10", opponent: "DOU5", score: "13:11", result: "胜" },
+    { date: "2026-10-17", opponent: "成都Wolves", score: "15:10", result: "胜" },
+    { date: "2026-10-18", opponent: "成都GG", score: "13:12", result: "败" },
+    { date: "2026-10-23", opponent: "FPX.ZQ", score: "6:10", result: "败" },
+    { date: "2026-10-25", opponent: "MRC", score: "16:16", result: "败" },
+    { date: "2026-10-30", opponent: "TE", score: "14:10", result: "胜" },
+    { date: "2026-11-01", opponent: "ASC", score: "15:12", result: "胜" },
+    { date: "2026-11-07", opponent: "MRC", score: "13:12", result: "胜" },
+    { date: "2026-11-08", opponent: "FPX.ZQ", score: "13:11", result: "胜" },
+    { date: "2026-11-13", opponent: "DOU5", score: "11:13", result: "败" },
+    { date: "2026-11-15", opponent: "成都GG", score: "14:10", result: "胜" },
+    { date: "2026-11-21", opponent: "ASC", score: "16:10", result: "胜" },
+    { date: "2026-11-22", opponent: "ACT", score: "16:16", result: "败" },
+    { date: "2026-11-28", opponent: "成都Wolves", score: "6:11", result: "败" },
+    { date: "2026-12-04", opponent: "TE", score: "11:15", result: "败" },
+    { date: "2026-12-05", opponent: "GR", score: "8:17", result: "败" },
+  ],
 
   // 赛季看点 / 想记录的东西：[{ title: "标题", text: "一两句话" }, ...]
   highlights: [],
