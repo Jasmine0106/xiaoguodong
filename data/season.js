@@ -7,7 +7,7 @@ window.SEASON = {
   updated: "2026-12",
   // 赛季基本信息
   name: "2026 IVL 秋季赛",
-  team: "北京 WBG",
+  team: "北京 WBG 第五人格分部",
   phase: "常规赛",
   note: "当前赛季：2026 IVL 秋季赛，北京 WBG，常规赛阶段。数据会随赛程更新。",
 
