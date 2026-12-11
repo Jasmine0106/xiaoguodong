@@ -2250,6 +2250,86 @@ details.fanart-card[open] {
 
 .book__page--blank { background-image: none; opacity: 0.4; }
 
+/* ---------- 角色 → 使用场次 ---------- */
+.slot { cursor: pointer; font: inherit; color: inherit; }
+
+.slot--active {
+  border-color: rgba(120, 225, 255, 0.75) !important;
+  box-shadow: 0 0 0 1px rgba(120, 225, 255, 0.35), 0 10px 26px -18px rgba(120, 225, 255, 0.8);
+}
+
+.char-matches {
+  margin-top: 22px;
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.char-matches__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.char-matches__head h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.char-matches__close {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid var(--line-2);
+  background: transparent;
+  color: var(--ink-3);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.char-matches__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.char-match {
+  display: grid;
+  grid-template-columns: 118px minmax(0, 1fr) auto auto auto;
+  gap: 12px;
+  align-items: center;
+  padding: 11px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 13px;
+  color: var(--ink-2);
+  transition: border-color 0.2s var(--ease), background 0.2s var(--ease);
+}
+
+.char-match:hover {
+  border-color: var(--line-2);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.char-match__season { color: var(--ink-3); font-size: 12px; }
+.char-match__vs { color: var(--ink); }
+.char-match__bo { font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-3); }
+.char-match__go { color: var(--jelly-2); font-size: 12px; white-space: nowrap; }
+.char-match__bv { color: #e9c37c; font-size: 12px; white-space: nowrap; }
+.char-match__bv--none { color: var(--ink-3); }
+
+@media (max-width: 640px) {
+  .char-match { grid-template-columns: minmax(0, 1fr) auto; }
+  .char-match__season, .char-match__bo { display: none; }
+}
+
 /* ---------- 动效 ---------- */
 [data-reveal] {
   opacity: 0;
