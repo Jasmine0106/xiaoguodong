@@ -861,6 +861,10 @@
           ? '<div class="char-matches__list">' + rows.map(function (row) {
             const g = row.game, mt = row.match;
             const when = mt.week || (mt.date ? String(mt.date).slice(5) : "");
+            const sn = row.season.name || "";
+            const year = (sn.match(/20\d{2}/) || [""])[0];
+            const kind = /夏季/.test(sn) ? "夏季赛" : /秋季/.test(sn) ? "秋季赛" : /深渊/.test(sn) ? "深渊" : sn;
+            const seasonLabel = (year + " " + kind).trim();
             const label = { win: "胜", lose: "负", draw: "平" };
             const result = label[g.result] || g.result || label[mt.result] || "";
             const detail = "./match.html?s=" + encodeURIComponent(row.season.id) + "&m=" + row.mi;
