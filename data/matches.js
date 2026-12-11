@@ -47,16 +47,28 @@ window.SEASONS = {
           "week": "W1D1",
           "phase": "常规赛",
           "opponent": "XROCK",
+          "bigScore": "17:8",
+          "result": "win",
           "bv": "BV1Mz411v7RX",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "守墓人",
+                "lion": "佣兵",
+                "WY": "前锋",
+                "Jelly": "机械师",
+                "Jue": "26号守卫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -69,9 +81,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "前锋",
               "oppHunter": "",
+              "mates": {
+                "487": "先知",
+                "lion": "祭司",
+                "WY": "守墓人",
+                "Jelly": "前锋",
+                "Jue": "26号守卫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -84,9 +104,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "5:0",
               "total": "8:1",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "先知",
+                "lion": "杂技演员",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jue": "黄衣之主"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -94,24 +122,34 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "17:8",
-          "result": "win"
+          ]
         },
         {
           "week": "W1D2",
           "phase": "常规赛",
           "opponent": "DOU5",
+          "bigScore": "10:17",
+          "result": "draw",
           "bv": "BV1mz411e7Sm",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "1:3",
               "hunter": "0:5",
               "total": "1:8",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "守墓人",
+                "lion": "佣兵",
+                "WY": "前锋",
+                "Jelly": "机械师",
+                "Jue": "26号守卫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -124,9 +162,17 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "5:0",
               "total": "5:5",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "前锋",
               "oppHunter": "",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "WY": "佣兵",
+                "Jelly": "前锋",
+                "Jue": "26号守卫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -139,9 +185,17 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "祭司",
               "oppHunter": "",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "WY": "守墓人",
+                "Jelly": "祭司",
+                "Jue": "红夫人"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -149,24 +203,34 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "10:17",
-          "result": "lose"
+          ]
         },
         {
           "week": "W2D1",
           "phase": "常规赛",
           "opponent": "GG",
+          "bigScore": "10:15",
+          "result": "draw",
           "bv": "BV1DK4y147GQ",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "3:1",
               "hunter": "0:5",
               "total": "3:6",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "先知",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "WY": "空军",
+                "Jelly": "先知",
+                "Jiu9": "梦之女巫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -179,9 +243,17 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "先知",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "守墓人",
+                "WY": "祭司",
+                "Jelly": "先知",
+                "Jue": "红夫人"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -194,9 +266,17 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "调香师",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jue": "红夫人"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -204,24 +284,34 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "10:15",
-          "result": "lose"
+          ]
         },
         {
           "week": "W2D3",
           "phase": "常规赛",
           "opponent": "ZQ",
+          "bigScore": "17:9",
+          "result": "win",
           "bv": "BV1iV411k7RD",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "先知",
+                "WY": "祭司",
+                "Jelly": "机械师",
+                "Jiu9": "梦之女巫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -234,9 +324,17 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "调香师",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jue": "黄衣之主"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -249,9 +347,17 @@ window.SEASONS = {
               "survivor": "5:0",
               "hunter": "1:3",
               "total": "6:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "祭司",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "杂技演员",
+                "WY": "空军",
+                "Jelly": "祭司",
+                "Jue": "小提琴家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -259,24 +365,34 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "17:9",
-          "result": "win"
+          ]
         },
         {
           "week": "W3D1",
           "phase": "常规赛",
           "opponent": "Gr",
+          "bigScore": "13:11",
+          "result": "win",
           "bv": "BV1Cz4y1X7Bm",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "1:3",
               "hunter": "2:2",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "WY": "祭司",
+                "Jelly": "机械师",
+                "Jue": "26号守卫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -289,9 +405,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "佣兵",
+                "lion": "杂技演员",
+                "WY": "祭司",
+                "Jelly": "机械师",
+                "Jue": "小提琴家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -304,9 +428,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "先知",
               "oppHunter": "",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "WY": "佣兵",
+                "Jelly": "先知",
+                "Jue": "小提琴家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -314,24 +446,34 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "13:11",
-          "result": "win"
+          ]
         },
         {
           "week": "W3D3",
           "phase": "常规赛",
           "opponent": "Weibo",
+          "bigScore": "10:15",
+          "result": "draw",
           "bv": "BV1ST4y177yV",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jiu9": "梦之女巫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -344,9 +486,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "杂技演员",
+                "WY": "祭司",
+                "Jelly": "机械师",
+                "Jue": "红夫人"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -359,9 +509,17 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jue": "小提琴家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -369,24 +527,34 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "10:15",
-          "result": "lose"
+          ]
         },
         {
           "week": "W4D1",
           "phase": "常规赛",
           "opponent": "Tianba",
+          "bigScore": "13:5",
+          "result": "win",
           "bv": "BV1E5411a7Dx",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "5:0",
               "hunter": "2:2",
               "total": "7:2",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "先知",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "WY": "祭司",
+                "Jelly": "先知",
+                "Jue": "26号守卫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -399,9 +567,17 @@ window.SEASONS = {
               "survivor": "5:0",
               "hunter": "1:3",
               "total": "6:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jue": "小提琴家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -409,24 +585,34 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "13:5",
-          "result": "win"
+          ]
         },
         {
           "week": "W5D2",
           "phase": "常规赛",
           "opponent": "CPG",
+          "bigScore": "14:11",
+          "result": "win",
           "bv": "BV19k4y127Zc",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "5:0",
               "hunter": "2:2",
               "total": "7:2",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jiu9": "梦之女巫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -439,9 +625,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "守墓人",
+                "WY": "先知",
+                "Jelly": "机械师",
+                "Jue": "蜘蛛"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -454,9 +648,17 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "守墓人",
+                "lion": "杂技演员",
+                "WY": "祭司",
+                "Jelly": "机械师",
+                "Jue": "小提琴家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -464,24 +666,34 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "14:11",
-          "result": "win"
+          ]
         },
         {
           "week": "W5D3",
           "phase": "常规赛",
           "opponent": "MRC",
+          "bigScore": "4:13",
+          "result": "draw",
           "bv": "BV1th411o7So",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "0:5",
               "hunter": "1:3",
               "total": "1:8",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "先知",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jue": "26号守卫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -494,9 +706,17 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "先知",
               "oppHunter": "",
+              "mates": {
+                "487": "调香师",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "先知",
+                "Jue": "26号守卫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -504,24 +724,34 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "4:13",
-          "result": "lose"
+          ]
         },
         {
           "week": "W6D2",
           "phase": "常规赛",
           "opponent": "MRC",
+          "bigScore": "12:13",
+          "result": "draw",
           "bv": "BV1c64y1c7H5",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "祭司",
               "oppHunter": "",
+              "mates": {
+                "487": "先知",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "祭司",
+                "Jue": "26号守卫"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -534,9 +764,17 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "0:5",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "调香师",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jue": "红夫人"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -549,9 +787,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "3:1",
               "total": "6:2",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "前锋",
               "oppHunter": "",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "WY": "守墓人",
+                "Jelly": "前锋",
+                "Jue": "小提琴家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -559,24 +805,34 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "12:13",
-          "result": "lose"
+          ]
         },
         {
           "week": "W6D3",
           "phase": "常规赛",
           "opponent": "DOU5",
+          "bigScore": "4:13",
+          "result": "draw",
           "bv": "BV1Zi4y137Mb",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "1:3",
               "hunter": "1:3",
               "total": "2:6",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "机械师",
               "oppHunter": "Dx/红夫人",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jue": "26号守卫"
+              },
               "note": "",
               "decode": "58",
               "kite": "44",
@@ -589,9 +845,17 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "调香师",
               "oppHunter": "Dx/红夫人",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "调香师",
+                "Jue": "红夫人"
+              },
               "note": "",
               "decode": "83",
               "kite": "15",
@@ -599,24 +863,34 @@ window.SEASONS = {
               "pallet": "0",
               "heal": "0"
             }
-          ],
-          "bigScore": "4:13",
-          "result": "lose"
+          ]
         },
         {
           "week": "W7D3",
           "phase": "常规赛",
           "opponent": "ZQ",
+          "bigScore": "7:19",
+          "result": "draw",
           "bv": "BV1ph411d7dJ",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "机械师",
               "oppHunter": "Ymm/梦之女巫",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jiu9": "梦之女巫"
+              },
               "note": "",
               "decode": "100",
               "kite": "43",
@@ -629,9 +903,17 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "1:3",
               "total": "1:8",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "机械师",
               "oppHunter": "Ymm/梦之女巫",
+              "mates": {
+                "487": "前锋",
+                "lion": "守墓人",
+                "WY": "先知",
+                "Jelly": "机械师",
+                "Jue": "红夫人"
+              },
               "note": "",
               "decode": "107",
               "kite": "63",
@@ -644,9 +926,17 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "0:5",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "机械师",
               "oppHunter": "Ken/小提琴家",
+              "mates": {
+                "487": "勘探员",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jue": "黄衣之主"
+              },
               "note": "",
               "decode": "286",
               "kite": "12",
@@ -654,24 +944,34 @@ window.SEASONS = {
               "pallet": "0",
               "heal": "0"
             }
-          ],
-          "bigScore": "7:19",
-          "result": "lose"
+          ]
         },
         {
           "week": "W8D2",
           "phase": "常规赛",
           "opponent": "Weibo",
+          "bigScore": "8:18",
+          "result": "draw",
           "bv": "BV1mA411J7pc",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "0:5",
               "hunter": "0:5",
               "total": "0:10",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "祭司",
               "oppHunter": "Sese/红夫人",
+              "mates": {
+                "487": "先知",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "祭司",
+                "Jiu9": "红夫人"
+              },
               "note": "",
               "decode": "234",
               "kite": "54",
@@ -684,9 +984,17 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "Sese/红夫人",
+              "mates": {
+                "487": "调香师",
+                "lion": "佣兵",
+                "WY": "祭司",
+                "Jelly": "机械师",
+                "Jue": "红夫人"
+              },
               "note": "母凭子贵两台半",
               "decode": "0",
               "kite": "87",
@@ -699,9 +1007,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "祭司",
               "oppHunter": "Sese/小提琴家",
+              "mates": {
+                "487": "先知",
+                "lion": "杂技演员",
+                "WY": "守墓人",
+                "Jelly": "祭司",
+                "Jue": "小提琴家"
+              },
               "note": "优秀的博弈和躲弦",
               "decode": "0",
               "kite": "98",
@@ -709,24 +1025,28 @@ window.SEASONS = {
               "pallet": "1",
               "heal": "0"
             }
-          ],
-          "bigScore": "8:18",
-          "result": "lose"
+          ]
         },
         {
           "week": "W9D1",
           "phase": "常规赛",
           "opponent": "GG",
+          "bigScore": "15:10",
+          "result": "win",
           "bv": "BV1Xp4y1v7EQ",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -739,9 +1059,11 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -754,9 +1076,11 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -764,24 +1088,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "15:10",
-          "result": "win"
+          ]
         },
         {
           "week": "W10D1",
           "phase": "常规赛",
           "opponent": "Gr",
+          "bigScore": "11:16",
+          "result": "draw",
           "bv": "BV11i4y1M749",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "0:5",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -794,9 +1122,11 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "5:0",
               "total": "5:5",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -809,9 +1139,11 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -819,24 +1151,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "11:16",
-          "result": "lose"
+          ]
         },
         {
           "week": "W11D1",
           "phase": "常规赛",
           "opponent": "Tianba",
+          "bigScore": "11:14",
+          "result": "draw",
           "bv": "BV1qK411K7Cx",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -849,9 +1185,11 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -864,9 +1202,11 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -874,24 +1214,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "11:14",
-          "result": "lose"
+          ]
         },
         {
           "week": "W12D2",
           "phase": "常规赛",
           "opponent": "CPG",
+          "bigScore": "15:10",
+          "result": "win",
           "bv": "BV15T4y1A7x9",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -904,9 +1248,11 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -919,9 +1265,11 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -929,24 +1277,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "15:10",
-          "result": "win"
+          ]
         },
         {
           "week": "W13D1",
           "phase": "常规赛",
           "opponent": "XROCK",
+          "bigScore": "16:9",
+          "result": "win",
           "bv": "BV1Tz4y1Z7f1",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -959,9 +1311,11 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -974,81 +1328,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
               "rescue": "",
               "pallet": "",
               "heal": ""
-            }
-          ],
-          "bigScore": "16:9",
-          "result": "win"
-        },
-        {
-          "week": "D1",
-          "phase": "季后赛",
-          "opponent": "Weibo",
-          "bv": "BV1Y54y117nT",
-          "games": [
-            {
-              "n": 1,
-              "survivor": "3:1",
-              "hunter": "1:3",
-              "total": "4:4"
-            },
-            {
-              "n": 2,
-              "survivor": "2:2",
-              "hunter": "2:2",
-              "total": "4:4"
-            },
-            {
-              "n": 3,
-              "survivor": "3:1",
-              "hunter": "1:3",
-              "total": "4:4"
-            },
-            {
-              "n": 4,
-              "survivor": "3:1",
-              "hunter": "2:2",
-              "total": "5:3"
-            },
-            {
-              "n": 5,
-              "survivor": "3:1",
-              "hunter": "5:0",
-              "total": "8:1"
-            }
-          ]
-        },
-        {
-          "week": "D2",
-          "phase": "季后赛",
-          "opponent": "GG",
-          "bv": "BV1zT4y1c7pi",
-          "games": [
-            {
-              "n": 1,
-              "survivor": "0:5",
-              "hunter": "1:3",
-              "total": "1:8"
-            },
-            {
-              "n": 2,
-              "survivor": "0:5",
-              "hunter": "2:2",
-              "total": "2:7"
-            },
-            {
-              "n": 3,
-              "survivor": "0:5",
-              "hunter": "1:3",
-              "total": "1:8"
             }
           ]
         },
@@ -1059,15 +1349,19 @@ window.SEASONS = {
           "bigScore": "25:16",
           "result": "win",
           "bv": "BV1Y54y117nT",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1080,9 +1374,11 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1095,9 +1391,11 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1110,9 +1408,11 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1125,9 +1425,11 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "5:0",
               "total": "8:1",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1142,17 +1444,21 @@ window.SEASONS = {
           "phase": "季后赛",
           "opponent": "GG",
           "bigScore": "4:23",
-          "result": "lose",
+          "result": "draw",
           "bv": "BV1Y54y117nT",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "0:5",
               "hunter": "1:3",
               "total": "1:8",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1165,9 +1471,11 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1180,9 +1488,11 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "1:3",
               "total": "1:8",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1219,16 +1529,28 @@ window.SEASONS = {
           "week": "W1D1",
           "phase": "常规赛",
           "opponent": "MRC",
+          "bigScore": "16:11",
+          "result": "win",
           "bv": "BV19T4y1F7b6",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "前锋",
               "oppHunter": "",
+              "mates": {
+                "487": "守墓人",
+                "lion": "佣兵",
+                "huan": "祭司",
+                "Jelly": "前锋",
+                "XRR": "雕刻家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -1241,9 +1563,17 @@ window.SEASONS = {
               "survivor": "5:0",
               "hunter": "0:5",
               "total": "5:5",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "前锋",
               "oppHunter": "",
+              "mates": {
+                "487": "勘探员",
+                "lion": "佣兵",
+                "huan": "先知",
+                "Jelly": "前锋",
+                "Jue": "爱哭鬼"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -1256,9 +1586,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "5:0",
               "total": "8:1",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "守墓人",
               "oppHunter": "",
+              "mates": {
+                "487": "调香师",
+                "lion": "佣兵",
+                "huan": "冒险家",
+                "Jelly": "守墓人",
+                "Jue": "雕刻家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -1266,24 +1604,34 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "16:11",
-          "result": "win"
+          ]
         },
         {
           "week": "W1D3",
           "phase": "常规赛",
           "opponent": "ZQ",
+          "bigScore": "6:10",
+          "result": "draw",
           "bv": "BV1Cy4y1B7mS",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "前锋",
               "oppHunter": "",
+              "mates": {
+                "487": "舞女",
+                "lion": "佣兵",
+                "huan": "守墓人",
+                "Jelly": "前锋",
+                "XRR": "雕刻家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -1296,9 +1644,17 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "前锋",
               "oppHunter": "",
+              "mates": {
+                "487": "守墓人",
+                "lion": "佣兵",
+                "huan": "祭司",
+                "Jelly": "前锋",
+                "Jue": "雕刻家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -1306,24 +1662,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "6:10",
-          "result": "lose"
+          ]
         },
         {
           "week": "W1D5",
           "phase": "常规赛",
           "opponent": "Tianba",
+          "bigScore": "17:2",
+          "result": "win",
           "bv": "BV15y4y1z7eN",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "5:0",
               "hunter": "2:2",
               "total": "7:2",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1336,9 +1696,11 @@ window.SEASONS = {
               "survivor": "5:0",
               "hunter": "5:0",
               "total": "10:0",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1346,24 +1708,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "17:2",
-          "result": "win"
+          ]
         },
         {
           "week": "W2D2",
           "phase": "常规赛",
           "opponent": "Weibo",
+          "bigScore": "5:12",
+          "result": "draw",
           "bv": "BV1oK4y1Z7e6",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "1:3",
               "hunter": "2:2",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1376,9 +1742,11 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1386,24 +1754,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "5:12",
-          "result": "lose"
+          ]
         },
         {
           "week": "W3D1",
           "phase": "常规赛",
           "opponent": "Gr",
+          "bigScore": "12:13",
+          "result": "draw",
           "bv": "BV1Xt4y1e7hZ",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1416,9 +1788,11 @@ window.SEASONS = {
               "survivor": "1:3",
               "hunter": "5:0",
               "total": "6:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1431,9 +1805,11 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1441,24 +1817,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "12:13",
-          "result": "lose"
+          ]
         },
         {
           "week": "W4D2",
           "phase": "常规赛",
           "opponent": "CPG",
+          "bigScore": "12:14",
+          "result": "draw",
           "bv": "BV1Mz4y1k7em",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1471,9 +1851,11 @@ window.SEASONS = {
               "survivor": "5:0",
               "hunter": "1:3",
               "total": "6:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1486,9 +1868,11 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1496,24 +1880,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "12:14",
-          "result": "lose"
+          ]
         },
         {
           "week": "W4D4",
           "phase": "常规赛",
           "opponent": "GG",
+          "bigScore": "3:15",
+          "result": "draw",
           "bv": "BV1KV411Y7zC",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "0:5",
               "hunter": "1:3",
               "total": "1:8",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1526,9 +1914,11 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1536,24 +1926,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "3:15",
-          "result": "lose"
+          ]
         },
         {
           "week": "W4D5",
           "phase": "常规赛",
-          "opponent": "Dou5",
+          "opponent": "DOU5",
+          "bigScore": "13:4",
+          "result": "win",
           "bv": "BV1VD4y1X7Lv",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1566,9 +1960,11 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "3:1",
               "total": "6:2",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1576,24 +1972,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "13:4",
-          "result": "win"
+          ]
         },
         {
           "week": "W5D1",
           "phase": "常规赛",
           "opponent": "XROCK",
+          "bigScore": "11:15",
+          "result": "draw",
           "bv": "BV1hy4y1S7Qb",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1606,9 +2006,11 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "1:3",
               "total": "1:8",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1621,9 +2023,11 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1631,24 +2035,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "11:15",
-          "result": "lose"
+          ]
         },
         {
           "week": "W5D2",
           "phase": "常规赛",
-          "opponent": "Dou5",
+          "opponent": "DOU5",
+          "bigScore": "4:14",
+          "result": "draw",
           "bv": "BV1Ly4y1S7x6",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1661,9 +2069,11 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1671,24 +2081,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "4:14",
-          "result": "lose"
+          ]
         },
         {
           "week": "W6D2",
           "phase": "常规赛",
           "opponent": "Tianba",
+          "bigScore": "13:13",
+          "result": "win",
           "bv": "BV13K4y1L7Sr",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1701,9 +2115,11 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "0:5",
               "total": "2:7",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1716,9 +2132,11 @@ window.SEASONS = {
               "survivor": "5:0",
               "hunter": "1:3",
               "total": "6:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1726,24 +2144,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "13:13",
-          "result": "draw"
+          ]
         },
         {
           "week": "W6D3",
           "phase": "常规赛",
           "opponent": "ZQ",
+          "bigScore": "12:13",
+          "result": "draw",
           "bv": "BV1ji4y157no",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "3:1",
               "total": "5:3",
-              "result": "胜",
+              "result": "win",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1756,9 +2178,11 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "0:5",
               "total": "3:6",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1771,9 +2195,11 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1781,24 +2207,28 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "12:13",
-          "result": "lose"
+          ]
         },
         {
           "week": "W7D1",
           "phase": "常规赛",
           "opponent": "MRC",
+          "bigScore": "4:14",
+          "result": "draw",
           "bv": "BV1v64y1f7sc",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1811,9 +2241,11 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "0:5",
               "total": "0:10",
-              "result": "败",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
@@ -1826,121 +2258,17 @@ window.SEASONS = {
               "survivor": "",
               "hunter": "",
               "total": "",
-              "result": "",
+              "result": "draw",
+              "half": "",
               "jelly": "",
               "oppHunter": "",
+              "mates": {},
               "note": "",
               "decode": "",
               "kite": "",
               "rescue": "",
               "pallet": "",
               "heal": ""
-            }
-          ],
-          "bigScore": "4:14",
-          "result": "lose"
-        },
-        {
-          "week": "W7D2",
-          "phase": "常规赛",
-          "opponent": "Weibo",
-          "bv": "",
-          "games": [
-            {
-              "n": 1,
-              "survivor": "3:1",
-              "hunter": "1:3",
-              "total": "4:4"
-            },
-            {
-              "n": 2,
-              "survivor": "3:1",
-              "hunter": "2:2",
-              "total": "5:3"
-            },
-            {
-              "n": 3,
-              "survivor": "2:2",
-              "hunter": "0:5",
-              "total": "2:7"
-            }
-          ]
-        },
-        {
-          "week": "W7D4",
-          "phase": "常规赛",
-          "opponent": "XROCK",
-          "bv": "",
-          "games": [
-            {
-              "n": 1,
-              "survivor": "3:1",
-              "hunter": "2:2",
-              "total": "5:3"
-            },
-            {
-              "n": 2,
-              "survivor": "2:2",
-              "hunter": "1:3",
-              "total": "3:5"
-            },
-            {
-              "n": 3,
-              "survivor": "3:1",
-              "hunter": "1:3",
-              "total": "4:4"
-            },
-            {
-              "n": 4,
-              "survivor": "2:2",
-              "hunter": "1:3",
-              "total": "3:5"
-            }
-          ]
-        },
-        {
-          "week": "W7D5",
-          "phase": "常规赛",
-          "opponent": "Gr",
-          "bv": "",
-          "games": [
-            {
-              "n": 1,
-              "survivor": "3:1",
-              "hunter": "2:2",
-              "total": "5:3"
-            },
-            {
-              "n": 2,
-              "survivor": "1:3",
-              "hunter": "2:2",
-              "total": "3:5"
-            },
-            {
-              "n": 3,
-              "survivor": "3:1",
-              "hunter": "2:2",
-              "total": "5:3"
-            }
-          ]
-        },
-        {
-          "week": "W8D1",
-          "phase": "常规赛",
-          "opponent": "GG",
-          "bv": "BV1rt4y167Vh",
-          "games": [
-            {
-              "n": 1,
-              "survivor": "3:1",
-              "hunter": "2:2",
-              "total": "5:3"
-            },
-            {
-              "n": 2,
-              "survivor": "3:1",
-              "hunter": "2:2",
-              "total": "5:3"
             }
           ]
         },
@@ -1948,16 +2276,28 @@ window.SEASONS = {
           "week": "W8D2",
           "phase": "常规赛",
           "opponent": "CPG",
+          "bigScore": "11:13",
+          "result": "draw",
           "bv": "BV1ky4y1i75g",
+          "mvp": "",
+          "note": "",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
-              "result": "败",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "huan": "祭司",
+                "Jelly": "机械师",
+                "XRR": "雕刻家"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -1970,9 +2310,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先屠后人",
               "jelly": "机械师",
               "oppHunter": "",
+              "mates": {
+                "487": "调香师",
+                "lion": "佣兵",
+                "huan": "祭司",
+                "Jelly": "机械师",
+                "Jiu9": "爱哭鬼"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -1985,9 +2333,17 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
-              "result": "平",
+              "result": "draw",
+              "half": "先人后屠",
               "jelly": "前锋",
               "oppHunter": "",
+              "mates": {
+                "487": "调香师",
+                "lion": "佣兵",
+                "huan": "空军",
+                "Jelly": "前锋",
+                "Jiu9": "宿伞之魂"
+              },
               "note": "",
               "decode": "",
               "kite": "",
@@ -1995,9 +2351,7 @@ window.SEASONS = {
               "pallet": "",
               "heal": ""
             }
-          ],
-          "bigScore": "11:13",
-          "result": "lose"
+          ]
         }
       ]
     },
