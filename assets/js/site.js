@@ -879,7 +879,9 @@
     function slot(name) {
       const used = counts[name] || 0;
       const sig = signature.indexOf(name) >= 0;
-      return '<button type="button" class="slot' + (sig ? " slot--signature" : "") + (current === name ? " slot--active" : "") + '" data-char="' + esc(name) + '">' +
+      const fav = data.favorite === name;
+      return '<button type="button" class="slot' + (sig ? " slot--signature" : "") + (fav ? " slot--favorite" : "") + (current === name ? " slot--active" : "") + '" data-char="' + esc(name) + '">' +
+        (fav ? '<span class="slot__fav">本命</span>' : "") +
         '<span class="slot__name">' + esc(name) + "</span>" +
         '<span class="slot__count">' + (used ? "使用 " + used + " 局" : "—") + "</span></button>";
     }
