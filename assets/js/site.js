@@ -332,6 +332,10 @@
     }
 
     function matchStats(match) {
+      if (!(match.games || []).length && match.bigScore) {
+        const parts = String(match.bigScore).split(":").map(Number);
+        return { wins: parts[0] || 0, losses: parts[1] || 0, draws: Number(match.draws) || 0, ours: 0, theirs: 0, bigOnly: true };
+      }
       let wins = 0;
       let losses = 0;
       let draws = 0;
@@ -365,7 +369,7 @@
     function matchMarkup(match) {
       const stats = matchStats(match);
       const result = matchResult(match);
-      const scoreText = stats.ours + " : " + stats.theirs;
+      const scoreText = stats.bigOnly ? String(match.bigScore || "") : stats.ours + " : " + stats.theirs;
       const bigText = stats.wins + " : " + stats.losses + (stats.draws ? "（" + stats.draws + " 平）" : "");
       const rows = (match.games || []).map(function (game) {
         const jelly = game.jelly
@@ -384,7 +388,7 @@
         : "";
       return '<details class="match">' +
         "<summary>" +
-        '<span class="match__week">' + esc(match.week) + "</span>" +
+        '<span class="match__week">' + esc(match.week || (match.date ? String(match.date).slice(5) : "")) + "</span>" +
         '<span class="match__vs">vs ' + esc(match.opponent) + "</span>" +
         '<span class="match__stage">' + esc(match.phase || "") + "</span>" +
         '<span class="match__score">' + scoreText + "</span>" +
@@ -392,10 +396,10 @@
         '<span class="match__arrow" aria-hidden="true">▾</span>' +
         "</summary>" +
         '<div class="match__body">' +
-        '<p class="match__big">大分 ' + bigText + " · 小分 " + scoreText + (match.mvp ? ' · <span class="mvp">MVP ' + esc(match.mvp) + "</span>" : "") + "</p>" +
-        '<div class="game-scroll"><table class="game-table">' +
+        '<p class="match__big">大分 ' + bigText + (stats.bigOnly ? "" : " · 小分 " + scoreText) + (match.mvp ? ' · <span class="mvp">MVP ' + esc(match.mvp) + "</span>" : "") + "</p>" +
+        (stats.bigOnly ? '<p class="stream__empty">这一场目前只有大分记录，逐局的人 / 屠 / 角色数据待补。</p>' : ('<div class="game-scroll"><table class="game-table">' +
         '<thead><tr><th scope="col">局</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th></tr></thead>' +
-        "<tbody>" + rows + "</tbody></table></div>" +
+        "<tbody>" + rows + "</tbody></table></div>")) +
         video +
         "</div></details>";
     }
