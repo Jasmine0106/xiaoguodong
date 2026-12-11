@@ -2352,6 +2352,74 @@ window.SEASONS = {
               "heal": ""
             }
           ]
+        },
+        {
+          "week": "W7D2",
+          "phase": "常规赛",
+          "opponent": "Weibo",
+          "bigScore": "—",
+          "result": "draw",
+          "bv": "",
+          "games": [
+            {
+              "n": 1,
+              "total": "—",
+              "survivor": "",
+              "hunter": "",
+              "jelly": ""
+            }
+          ]
+        },
+        {
+          "week": "W7D4",
+          "phase": "常规赛",
+          "opponent": "XROCK",
+          "bigScore": "—",
+          "result": "draw",
+          "bv": "",
+          "games": [
+            {
+              "n": 1,
+              "total": "—",
+              "survivor": "",
+              "hunter": "",
+              "jelly": ""
+            }
+          ]
+        },
+        {
+          "week": "W7D5",
+          "phase": "常规赛",
+          "opponent": "Gr",
+          "bigScore": "—",
+          "result": "draw",
+          "bv": "",
+          "games": [
+            {
+              "n": 1,
+              "total": "—",
+              "survivor": "",
+              "hunter": "",
+              "jelly": ""
+            }
+          ]
+        },
+        {
+          "week": "W8D1",
+          "phase": "常规赛",
+          "opponent": "GG",
+          "bigScore": "—",
+          "result": "draw",
+          "bv": "",
+          "games": [
+            {
+              "n": 1,
+              "total": "—",
+              "survivor": "",
+              "hunter": "",
+              "jelly": ""
+            }
+          ]
         }
       ]
     },
