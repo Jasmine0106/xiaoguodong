@@ -834,41 +834,34 @@
     const box = document.getElementById("matchDetail");
     const data = window.SEASONS;
     if (!box || !data) return;
-    const params = new URLSearchParams(location.search);
-    const season = (data.seasons || []).find(function (s) { return s.id === params.get("s"); });
-    const match = season && (season.matches || [])[Number(params.get("m"))];
-    if (!match) { box.innerHTML = '<p class="page-title" style="margin:0">找不到这场比赛</p>'; return; }
-    const games = match.games || [];
-    let ours = 0, theirs = 0;
-    games.forEach(function (g) {
-      const m = /^(\d+):(\d+)$/.exec(String(g.total || "").trim());
-      if (!m) return;
-      ours += Number(m[1]); theirs += Number(m[2]);
-    });
-    let resultText = match.result === "win" ? "胜" : match.result === "lose" ? "负" : match.result === "draw" ? "平" : "";
-    if (!resultText) {
-      const bp = String(match.bigScore || "").split(":").map(Number);
-      resultText = bp.length === 2 && !isNaN(bp[0]) && !isNaN(bp[1]) ? (bp[0] > bp[1] ? "胜" : bp[0] < bp[1] ? "负" : "平") : "";
-    }
-    const scoreText = match.bigScore ? String(match.bigScore) : ours + " : " + theirs;
+    const q = new URLSearchParams(location.search);
+    const season = (data.seasons || []).find(function (s) { return s.id === q.get("s"); });
+    const match = season && (season.matches || [])[Number(q.get("m"))];
+    if (!match) { box.innerHTML = '<p class="page-title">找不到这场比赛</p>'; return; }
     const s = function (v) { return v == null ? "" : String(v); };
-    const rows = games.map(function (g) {
-      return "<tr><td>BO" + g.n + "</td><td>" + s(g.survivor || "—") + "</td><td>" + s(g.hunter || "—") + "</td><td>" + s(g.total || "—") + "</td><td class='jelly'>" + s(g.jelly || "—") + "</td><td>" + s(g.oppHunter || "—") + "</td></tr>";
+    const games = match.games || [];
+    const rtext = match.result === "win" ? "胜" : match.result === "lose" ? "负" : match.result === "draw" ? "平" : "";
+    const t1 = games.map(function (g) {
+      return '<tr><td>BO' + s(g.n) + '</td><td>' + s(g.half) + '</td><td>' + s(g.survivor) + '</td><td>' + s(g.hunter) + '</td><td>' + s(g.total) + '</td><td class="jelly">' + s(g.jelly) + '</td><td>' + s(g.oppHunter) + '</td></tr>';
     }).join("");
-    const hasExtra = games.some(function (g) { return g.note || g.decode || g.kite || g.rescue || g.pallet || g.heal; });
-    const extraRows = games.map(function (g) {
-      return "<tr><td>BO" + g.n + "</td><td>" + s(g.decode || "—") + "</td><td>" + s(g.kite || "—") + "</td><td>" + s(g.rescue || "—") + "</td><td>" + s(g.pallet || "—") + "</td><td>" + s(g.heal || "—") + "</td><td>" + s(g.note || "") + "</td></tr>";
+    const t2 = games.map(function (g) {
+      const mates = g.mates && Object.keys(g.mates).length ? Object.keys(g.mates).map(function (k) { return k + " " + g.mates[k]; }).join(" · ") : "—";
+      return '<tr><td>BO' + s(g.n) + '</td><td>' + mates + '</td></tr>';
     }).join("");
-    const video = match.bv ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + match.bv + '/" target="_blank" rel="noopener noreferrer">' + match.bv + " ↗</a></p>" : "";
+    const t3 = games.map(function (g) {
+      return '<tr><td>BO' + s(g.n) + '</td><td>' + s(g.decode || "—") + '</td><td>' + s(g.kite || "—") + '</td><td>' + s(g.rescue || "—") + '</td><td>' + s(g.pallet || "—") + '</td><td>' + s(g.heal || "—") + '</td><td>' + s(g.note || "") + '</td></tr>';
+    }).join("");
+    const bv = match.bv ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + match.bv + '/" target="_blank" rel="noopener">' + match.bv + ' ↗</a></p>' : "";
     box.innerHTML = '<a class="back-link" href="./records.html">← 返回战绩</a>' +
-      '<p class="file-tag" style="margin-top:22px">' + season.name + " · " + (match.phase || "") + "</p>" +
-      '<h1 class="post-title">vs ' + match.opponent + "</h1>" +
-      '<p class="post-meta"><span>' + (match.date || match.week || "") + "</span><span class='dot'></span><span>小果冻</span></p>" +
-      '<p class="match__big" style="font-size:20px;margin-top:22px">总比分 ' + scoreText + (resultText ? " · " + resultText : "") + (match.mvp ? " · MVP " + match.mvp : "") + "</p>" +
-      (match.note ? '<p class="notice" style="margin-top:12px">' + match.note + "</p>" : "") +
-      (rows ? '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th scope="col">局</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th><th scope="col">对手角色</th></tr></thead><tbody>' + rows + "</tbody></table></div>" : '<p class="notice" style="margin-top:18px">这一场目前只有比分记录，逐局数据待补。</p>') +
-      (hasExtra ? '<h2 class="section-title" style="margin-top:30px;font-size:20px">本局数据</h2><div class="table-wrap" style="margin-top:12px"><table class="table"><thead><tr><th scope="col">局</th><th scope="col">破译</th><th scope="col">牵制</th><th scope="col">救人</th><th scope="col">砸板</th><th scope="col">治疗</th><th scope="col">看点</th></tr></thead><tbody>' + extraRows + "</tbody></table></div>" : "") +
-      video;
+      '<p class="file-tag" style="margin-top:22px">' + season.name + ' · ' + s(match.phase) + '</p>' +
+      '<h1 class="post-title">vs ' + s(match.opponent) + '</h1>' +
+      '<p class="post-meta"><span>' + s(match.week) + '</span></p>' +
+      '<p class="match__big" style="font-size:20px;margin-top:22px">总比分 ' + s(match.bigScore) + (rtext ? ' · ' + rtext : "") + (match.mvp ? ' · MVP ' + s(match.mvp) : "") + '</p>' +
+      (match.note ? '<p class="notice" style="margin-top:12px">备注：' + s(match.note) + '</p>' : "") +
+      '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th>局</th><th>半场</th><th>人</th><th>屠</th><th>合计</th><th>果冻角色</th><th>对手角色</th></tr></thead><tbody>' + t1 + '</tbody></table></div>' +
+      '<h2 style="margin-top:28px;font-size:20px">队友阵容</h2><div class="table-wrap" style="margin-top:12px"><table class="table"><thead><tr><th>局</th><th>上场选手与角色</th></tr></thead><tbody>' + t2 + '</tbody></table></div>' +
+      '<h2 style="margin-top:28px;font-size:20px">本局数据</h2><div class="table-wrap" style="margin-top:12px"><table class="table"><thead><tr><th>局</th><th>破译</th><th>牵制</th><th>救人</th><th>砸板</th><th>治疗</th><th>看点</th></tr></thead><tbody>' + t3 + '</tbody></table></div>' +
+      bv;
   }
 
 })();
