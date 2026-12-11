@@ -417,8 +417,8 @@
       const bigText = stats.wins + " : " + stats.losses + (stats.draws ? "（" + stats.draws + " 平）" : "");
       const hasGames = (match.games || []).length > 0;
       const rows = (match.games || []).map(function (game) {
-        return "<tr><td>BO" + esc(game.n) + "</td><td>" + esc(game.survivor || "—") + "</td><td>" + esc(game.hunter || "—") +
-          "</td><td>" + esc(game.total || "—") + "</td><td class='jelly'>" + esc(game.jelly || "—") + "</td><td>" + esc(game.oppHunter || "—") + "</td></tr>";
+        const mates = game.mates && Object.keys(game.mates).length ? Object.keys(game.mates).map(function (k) { return k + " " + game.mates[k]; }).join(" · ") : "—";
+        return "<tr><td>BO" + esc(game.n) + "</td><td>" + esc(game.half || "—") + "</td><td>" + esc(game.survivor || "—") + "</td><td>" + esc(game.hunter || "—") + "</td><td>" + esc(game.total || "—") + "</td><td class='jelly'>" + esc(game.jelly || "—") + "</td><td>" + esc(game.oppHunter || "—") + "</td><td>" + esc(mates) + "</td><td>" + esc(game.decode || "—") + "</td><td>" + esc(game.kite || "—") + "</td><td>" + esc(game.rescue || "—") + "</td><td>" + esc(game.pallet || "—") + "</td><td>" + esc(game.heal || "—") + "</td><td>" + esc(game.note || "—") + "</td></tr>";
       }).join("");
       const video = match.bv ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + esc(match.bv) + '/" target="_blank" rel="noopener noreferrer">' + esc(match.bv) + " ↗</a></p>" : "";
       const detailUrl = "./match.html?s=" + encodeURIComponent(seasonId) + "&m=" + matchIndex;
