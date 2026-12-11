@@ -1004,7 +1004,8 @@ button {
   font-weight: 600;
 }
 
-.table-wrap {
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-wrap_old {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   overflow: hidden;
