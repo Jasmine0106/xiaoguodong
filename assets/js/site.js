@@ -992,7 +992,7 @@
     const games = match.games || [];
     const rtext = match.result === "win" ? "胜" : match.result === "lose" ? "负" : match.result === "draw" ? "平" : "";
     const t1 = games.map(function (g) {
-      return '<tr><td>BO' + s(g.n) + '</td><td>' + s(g.half) + '</td><td>' + s(g.survivor) + '</td><td>' + s(g.hunter) + '</td><td>' + s(g.total) + '</td><td class="jelly">' + s(g.jelly) + '</td><td>' + s(g.oppHunter) + '</td></tr>';
+      return '<tr><td>BO' + s(g.n) + '</td><td>' + s(g.half) + '</td><td>' + s(g.survivor) + '</td><td>' + s(g.hunter) + '</td><td>' + s(g.total) + '</td><td>' + s(g.result === "win" ? "胜" : g.result === "lose" ? "负" : g.result === "draw" ? "平" : "") + '</td><td class="jelly">' + s(g.jelly) + '</td><td>' + s(g.oppHunter) + '</td></tr>';
     }).join("");
     const t2 = games.map(function (g) {
       const mates = g.mates && Object.keys(g.mates).length ? Object.keys(g.mates).map(function (k) { return k + " " + g.mates[k]; }).join(" · ") : "—";
@@ -1008,7 +1008,7 @@
       '<p class="post-meta"><span>' + s(match.week) + '</span></p>' +
       '<p class="match__big" style="font-size:20px;margin-top:22px">总比分 ' + s(match.bigScore) + (rtext ? ' · ' + rtext : "") + (match.mvp ? ' · MVP ' + s(match.mvp) : "") + '</p>' +
       (match.note ? '<p class="notice" style="margin-top:12px">备注：' + s(match.note) + '</p>' : "") +
-      '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th>局</th><th>半场</th><th>人</th><th>屠</th><th>合计</th><th>果冻角色</th><th>对手角色</th></tr></thead><tbody>' + t1 + '</tbody></table></div>' +
+      '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th>局</th><th>半场</th><th>人</th><th>屠</th><th>合计</th><th>本局结果</th><th>果冻角色</th><th>对手角色</th></tr></thead><tbody>' + t1 + '</tbody></table></div>' +
       '<h2 style="margin-top:28px;font-size:20px">队友阵容</h2><div class="table-wrap" style="margin-top:12px"><table class="table"><thead><tr><th>局</th><th>上场选手与角色</th></tr></thead><tbody>' + t2 + '</tbody></table></div>' +
       '<h2 style="margin-top:28px;font-size:20px">本局数据</h2><div class="table-wrap" style="margin-top:12px"><table class="table"><thead><tr><th>局</th><th>破译</th><th>牵制</th><th>救人</th><th>砸板</th><th>治疗</th><th>看点</th></tr></thead><tbody>' + t3 + '</tbody></table></div>' +
       bv;
