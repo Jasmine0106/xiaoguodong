@@ -405,7 +405,7 @@
         '<p class="post-meta"><span>' + (match.date || match.week || "") + "</span><span class='dot'></span><span>小果冻</span></p>" +
         '<p class="match__big" style="font-size:20px;margin-top:22px">总比分 ' + scoreText + " · " + resultText + (match.mvp ? " · MVP " + match.mvp : "") + "</p>" +
         (rows
-          ? '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th scope="col">局</th><th scope="col">半场</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th><th scope="col">对手角色</th><th scope="col">队友角色</th><th scope="col">破译</th><th scope="col">牵制</th><th scope="col">救人</th><th scope="col">砸板</th><th scope="col">治疗</th><th scope="col">看点</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
+          ? '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th scope="col">局</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th><th scope="col">对手角色</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
           : '<p class="notice" style="margin-top:18px">这一场目前只有比分记录，逐局数据待补。</p>') +
         video;
     }
@@ -417,8 +417,7 @@
       const bigText = stats.wins + " : " + stats.losses + (stats.draws ? "（" + stats.draws + " 平）" : "");
       const hasGames = (match.games || []).length > 0;
       const rows = (match.games || []).map(function (game) {
-        const mates = game.mates && Object.keys(game.mates).length ? Object.keys(game.mates).map(function (k) { return k + " " + game.mates[k]; }).join(" · ") : "—";
-        return "<tr><td>BO" + esc(game.n) + "</td><td>" + esc(game.half || "—") + "</td><td>" + esc(game.survivor || "—") + "</td><td>" + esc(game.hunter || "—") + "</td><td>" + esc(game.total || "—") + "</td><td class='jelly'>" + esc(game.jelly || "—") + "</td><td>" + esc(game.oppHunter || "—") + "</td><td>" + esc(mates) + "</td><td>" + esc(game.decode || "—") + "</td><td>" + esc(game.kite || "—") + "</td><td>" + esc(game.rescue || "—") + "</td><td>" + esc(game.pallet || "—") + "</td><td>" + esc(game.heal || "—") + "</td><td>" + esc(game.note || "—") + "</td></tr>";
+        return "<tr><td>BO" + esc(game.n) + "</td><td>" + esc(game.survivor || "—") + "</td><td>" + esc(game.hunter || "—") + "</td><td>" + esc(game.total || "—") + "</td><td class='jelly'>" + esc(game.jelly || "—") + "</td><td>" + esc(game.oppHunter || "—") + "</td></tr>";
       }).join("");
       const video = match.bv ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + esc(match.bv) + '/" target="_blank" rel="noopener noreferrer">' + esc(match.bv) + " ↗</a></p>" : "";
       const detailUrl = "./match.html?s=" + encodeURIComponent(seasonId) + "&m=" + matchIndex;
@@ -432,7 +431,7 @@
         '<div class="match__body">' +
         '<p class="match__big">大分 ' + bigText + (stats.bigOnly ? "" : " · 小分 " + scoreText) + (match.mvp ? " · MVP " + esc(match.mvp) : "") + "</p>" +
         (hasGames
-          ? '<div class="game-scroll"><table class="game-table"><thead><tr><th scope="col">局</th><th scope="col">半场</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th><th scope="col">对手角色</th><th scope="col">队友角色</th><th scope="col">破译</th><th scope="col">牵制</th><th scope="col">救人</th><th scope="col">砸板</th><th scope="col">治疗</th><th scope="col">看点</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
+          ? '<div class="game-scroll"><table class="game-table"><thead><tr><th scope="col">局</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th><th scope="col">对手角色</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
           : '<p class="stream__empty">这一场目前只有大分记录，逐局数据待补。</p>') +
         '<p class="match__more"><a class="match-open" href="' + detailUrl + '">查看完整详情 →</a></p>' +
         video + "</div></details>";
