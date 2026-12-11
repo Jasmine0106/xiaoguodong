@@ -830,19 +830,64 @@
     const pager = document.getElementById("bookPager");
     const prev = document.getElementById("bookPrev");
     const next = document.getElementById("bookNext");
+    const panel = document.getElementById("characterMatches");
+    const seasons = (window.SEASONS && window.SEASONS.seasons) || [];
     let spread = 0;
+    let current = "";
     const spreads = Math.max(1, Math.ceil(pages.length / 2));
+
+    function normName(name) { return name === "机械" ? "机械师" : name; }
+
+    function usageOf(name) {
+      const rows = [];
+      seasons.forEach(function (season) {
+        (season.matches || []).forEach(function (match, mi) {
+          (match.games || []).forEach(function (g) {
+            if (normName(g.jelly || "") !== name) return;
+            rows.push({ season: season, match: match, mi: mi, game: g });
+          });
+        });
+      });
+      return rows;
+    }
+
+    function renderPanel(name) {
+      if (!panel) return;
+      const rows = usageOf(name);
+      panel.hidden = false;
+      panel.innerHTML = '<div class="char-matches__head"><h3>' + esc(name) + ' · 使用 <strong>' + rows.length + "</strong> 局</h3>" +
+        '<button class="char-matches__close" type="button" data-close aria-label="关闭">×</button></div>' +
+        (rows.length
+          ? '<div class="char-matches__list">' + rows.map(function (row) {
+            const g = row.game, mt = row.match;
+            const when = mt.week || (mt.date ? String(mt.date).slice(5) : "");
+            const result = g.result || (mt.result === "win" ? "胜" : mt.result === "lose" ? "负" : "平");
+            const detail = "./match.html?s=" + encodeURIComponent(row.season.id) + "&m=" + row.mi;
+            return '<div class="char-match">' +
+              '<span class="char-match__season">' + esc(row.season.name) + "</span>" +
+              '<span class="char-match__vs">' + esc(when) + " vs " + esc(mt.opponent) + "</span>" +
+              '<span class="char-match__bo">BO' + esc(g.n) + " · " + esc(g.total || "") + " · " + esc(result) + "</span>" +
+              '<a class="char-match__go" href="' + detail + '">详情 →</a>' +
+              (mt.bv ? '<a class="char-match__bv" href="https://www.bilibili.com/video/' + mt.bv + '/" target="_blank" rel="noopener">BV 录像 ↗</a>' : '<span class="char-match__bv char-match__bv--none">—</span>') +
+              "</div>";
+          }).join("") + "</div>"
+          : '<p class="empty-hint">还没有这场比赛的角色记录。</p>');
+      if (panel.scrollIntoView) panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
 
     function slot(name) {
       const used = counts[name] || 0;
       const sig = signature.indexOf(name) >= 0;
-      return '<div class="slot' + (sig ? " slot--signature" : "") + '"><span class="slot__name">' + esc(name) + '</span><span class="slot__count">' + (used ? "使用 " + used + " 局" : "—") + "</span></div>";
+      return '<button type="button" class="slot' + (sig ? " slot--signature" : "") + (current === name ? " slot--active" : "") + '" data-char="' + esc(name) + '">' +
+        '<span class="slot__name">' + esc(name) + "</span>" +
+        '<span class="slot__count">' + (used ? "使用 " + used + " 局" : "—") + "</span></button>";
     }
 
     function pageHtml(page, side) {
       if (!page) return '<div class="book__page book__page--' + side + ' book__page--blank"></div>';
       const names = (page.rows || []).reduce(function (a, row) { return a.concat(row); }, []);
-      return '<div class="book__page book__page--' + side + '"><div class="book__grid">' + names.map(slot).join("") + '</div><p class="book__pno">— ' + page.number + " —</p></div>";
+      return '<div class="book__page book__page--' + side + '"><div class="book__grid">' + names.map(slot).join("") +
+        '</div><p class="book__pno">— ' + page.number + " —</p></div>";
     }
 
     function paint() {
@@ -860,10 +905,22 @@
       setTimeout(function () { turn.remove(); }, 640);
     }
 
-    if (next && !next.dataset.bound) {
-      next.dataset.bound = "1";
-      next.addEventListener("click", function () { if (spread < spreads - 1) flip(1, function () { spread++; paint(); }); });
+    if (!wrap.dataset.bound) {
+      wrap.dataset.bound = "1";
+      wrap.addEventListener("click", function (event) {
+        const btn = event.target.closest("[data-char]");
+        if (!btn) return;
+        current = btn.getAttribute("data-char");
+        Array.prototype.forEach.call(wrap.querySelectorAll(".slot"), function (el) {
+          el.classList.toggle("slot--active", el === btn);
+        });
+        renderPanel(current);
+      });
+      if (next) next.addEventListener("click", function () { if (spread < spreads - 1) flip(1, function () { spread++; paint(); }); });
       if (prev) prev.addEventListener("click", function () { if (spread > 0) flip(-1, function () { spread--; paint(); }); });
+      if (panel) panel.addEventListener("click", function (event) {
+        if (event.target.closest("[data-close]")) { panel.hidden = true; current = ""; Array.prototype.forEach.call(wrap.querySelectorAll(".slot"), function (el) { el.classList.remove("slot--active"); }); }
+      });
     }
     paint();
   }
