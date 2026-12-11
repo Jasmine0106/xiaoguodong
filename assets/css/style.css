@@ -2092,6 +2092,112 @@ details.fanart-card[open] {
   font-weight: 500;
   color: #ddc79d;
 }
+/* ---------- 角色书（对开翻页） ---------- */
+.book {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: linear-gradient(160deg, rgba(255, 92, 138, 0.07), rgba(120, 225, 255, 0.05));
+  box-shadow: 0 34px 70px -50px rgba(0, 0, 0, 0.95);
+  overflow: hidden;
+}
+
+.book::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 52px;
+  transform: translateX(-50%);
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.1) 45%, rgba(0, 0, 0, 0.1) 55%, rgba(0, 0, 0, 0.5));
+}
+
+.book__page {
+  padding: clamp(18px, 3vw, 32px);
+  background:
+    radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.05), transparent 70%),
+    rgba(10, 12, 17, 0.6);
+}
+
+.book__page--left {
+  border-right: 1px solid var(--line);
+  box-shadow: inset -24px 0 36px -28px rgba(0, 0, 0, 0.98);
+}
+
+.book__page--right {
+  box-shadow: inset 24px 0 36px -28px rgba(0, 0, 0, 0.98);
+}
+
+.book__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.book__pno {
+  margin: 18px 0 0;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  color: var(--ink-3);
+}
+
+.slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 96px;
+  padding: 10px 6px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.024);
+  text-align: center;
+  transition: border-color 0.25s var(--ease), transform 0.25s var(--ease), background 0.25s var(--ease);
+}
+
+.slot:hover {
+  transform: translateY(-2px);
+  border-color: var(--line-2);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.slot__name {
+  font-family: var(--font-display);
+  font-size: 17.5px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.05em;
+}
+
+.slot__count {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+}
+
+.slot--signature {
+  border-color: rgba(255, 92, 138, 0.45);
+  background: linear-gradient(160deg, rgba(255, 92, 138, 0.15), rgba(255, 92, 138, 0.03));
+}
+
+.slot--signature .slot__name {
+  color: #ffd3e0;
+}
+
+@media (max-width: 720px) {
+  .book { grid-template-columns: minmax(0, 1fr); }
+  .book::after { display: none; }
+  .book__page--left { border-right: none; border-bottom: 1px solid var(--line); }
+}
+
 /* ---------- 动效 ---------- */
 [data-reveal] {
   opacity: 0;
