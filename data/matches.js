@@ -1044,15 +1044,21 @@ window.SEASONS = {
               "total": "7:2",
               "result": "win",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
-              "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "jelly": "机械师",
+              "oppHunter": "xawm/红夫人",
+              "mates": {
+                "487": "先知",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jiu9": "梦之女巫"
+              },
+              "note": "开门战冷静博弈砸头，事不过三",
+              "decode": "200",
+              "kite": "22",
+              "rescue": "1",
+              "pallet": "1",
+              "heal": "0"
             },
             {
               "n": 2,
@@ -1061,15 +1067,21 @@ window.SEASONS = {
               "total": "3:5",
               "result": "draw",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "机械师",
+              "oppHunter": "PPXia/红夫人",
+              "mates": {
+                "487": "调香师",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "机械师",
+                "Jue": "26号守卫"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "0",
+              "kite": "74",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 3,
@@ -1078,15 +1090,21 @@ window.SEASONS = {
               "total": "5:3",
               "result": "win",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "先知",
+              "oppHunter": "PPXia/26号守卫",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "WY": "佣兵",
+                "Jelly": "先知",
+                "Jue": "蜘蛛"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "206",
+              "kite": "51",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "1"
             }
           ]
         },
@@ -1107,15 +1125,21 @@ window.SEASONS = {
               "total": "2:7",
               "result": "draw",
               "half": "先人后屠",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "机械师",
+              "oppHunter": "ppx/红夫人",
+              "mates": {
+                "487": "先知",
+                "lion": "佣兵",
+                "WY": "祭司",
+                "Jelly": "机械师",
+                "Jiu9": "梦之女巫"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "142",
+              "kite": "63",
+              "rescue": "2",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 2,
@@ -1124,15 +1148,21 @@ window.SEASONS = {
               "total": "5:5",
               "result": "draw",
               "half": "先人后屠",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "机械师",
+              "oppHunter": "ppx/梦之女巫",
+              "mates": {
+                "487": "守墓人",
+                "lion": "佣兵",
+                "WY": "祭司",
+                "Jelly": "机械师",
+                "Jue": "红夫人"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "200",
+              "kite": "18",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 3,
@@ -1141,15 +1171,21 @@ window.SEASONS = {
               "total": "4:4",
               "result": "draw",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "祭司",
+              "oppHunter": "ppx/小提琴家",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "WY": "佣兵",
+                "Jelly": "祭司",
+                "Jue": "蜘蛛"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "173",
+              "kite": "13",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             }
           ]
         },
@@ -1170,15 +1206,21 @@ window.SEASONS = {
               "total": "2:7",
               "result": "draw",
               "half": "先人后屠",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "机械师",
+              "oppHunter": "kuaji/疯眼",
+              "mates": {
+                "487": "前锋",
+                "lion": "先知",
+                "Jelly": "机械师",
+                "naiyu": "佣兵",
+                "Jiu9": "梦之女巫"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "213",
+              "kite": "64",
+              "rescue": "0",
+              "pallet": "1",
+              "heal": "0"
             },
             {
               "n": 2,
@@ -1187,15 +1229,21 @@ window.SEASONS = {
               "total": "5:3",
               "result": "win",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
-              "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "jelly": "机械师",
+              "oppHunter": "kuaji/梦之女巫",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "Jelly": "机械师",
+                "naiyu": "守墓人",
+                "Jue": "红夫人"
+              },
+              "note": "好配合",
+              "decode": "325",
+              "kite": "64",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 3,
@@ -1204,15 +1252,21 @@ window.SEASONS = {
               "total": "4:4",
               "result": "draw",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "先知",
+              "oppHunter": "kuaji/梦之女巫",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "Jelly": "先知",
+                "naiyu": "守墓人",
+                "Jue": "黄衣之主"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "229",
+              "kite": "86",
+              "rescue": "0",
+              "pallet": "1",
+              "heal": "0"
             }
           ]
         },
@@ -1233,15 +1287,20 @@ window.SEASONS = {
               "total": "4:4",
               "result": "draw",
               "half": "先人后屠",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "机械师",
+              "oppHunter": "Yue./梦之女巫",
+              "mates": {
+                "487": "先知",
+                "lion": "祭司",
+                "WY": "佣兵",
+                "Jelly": "机械师"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "221",
+              "kite": "107",
+              "rescue": "1",
+              "pallet": "1",
+              "heal": "2"
             },
             {
               "n": 2,
@@ -1250,15 +1309,20 @@ window.SEASONS = {
               "total": "4:4",
               "result": "draw",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
-              "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "jelly": "前锋",
+              "oppHunter": "Yue./红夫人",
+              "mates": {
+                "487": "调香师",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "前锋"
+              },
+              "note": "走位躲镜像 螺旋球 非常灵性的运营",
+              "decode": "154",
+              "kite": "72",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 3,
@@ -1267,15 +1331,21 @@ window.SEASONS = {
               "total": "7:2",
               "result": "win",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
-              "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "jelly": "前锋",
+              "oppHunter": "Yue./小提琴家",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "WY": "守墓人",
+                "Jelly": "前锋",
+                "Jue": "小提琴家"
+              },
+              "note": "稳健抗压牵制，“一点机会都没有”",
+              "decode": "86",
+              "kite": "94",
+              "rescue": "1",
+              "pallet": "0",
+              "heal": "0"
             }
           ]
         },
@@ -1296,15 +1366,20 @@ window.SEASONS = {
               "total": "7:2",
               "result": "win",
               "half": "先人后屠",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
-              "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "jelly": "机械师",
+              "oppHunter": "Afu/红夫人",
+              "mates": {
+                "487": "前锋",
+                "lion": "祭司",
+                "WY": "佣兵",
+                "Jelly": "机械师"
+              },
+              "note": "一溜娃娃扛刀",
+              "decode": "40",
+              "kite": "53",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 2,
@@ -1313,15 +1388,20 @@ window.SEASONS = {
               "total": "4:4",
               "result": "draw",
               "half": "先人后屠",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "前锋",
+              "oppHunter": "Afu/红夫人",
+              "mates": {
+                "487": "调香师",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "前锋"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "110",
+              "kite": "71",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "1"
             },
             {
               "n": 3,
@@ -1330,15 +1410,21 @@ window.SEASONS = {
               "total": "5:3",
               "result": "win",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "先知",
+              "oppHunter": "Afu/26号守卫",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "WY": "佣兵",
+                "Jelly": "先知",
+                "Jue": "小提琴家"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "200",
+              "kite": "0",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             }
           ]
         },
@@ -1359,15 +1445,20 @@ window.SEASONS = {
               "total": "4:4",
               "result": "draw",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
-              "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "jelly": "机械师",
+              "oppHunter": "Sese/梦之女巫",
+              "mates": {
+                "487": "前锋",
+                "lion": "先知",
+                "WY": "佣兵",
+                "Jelly": "机械师"
+              },
+              "note": "一溜（？）娃娃扛刀",
+              "decode": "184",
+              "kite": "57",
+              "rescue": "1",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 2,
@@ -1376,15 +1467,21 @@ window.SEASONS = {
               "total": "4:4",
               "result": "draw",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "祭司",
+              "oppHunter": "D/爱哭鬼",
+              "mates": {
+                "487": "先知",
+                "lion": "佣兵",
+                "WY": "守墓人",
+                "Jelly": "祭司",
+                "Jue": "26号守卫"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "200",
+              "kite": "6",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 3,
@@ -1393,15 +1490,21 @@ window.SEASONS = {
               "total": "4:4",
               "result": "draw",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
-              "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "jelly": "前锋",
+              "oppHunter": "D/爱哭鬼",
+              "mates": {
+                "487": "调香师",
+                "lion": "先知",
+                "WY": "守墓人",
+                "Jelly": "前锋",
+                "Jue": "红夫人"
+              },
+              "note": "撞救+补撞+躲火 保住优势",
+              "decode": "134",
+              "kite": "41",
+              "rescue": "1",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 4,
@@ -1410,15 +1513,21 @@ window.SEASONS = {
               "total": "5:3",
               "result": "win",
               "half": "先人后屠",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "前锋",
+              "oppHunter": "D/爱哭鬼",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "WY": "守墓人",
+                "Jelly": "前锋",
+                "Jue": "小提琴家"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "100",
+              "kite": "21",
+              "rescue": "2",
+              "pallet": "0",
+              "heal": "1"
             },
             {
               "n": 5,
@@ -1427,15 +1536,21 @@ window.SEASONS = {
               "total": "8:1",
               "result": "win",
               "half": "先人后屠",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "前锋",
+              "oppHunter": "D/爱哭鬼",
+              "mates": {
+                "487": "勘探员",
+                "lion": "杂技演员",
+                "WY": "守墓人",
+                "Jelly": "前锋",
+                "Jue": "蜘蛛"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "116",
+              "kite": "58",
+              "rescue": "2",
+              "pallet": "0",
+              "heal": "1"
             }
           ]
         },
@@ -1456,15 +1571,20 @@ window.SEASONS = {
               "total": "1:8",
               "result": "draw",
               "half": "先人后屠",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "前锋",
+              "oppHunter": "PPXia/26号守卫",
+              "mates": {
+                "487": "先知",
+                "lion": "祭司",
+                "WY": "佣兵",
+                "Jelly": "前锋"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "272",
+              "kite": "65",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 2,
@@ -1473,15 +1593,21 @@ window.SEASONS = {
               "total": "2:7",
               "result": "draw",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "前锋",
+              "oppHunter": "PPXia/小提琴家",
+              "mates": {
+                "487": "调香师",
+                "lion": "祭司",
+                "WY": "佣兵",
+                "Jelly": "前锋",
+                "Jue": "红夫人"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "53",
+              "kite": "72",
+              "rescue": "1",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 3,
@@ -1490,15 +1616,21 @@ window.SEASONS = {
               "total": "1:8",
               "result": "draw",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
-              "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "jelly": "祭司",
+              "oppHunter": "xawm/26号守卫",
+              "mates": {
+                "487": "先知",
+                "lion": "杂技演员",
+                "WY": "佣兵",
+                "Jelly": "祭司",
+                "Jue": "红夫人"
+              },
+              "note": "求果冻心理阴影面积",
+              "decode": "0",
+              "kite": "60",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             }
           ]
         }
@@ -1773,15 +1905,21 @@ window.SEASONS = {
               "total": "3:5",
               "result": "draw",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
-              "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "jelly": "机械师",
+              "oppHunter": "ppx/梦之女巫",
+              "mates": {
+                "487": "前锋",
+                "lion": "佣兵",
+                "huan": "祭司",
+                "Jelly": "机械师",
+                "Jue": "26号守卫"
+              },
+              "note": "开局盖了个板",
+              "decode": "255",
+              "kite": "38",
+              "rescue": "0",
+              "pallet": "1",
+              "heal": "0"
             },
             {
               "n": 2,
@@ -1790,10 +1928,16 @@ window.SEASONS = {
               "total": "6:3",
               "result": "win",
               "half": "先人后屠",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
-              "note": "",
+              "jelly": "冒险家",
+              "oppHunter": "ppx/雕刻家",
+              "mates": {
+                "487": "先知",
+                "lion": "佣兵",
+                "huan": "祭司",
+                "Jelly": "冒险家",
+                "Jue": "雕刻家"
+              },
+              "note": "冒险家狗狗祟祟走地窖",
               "decode": "",
               "kite": "",
               "rescue": "",
@@ -1807,15 +1951,21 @@ window.SEASONS = {
               "total": "3:5",
               "result": "draw",
               "half": "先屠后人",
-              "jelly": "",
-              "oppHunter": "",
-              "mates": {},
+              "jelly": "机械师",
+              "oppHunter": "红夫人",
+              "mates": {
+                "487": "调香师",
+                "lion": "守墓人",
+                "huan": "冒险家",
+                "Jelly": "机械师",
+                "Jue": "爱哭鬼"
+              },
               "note": "",
-              "decode": "",
-              "kite": "",
-              "rescue": "",
-              "pallet": "",
-              "heal": ""
+              "decode": "84",
+              "kite": "45",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             }
           ]
         },
