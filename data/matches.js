@@ -54,26 +54,49 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
+              "result": "胜",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
+              "result": "平",
               "jelly": "前锋",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "5:0",
               "total": "8:1",
+              "result": "胜",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "17:8",
+          "result": "win"
         },
         {
           "week": "W1D2",
@@ -86,26 +109,49 @@ window.SEASONS = {
               "survivor": "1:3",
               "hunter": "0:5",
               "total": "1:8",
+              "result": "败",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "5:0",
               "total": "5:5",
+              "result": "平",
               "jelly": "前锋",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
+              "result": "平",
               "jelly": "祭司",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "10:17",
+          "result": "lose"
         },
         {
           "week": "W2D1",
@@ -118,26 +164,49 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "0:5",
               "total": "3:6",
+              "result": "败",
               "jelly": "先知",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
+              "result": "平",
               "jelly": "先知",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
+              "result": "败",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "10:15",
+          "result": "lose"
         },
         {
           "week": "W2D3",
@@ -150,26 +219,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
+              "result": "胜",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
+              "result": "平",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "5:0",
               "hunter": "1:3",
               "total": "6:3",
+              "result": "胜",
               "jelly": "祭司",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "17:9",
+          "result": "win"
         },
         {
           "week": "W3D1",
@@ -182,26 +274,49 @@ window.SEASONS = {
               "survivor": "1:3",
               "hunter": "2:2",
               "total": "3:5",
+              "result": "败",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
+              "result": "胜",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
+              "result": "胜",
               "jelly": "先知",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "13:11",
+          "result": "win"
         },
         {
           "week": "W3D3",
@@ -214,26 +329,49 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
+              "result": "平",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
+              "result": "平",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
+              "result": "败",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "10:15",
+          "result": "lose"
         },
         {
           "week": "W4D1",
@@ -246,18 +384,34 @@ window.SEASONS = {
               "survivor": "5:0",
               "hunter": "2:2",
               "total": "7:2",
+              "result": "胜",
               "jelly": "先知",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "5:0",
               "hunter": "1:3",
               "total": "6:3",
+              "result": "胜",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "13:5",
+          "result": "win"
         },
         {
           "week": "W5D2",
@@ -270,26 +424,49 @@ window.SEASONS = {
               "survivor": "5:0",
               "hunter": "2:2",
               "total": "7:2",
+              "result": "胜",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
+              "result": "平",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
+              "result": "败",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "14:11",
+          "result": "win"
         },
         {
           "week": "W5D3",
@@ -302,18 +479,34 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "1:3",
               "total": "1:8",
+              "result": "败",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
+              "result": "败",
               "jelly": "先知",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "4:13",
+          "result": "lose"
         },
         {
           "week": "W6D2",
@@ -326,26 +519,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
+              "result": "平",
               "jelly": "祭司",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "0:5",
               "total": "2:7",
+              "result": "败",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "3:1",
               "total": "6:2",
+              "result": "胜",
               "jelly": "前锋",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "12:13",
+          "result": "lose"
         },
         {
           "week": "W6D3",
@@ -358,18 +574,34 @@ window.SEASONS = {
               "survivor": "1:3",
               "hunter": "1:3",
               "total": "2:6",
+              "result": "败",
               "jelly": "机械师",
-              "oppHunter": "Dx/红夫人"
+              "oppHunter": "Dx/红夫人",
+              "note": "",
+              "decode": "58",
+              "kite": "44",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
+              "result": "败",
               "jelly": "调香师",
-              "oppHunter": "Dx/红夫人"
+              "oppHunter": "Dx/红夫人",
+              "note": "",
+              "decode": "83",
+              "kite": "15",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             }
-          ]
+          ],
+          "bigScore": "4:13",
+          "result": "lose"
         },
         {
           "week": "W7D3",
@@ -382,26 +614,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
+              "result": "平",
               "jelly": "机械师",
-              "oppHunter": "Ymm/梦之女巫"
+              "oppHunter": "Ymm/梦之女巫",
+              "note": "",
+              "decode": "100",
+              "kite": "43",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "1:3",
               "total": "1:8",
+              "result": "败",
               "jelly": "机械师",
-              "oppHunter": "Ymm/梦之女巫"
+              "oppHunter": "Ymm/梦之女巫",
+              "note": "",
+              "decode": "107",
+              "kite": "63",
+              "rescue": "0",
+              "pallet": "2",
+              "heal": "0"
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "0:5",
               "total": "2:7",
+              "result": "败",
               "jelly": "机械师",
-              "oppHunter": "Ken/小提琴家"
+              "oppHunter": "Ken/小提琴家",
+              "note": "",
+              "decode": "286",
+              "kite": "12",
+              "rescue": "1",
+              "pallet": "0",
+              "heal": "0"
             }
-          ]
+          ],
+          "bigScore": "7:19",
+          "result": "lose"
         },
         {
           "week": "W8D2",
@@ -414,26 +669,49 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "0:5",
               "total": "0:10",
+              "result": "败",
               "jelly": "祭司",
-              "oppHunter": "Sese/红夫人"
+              "oppHunter": "Sese/红夫人",
+              "note": "",
+              "decode": "234",
+              "kite": "54",
+              "rescue": "1",
+              "pallet": "0",
+              "heal": "3"
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
+              "result": "平",
               "jelly": "机械师",
-              "oppHunter": "Sese/红夫人"
+              "oppHunter": "Sese/红夫人",
+              "note": "母凭子贵两台半",
+              "decode": "0",
+              "kite": "87",
+              "rescue": "0",
+              "pallet": "0",
+              "heal": "0"
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
+              "result": "平",
               "jelly": "祭司",
-              "oppHunter": "Sese/小提琴家"
+              "oppHunter": "Sese/小提琴家",
+              "note": "优秀的博弈和躲弦",
+              "decode": "0",
+              "kite": "98",
+              "rescue": "0",
+              "pallet": "1",
+              "heal": "0"
             }
-          ]
+          ],
+          "bigScore": "8:18",
+          "result": "lose"
         },
         {
           "week": "W9D1",
@@ -446,26 +724,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "15:10",
+          "result": "win"
         },
         {
           "week": "W10D1",
@@ -478,26 +779,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "0:5",
               "total": "2:7",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "5:0",
               "total": "5:5",
+              "result": "平",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
+              "result": "平",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "11:16",
+          "result": "lose"
         },
         {
           "week": "W11D1",
@@ -510,26 +834,49 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
+              "result": "平",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "11:14",
+          "result": "lose"
         },
         {
           "week": "W12D2",
@@ -542,26 +889,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
+              "result": "平",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
+              "result": "平",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "15:10",
+          "result": "win"
         },
         {
           "week": "W13D1",
@@ -574,26 +944,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
+              "result": "平",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "16:9",
+          "result": "win"
         },
         {
           "week": "D1",
@@ -658,6 +1051,146 @@ window.SEASONS = {
               "total": "1:8"
             }
           ]
+        },
+        {
+          "week": "Day1",
+          "phase": "季后赛",
+          "opponent": "Weibo",
+          "bigScore": "25:16",
+          "result": "win",
+          "bv": "BV1Y54y117nT",
+          "games": [
+            {
+              "n": 1,
+              "survivor": "3:1",
+              "hunter": "1:3",
+              "total": "4:4",
+              "result": "平",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
+            },
+            {
+              "n": 2,
+              "survivor": "2:2",
+              "hunter": "2:2",
+              "total": "4:4",
+              "result": "平",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
+            },
+            {
+              "n": 3,
+              "survivor": "3:1",
+              "hunter": "1:3",
+              "total": "4:4",
+              "result": "平",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
+            },
+            {
+              "n": 4,
+              "survivor": "3:1",
+              "hunter": "2:2",
+              "total": "5:3",
+              "result": "胜",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
+            },
+            {
+              "n": 5,
+              "survivor": "3:1",
+              "hunter": "5:0",
+              "total": "8:1",
+              "result": "胜",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
+            }
+          ]
+        },
+        {
+          "week": "Day2",
+          "phase": "季后赛",
+          "opponent": "GG",
+          "bigScore": "4:23",
+          "result": "lose",
+          "bv": "BV1Y54y117nT",
+          "games": [
+            {
+              "n": 1,
+              "survivor": "0:5",
+              "hunter": "1:3",
+              "total": "1:8",
+              "result": "败",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
+            },
+            {
+              "n": 2,
+              "survivor": "0:5",
+              "hunter": "2:2",
+              "total": "2:7",
+              "result": "败",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
+            },
+            {
+              "n": 3,
+              "survivor": "0:5",
+              "hunter": "1:3",
+              "total": "1:8",
+              "result": "败",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
+            }
+          ]
         }
       ]
     },
@@ -693,26 +1226,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
+              "result": "败",
               "jelly": "前锋",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "5:0",
               "hunter": "0:5",
               "total": "5:5",
+              "result": "平",
               "jelly": "前锋",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "5:0",
               "total": "8:1",
+              "result": "胜",
               "jelly": "守墓人",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "16:11",
+          "result": "win"
         },
         {
           "week": "W1D3",
@@ -725,18 +1281,34 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
+              "result": "败",
               "jelly": "前锋",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
+              "result": "败",
               "jelly": "前锋",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "6:10",
+          "result": "lose"
         },
         {
           "week": "W1D5",
@@ -749,18 +1321,34 @@ window.SEASONS = {
               "survivor": "5:0",
               "hunter": "2:2",
               "total": "7:2",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "5:0",
               "hunter": "5:0",
               "total": "10:0",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "17:2",
+          "result": "win"
         },
         {
           "week": "W2D2",
@@ -773,18 +1361,34 @@ window.SEASONS = {
               "survivor": "1:3",
               "hunter": "2:2",
               "total": "3:5",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "5:12",
+          "result": "lose"
         },
         {
           "week": "W3D1",
@@ -797,26 +1401,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "1:3",
               "hunter": "5:0",
               "total": "6:3",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "12:13",
+          "result": "lose"
         },
         {
           "week": "W4D2",
@@ -829,26 +1456,49 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "5:0",
               "hunter": "1:3",
               "total": "6:3",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
+              "result": "平",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "12:14",
+          "result": "lose"
         },
         {
           "week": "W4D4",
@@ -861,38 +1511,74 @@ window.SEASONS = {
               "survivor": "0:5",
               "hunter": "1:3",
               "total": "1:8",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "2:2",
               "total": "2:7",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "3:15",
+          "result": "lose"
         },
         {
           "week": "W4D5",
           "phase": "常规赛",
           "opponent": "Dou5",
-          "bv": "",
+          "bv": "BV1VD4y1X7Lv",
           "games": [
             {
               "n": 1,
               "survivor": "2:2",
               "hunter": "5:0",
-              "total": "7:2"
+              "total": "7:2",
+              "result": "胜",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "3:1",
-              "total": "6:2"
+              "total": "6:2",
+              "result": "胜",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "13:4",
+          "result": "win"
         },
         {
           "week": "W5D1",
@@ -905,46 +1591,89 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "5:0",
               "total": "7:2",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "1:3",
               "total": "1:8",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "11:15",
+          "result": "lose"
         },
         {
           "week": "W5D2",
           "phase": "常规赛",
           "opponent": "Dou5",
-          "bv": "",
+          "bv": "BV1Ly4y1S7x6",
           "games": [
             {
               "n": 1,
               "survivor": "0:5",
               "hunter": "2:2",
-              "total": "2:7"
+              "total": "2:7",
+              "result": "败",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "2:2",
-              "total": "2:7"
+              "total": "2:7",
+              "result": "败",
+              "jelly": "",
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "4:14",
+          "result": "lose"
         },
         {
           "week": "W6D2",
@@ -957,26 +1686,49 @@ window.SEASONS = {
               "survivor": "3:1",
               "hunter": "2:2",
               "total": "5:3",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "2:2",
               "hunter": "0:5",
               "total": "2:7",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "5:0",
               "hunter": "1:3",
               "total": "6:3",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "13:13",
+          "result": "draw"
         },
         {
           "week": "W6D3",
@@ -989,26 +1741,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "3:1",
               "total": "5:3",
+              "result": "胜",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "0:5",
               "total": "3:6",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
+              "result": "平",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "12:13",
+          "result": "lose"
         },
         {
           "week": "W7D1",
@@ -1021,26 +1796,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "2:2",
               "total": "4:4",
+              "result": "平",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "0:5",
               "hunter": "0:5",
               "total": "0:10",
+              "result": "败",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "",
               "hunter": "",
               "total": "",
+              "result": "",
               "jelly": "",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "4:14",
+          "result": "lose"
         },
         {
           "week": "W7D2",
@@ -1157,26 +1955,49 @@ window.SEASONS = {
               "survivor": "2:2",
               "hunter": "1:3",
               "total": "3:5",
+              "result": "败",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 2,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
+              "result": "平",
               "jelly": "机械师",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             },
             {
               "n": 3,
               "survivor": "3:1",
               "hunter": "1:3",
               "total": "4:4",
+              "result": "平",
               "jelly": "前锋",
-              "oppHunter": ""
+              "oppHunter": "",
+              "note": "",
+              "decode": "",
+              "kite": "",
+              "rescue": "",
+              "pallet": "",
+              "heal": ""
             }
-          ]
+          ],
+          "bigScore": "11:13",
+          "result": "lose"
         }
       ]
     },
