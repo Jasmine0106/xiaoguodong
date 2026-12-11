@@ -405,7 +405,7 @@
         '<p class="post-meta"><span>' + (match.date || match.week || "") + "</span><span class='dot'></span><span>小果冻</span></p>" +
         '<p class="match__big" style="font-size:20px;margin-top:22px">总比分 ' + scoreText + " · " + resultText + (match.mvp ? " · MVP " + match.mvp : "") + "</p>" +
         (rows
-          ? '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th scope="col">局</th><th scope="col">人</th><th scope="col">屠</th><th scope="col">合计</th><th scope="col">果冻角色</th><th scope="col">对手角色</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
+          ? '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th scope="col">局</th><th scope="col">求生</th><th scope="col">监管</th><th scope="col">合计</th><th scope="col">结果</th><th scope="col">果冻角色</th><th scope="col">对手角色</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
           : '<p class="notice" style="margin-top:18px">这一场目前只有比分记录，逐局数据待补。</p>') +
         video;
     }
@@ -417,7 +417,8 @@
       const bigText = stats.wins + " : " + stats.losses + (stats.draws ? "（" + stats.draws + " 平）" : "");
       const hasGames = (match.games || []).length > 0;
       const rows = (match.games || []).map(function (game) {
-        return "<tr><td>BO" + esc(game.n) + "</td><td>" + esc(game.survivor || "—") + "</td><td>" + esc(game.hunter || "—") + "</td><td>" + esc(game.total || "—") + "</td><td class='jelly'>" + esc(game.jelly || "—") + "</td><td>" + esc(game.oppHunter || "—") + "</td></tr>";
+        const res = game.result === "win" ? "胜" : game.result === "lose" ? "负" : game.result === "draw" ? "平" : (game.result || "—");
+        return "<tr><td>BO" + esc(game.n) + "</td><td>" + esc(game.survivor || "—") + "</td><td>" + esc(game.hunter || "—") + "</td><td>" + esc(game.total || "—") + "</td><td>" + esc(res) + "</td><td class='jelly'>" + esc(game.jelly || "—") + "</td><td>" + esc(game.oppHunter || "—") + "</td></tr>";
       }).join("");
       const video = match.bv ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + esc(match.bv) + '/" target="_blank" rel="noopener noreferrer">' + esc(match.bv) + " ↗</a></p>" : "";
       const detailUrl = "./match.html?s=" + encodeURIComponent(seasonId) + "&m=" + matchIndex;
