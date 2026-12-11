@@ -2077,22 +2077,21 @@ details.fanart-card[open] {
 .honor-banner {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  margin: 20px 0 0;
-  padding: 9px 18px;
-  border: 1px solid rgba(233, 195, 124, 0.45);
+  gap: 6px;
+  margin: 14px 0 0;
+  padding: 4px 11px;
+  border: 1px solid rgba(233, 195, 124, 0.22);
   border-radius: 999px;
-  background: linear-gradient(100deg, rgba(233, 195, 124, 0.16), rgba(233, 195, 124, 0.04));
-  color: #f2dcae;
-  font-size: 14px;
+  background: rgba(233, 195, 124, 0.06);
+  color: #c9b48c;
+  font-size: 12.5px;
   letter-spacing: 0.02em;
 }
 
 .honor-banner strong {
-  font-weight: 600;
-  color: #ffe9c2;
+  font-weight: 500;
+  color: #ddc79d;
 }
-
 /* ---------- 动效 ---------- */
 [data-reveal] {
   opacity: 0;
