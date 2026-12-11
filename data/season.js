@@ -5,14 +5,16 @@
 
 window.SEASON = {
   updated: "2026-12",
-  // 赛季基本信息（不确定的先留空，页面会显示「待补充」）
-  name: "",
-  team: "",
-  phase: "",
-  note: "这个栏目是给当前赛季留的位置：赛季名、赛程比分、关键数据和看点，等内容定下来再填。",
+  // 赛季基本信息
+  name: "2026 IVL 秋季赛",
+  team: "北京 WBG",
+  phase: "常规赛",
+  note: "当前赛季：2026 IVL 秋季赛，北京 WBG，常规赛阶段。数据会随赛程更新。",
 
   // 关键数据：[{ label: "上场局数", value: "12" }, ...]
-  stats: [],
+  stats: [
+    { label: "MVP 数", value: "1" },
+  ],
 
   // 赛程与比分：[{ date: "2026-10-10", opponent: "GG", score: "2:1", result: "胜" }, ...]
   schedule: [],
