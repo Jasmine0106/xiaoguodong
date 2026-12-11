@@ -366,49 +366,7 @@
       return result === "win" ? "胜" : result === "lose" ? "负" : "平";
     }
 
-    function renderMatchDetail() {
-      const box = document.getElementById("matchDetail");
-      const data = window.SEASONS;
-      if (!box || !data) return;
-      const params = new URLSearchParams(location.search);
-      const season = (data.seasons || []).find(function (s) { return s.id === params.get("s"); });
-      const match = season && (season.matches || [])[Number(params.get("m"))];
-      if (!match) {
-        box.innerHTML = '<p class="page-title" style="margin:0">找不到这场比赛</p>';
-        return;
-      }
-      const games = match.games || [];
-      let ours = 0, theirs = 0, wins = 0, losses = 0, draws = 0;
-      const bigOnly = !games.length && !!match.bigScore;
-      if (bigOnly) {
-        const p = String(match.bigScore).split(":").map(Number);
-        wins = p[0] || 0; losses = p[1] || 0; draws = Number(match.draws) || 0;
-      } else {
-        games.forEach(function (g) {
-          const m = /^(\d+):(\d+)$/.exec(String(g.total || "").trim());
-          if (!m) return;
-          const a = Number(m[1]), b = Number(m[2]);
-          ours += a; theirs += b;
-          if (a > b) wins++; else if (a < b) losses++; else draws++;
-        });
-      }
-      const win = wins !== losses ? wins > losses : (ours === theirs ? null : ours > theirs);
-      const resultText = win === true ? "胜" : win === false ? "负" : "平";
-      const scoreText = bigOnly ? String(match.bigScore || "") : ours + " : " + theirs;
-      const rows = games.map(function (g) {
-        return "<tr><td>BO" + g.n + "</td><td>" + (g.survivor || "—") + "</td><td>" + (g.hunter || "—") + "</td><td>" + (g.total || "—") + "</td><td class='jelly'>" + (g.jelly || "—") + "</td><td>" + (g.oppHunter || "—") + "</td></tr>";
-      }).join("");
-      const video = match.bv ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + match.bv + '/" target="_blank" rel="noopener noreferrer">' + match.bv + " ↗</a></p>" : "";
-      box.innerHTML = '<a class="back-link" href="./records.html">← 返回战绩</a>' +
-        '<p class="file-tag" style="margin-top:22px">' + season.name + " · " + (match.phase || "") + "</p>" +
-        '<h1 class="post-title">vs ' + match.opponent + "</h1>" +
-        '<p class="post-meta"><span>' + (match.date || match.week || "") + "</span><span class='dot'></span><span>小果冻</span></p>" +
-        '<p class="match__big" style="font-size:20px;margin-top:22px">总比分 ' + scoreText + " · " + resultText + (match.mvp ? " · MVP " + match.mvp : "") + "</p>" +
-        (rows
-          ? '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th scope="col">局</th><th scope="col">求生</th><th scope="col">监管</th><th scope="col">合计</th><th scope="col">结果</th><th scope="col">果冻角色</th><th scope="col">对手角色</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
-          : '<p class="notice" style="margin-top:18px">这一场目前只有比分记录，逐局数据待补。</p>') +
-        video;
-    }
+    
 
     function matchMarkup(match, seasonId, matchIndex) {
       const stats = matchStats(match);
@@ -960,7 +918,47 @@
     }).join("");
   }
 
-  function init() {
+function renderMatchDetail() {
+    var box = document.getElementById("matchDetail");
+    var data = window.SEASONS;
+    if (!box || !data) return;
+    var q = new URLSearchParams(location.search);
+    var season = (data.seasons || []).find(function (x) { return x.id === q.get("s"); });
+    var match = season && (season.matches || [])[Number(q.get("m"))];
+    if (!match) { box.innerHTML = '<p class="page-title">找不到这场比赛</p>'; return; }
+    var c = function (v) { return v === undefined || v === null || v === "" ? "—" : String(v); };
+    var games = match.games || [];
+    var players = ["lion", "WY", "huan", "487", "Jelly", "naiyu", "Jue", "Jiu9", "XRR", "Crazy"];
+    var rtext = match.result === "win" ? "胜" : match.result === "lose" ? "负" : match.result === "draw" ? "平" : "";
+    var gResult = function (g) { return g.result === "win" ? "胜" : g.result === "lose" ? "负" : g.result === "draw" ? "平" : "—"; };
+    var head1 = "<tr><th>局</th><th>半场</th><th>求生</th><th>监管</th><th>合计</th><th>结果</th><th>果冻角色</th><th>对手角色</th></tr>";
+    var head2 = "<tr><th>局</th>" + players.map(function (p) { return "<th>" + p + "</th>"; }).join("") + "</tr>";
+    var head3 = "<tr><th>局</th><th>破译</th><th>牵制</th><th>救人</th><th>砸板</th><th>治疗</th><th>看点</th></tr>";
+    var t1 = games.map(function (g) {
+      return "<tr><td>BO" + c(g.n) + "</td><td>" + c(g.half) + "</td><td>" + c(g.survivor) + "</td><td>" + c(g.hunter) + "</td><td>" + c(g.total) + "</td><td>" + gResult(g) + "</td><td class='jelly'>" + c(g.jelly) + "</td><td>" + c(g.oppHunter) + "</td></tr>";
+    }).join("");
+    var t2 = games.map(function (g) {
+      var m = g.mates || {};
+      return "<tr><td>BO" + c(g.n) + "</td>" + players.map(function (p) { return "<td>" + c(m[p]) + "</td>"; }).join("") + "</tr>";
+    }).join("");
+    var t3 = games.map(function (g) {
+      return "<tr><td>BO" + c(g.n) + "</td><td>" + c(g.decode) + "</td><td>" + c(g.kite) + "</td><td>" + c(g.rescue) + "</td><td>" + c(g.pallet) + "</td><td>" + c(g.heal) + "</td><td>" + c(g.note) + "</td></tr>";
+    }).join("");
+    var bv = match.bv ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + match.bv + '/" target="_blank" rel="noopener">' + match.bv + ' ↗</a></p>' : "";
+    var wrap = function (head, rows) { return '<div class="table-wrap" style="margin-top:12px"><table class="table"><thead>' + head + '</thead><tbody>' + rows + '</tbody></table></div>'; };
+    box.innerHTML = '<a class="back-link" href="./records.html">← 返回战绩</a>' +
+      '<p class="file-tag" style="margin-top:22px">' + season.name + ' · ' + c(match.phase) + '</p>' +
+      '<h1 class="post-title">vs ' + c(match.opponent) + '</h1>' +
+      '<p class="post-meta"><span>' + c(match.week) + '</span></p>' +
+      '<p class="match__big" style="font-size:20px;margin-top:22px">总比分 ' + c(match.bigScore) + (rtext ? ' · ' + rtext : "") + (match.mvp ? ' · MVP ' + c(match.mvp) : "") + '</p>' +
+      (match.note ? '<p class="notice" style="margin-top:12px">备注：' + match.note + '</p>' : "") +
+      '<h2 style="margin-top:26px;font-size:20px">逐局比分</h2>' + wrap(head1, t1) +
+      '<h2 style="margin-top:26px;font-size:20px">队友阵容</h2>' + wrap(head2, t2) +
+      '<h2 style="margin-top:26px;font-size:20px">本局数据</h2>' + wrap(head3, t3) +
+      bv;
+  }
+
+    function init() {
     initChrome();
     const page = document.body.getAttribute("data-page");
     if (page === "home") renderHome();
@@ -985,39 +983,6 @@
     init();
   }
 
-  function renderMatchDetail() {
-    const box = document.getElementById("matchDetail");
-    const data = window.SEASONS;
-    if (!box || !data) return;
-    const q = new URLSearchParams(location.search);
-    const season = (data.seasons || []).find(function (s) { return s.id === q.get("s"); });
-    const match = season && (season.matches || [])[Number(q.get("m"))];
-    if (!match) { box.innerHTML = '<p class="page-title">找不到这场比赛</p>'; return; }
-    const s = function (v) { return v == null ? "" : String(v); };
-    const games = match.games || [];
-    const rtext = match.result === "win" ? "胜" : match.result === "lose" ? "负" : match.result === "draw" ? "平" : "";
-    const t1 = games.map(function (g) {
-      return '<tr><td>BO' + s(g.n) + '</td><td>' + s(g.half || "—") + '</td><td>' + s(g.survivor || "—") + '</td><td>' + s(g.hunter || "—") + '</td><td>' + s(g.total || "—") + '</td><td>' + s(g.result === "win" ? "胜" : g.result === "lose" ? "负" : g.result === "draw" ? "平" : "—") + '</td><td class="jelly">' + s(g.jelly || "—") + '</td><td>' + s(g.oppHunter || "—") + '</td></tr>';
-    }).join("");
-    const players = ["lion", "WY", "huan", "487", "Jelly", "naiyu", "Jue", "Jiu9", "XRR", "Crazy"];
-    const t2 = games.map(function (g) {
-      const m = g.mates || {};
-      return '<tr><td>BO' + s(g.n) + '</td>' + players.map(function (p) { return "<td>" + s(m[p] || "—") + "</td>"; }).join("") + "</tr>";
-    }).join("");
-    const t3 = games.map(function (g) {
-      return '<tr><td>BO' + s(g.n) + '</td><td>' + s(g.decode || "—") + '</td><td>' + s(g.kite || "—") + '</td><td>' + s(g.rescue || "—") + '</td><td>' + s(g.pallet || "—") + '</td><td>' + s(g.heal || "—") + '</td><td>' + s(g.note || "") + '</td></tr>';
-    }).join("");
-    const bv = match.bv ? '<p class="match__video">比赛录像：<a href="https://www.bilibili.com/video/' + match.bv + '/" target="_blank" rel="noopener">' + match.bv + ' ↗</a></p>' : "";
-    box.innerHTML = '<a class="back-link" href="./records.html">← 返回战绩</a>' +
-      '<p class="file-tag" style="margin-top:22px">' + season.name + ' · ' + s(match.phase) + '</p>' +
-      '<h1 class="post-title">vs ' + s(match.opponent) + '</h1>' +
-      '<p class="post-meta"><span>' + s(match.week) + '</span></p>' +
-      '<p class="match__big" style="font-size:20px;margin-top:22px">总比分 ' + s(match.bigScore) + (rtext ? ' · ' + rtext : "") + (match.mvp ? ' · MVP ' + s(match.mvp) : "") + '</p>' +
-      (match.note ? '<p class="notice" style="margin-top:12px">备注：' + s(match.note) + '</p>' : "") +
-      '<div class="table-wrap" style="margin-top:18px"><table class="table"><thead><tr><th>局</th><th>半场</th><th>求生</th><th>监管</th><th>合计</th><th>结果</th><th>果冻角色</th><th>对手角色</th></tr></thead><tbody>' + t1 + '</tbody></table></div>' +
-      '<h2 style="margin-top:28px;font-size:20px">队友阵容</h2><div class="table-wrap" style="margin-top:12px"><table class="table"><thead><tr><th>局</th>" + players.map(function (p) { return "<th>" + p + "</th>"; }).join("") + "</tr></thead><tbody>' + t2 + '</tbody></table></div>' +
-      '<h2 style="margin-top:28px;font-size:20px">本局数据</h2><div class="table-wrap" style="margin-top:12px"><table class="table"><thead><tr><th>局</th><th>破译</th><th>牵制</th><th>救人</th><th>砸板</th><th>治疗</th><th>看点</th></tr></thead><tbody>' + t3 + '</tbody></table></div>' +
-      bv;
-  }
+  
 
 })();
